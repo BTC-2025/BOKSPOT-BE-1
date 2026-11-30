@@ -1,5 +1,85 @@
 [
   {
+    "id": "svc-1795846723979",
+    "merchantId": "2ecab9d2-4489-adcb-10ca-5493f964b34d",
+    "name": "Electrician Booking",
+    "slug": "electrician-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 499,
+    "price": 0,
+    "durationMinutes": 45,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Spark Electricians",
+      "originalCategory": "Electrician Booking",
+      "listings": [
+        {
+          "id": "svc-1795854598473",
+          "name": "MCB & Wiring Check",
+          "duration": 45,
+          "price": 499,
+          "description": "Certified electrician visit for frequent MCB tripping, power fluctuations, or burnt wire inspection. Spare MCBs, switches, or cables (if replacement is needed) will be billed separately on actuals with your approval before work starts.",
+          "active": true,
+          "metadata": {
+            "salonCategory": "30 Days Warranty",
+            "genderTarget": "ALL",
+            "serviceMode": "IN_SALON",
+            "priceType": "STARTING_FROM",
+            "materials": "CHARGED_SEPARATELY",
+            "serviceGuarantee": "7_DAY_REVISIT",
+            "whatsIncluded": "Complete MCB trip & short-circuit diagnosis, loose wiring tightening, voltage & earthing check, and safety testing for up to 1 distribution board.",
+            "customGuarantee": "",
+            "whatsExcluded": "New MCBs, RCCBs, switches, cables, concealed wall wiring, civil/masonry work, and post-repair painting.",
+            "serviceContact": "235454342",
+            "technicianName": "Navani ",
+            "expressAvailable": true,
+            "expressFee": 149,
+            "expressAreas": "anna nager"
+          }
+        }
+      ],
+      "merchantId": "2ecab9d2-4489-adcb-10ca-5493f964b34d",
+      "facilityName": "Spark Electricians"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Electrician Booking",
+      "slug": "electrician-booking"
+    },
+    "merchant": {
+      "id": "2ecab9d2-4489-adcb-10ca-5493f964b34d",
+      "name": "Spark Electricians",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-11-28T06:18:43.979Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
     "id": "svc-1795586140358",
     "merchantId": "y1014cc0-5f78-aff0-8665-b91d0a464e5f",
     "name": "Yoga Shala & Meditation Batches",
