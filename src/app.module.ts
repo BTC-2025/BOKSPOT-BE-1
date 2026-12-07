@@ -29,6 +29,7 @@ import { WebsocketModule } from './modules/websocket/websocket.module';
 
 import { BookingTypesModule } from './modules/booking-types/booking-types.module';
 import { TicketsModule } from './modules/tickets/tickets.module';
+import { TasksModule } from './modules/tasks/tasks.module';
 
 @Module({
   imports: [
@@ -78,6 +79,7 @@ import { TicketsModule } from './modules/tickets/tickets.module';
     WebsocketModule,
     BookingTypesModule,
     TicketsModule,
+    TasksModule,
   ],
 })
 export class AppModule {}

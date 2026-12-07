@@ -34,6 +34,7 @@ const geolocation_module_1 = require("./modules/geolocation/geolocation.module")
 const websocket_module_1 = require("./modules/websocket/websocket.module");
 const booking_types_module_1 = require("./modules/booking-types/booking-types.module");
 const tickets_module_1 = require("./modules/tickets/tickets.module");
+const tasks_module_1 = require("./modules/tasks/tasks.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -81,6 +82,7 @@ exports.AppModule = AppModule = __decorate([
             websocket_module_1.WebsocketModule,
             booking_types_module_1.BookingTypesModule,
             tickets_module_1.TicketsModule,
+            tasks_module_1.TasksModule,
         ],
     })
 ], AppModule);

@@ -1,5 +1,2057 @@
 [
   {
+    "id": "svc-1796461294789",
+    "merchantId": "c8dc997b-0599-73ae-4e5f-a55cb6cbdf85",
+    "name": "Event Organizer Booking",
+    "slug": "event-organizer-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 45000,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Elite Planners",
+      "originalCategory": "Event Organizer Booking",
+      "listings": [
+        {
+          "id": "list-1796471183197",
+          "name": "Royal Wedding Full Planning (100 Guests)",
+          "images": [],
+          "description": "Complete wedding planning with theme-based stage decor, vendor coordination, guest management and a dedicated on-site crew. Includes mandap, floral entrance, ambient lighting and day-of coordinator.",
+          "active": true,
+          "price": 45000,
+          "offerBadge": "Early Bird 15% Off",
+          "bannerTagline": "Your Dream Event, Perfectly Planned",
+          "priceUnit": "monthly rent (all inclusive)",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo11": 15,
+            "mo11Pct": 15
+          },
+          "duration": 30,
+          "metadata": {
+            "crewSize": 8,
+            "eventTypes": [
+              "Wedding & Reception",
+              "Birthday & Private Party",
+              "Corporate & Conferences",
+              "Engagement & Sangeet",
+              "Baby Shower"
+            ],
+            "_eventTypeDraft": "",
+            "eventVenueType": "BOTH",
+            "eventServicesOffered": [
+              "Decor",
+              "Lighting",
+              "Catering",
+              "DJ & Sound",
+              "Photography",
+              "MC / Host",
+              "Mehendi Artist",
+              "Photo Booth"
+            ],
+            "_serviceDraft": "",
+            "offerRate": 38250,
+            "extraGuestFee": 350,
+            "customCharges": [
+              {
+                "id": "chg-1796470791735",
+                "label": "Setup & Teardown Fee",
+                "amount": 3000,
+                "unit": "FLAT",
+                "required": true
+              },
+              {
+                "id": "chg-1796470821785",
+                "label": "Overtime",
+                "amount": 2000,
+                "unit": "PER_HOUR",
+                "required": false
+              },
+              {
+                "id": "chg-1796470852296",
+                "label": "Weekend / Peak Day",
+                "amount": 4999,
+                "unit": "FLAT",
+                "required": true
+              }
+            ],
+            "travelCharge": 2500,
+            "maxEventsPerDay": 2,
+            "serviceCity": "Madurai ",
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Live Brand",
+                "price": 25000
+              },
+              {
+                "name": "Photo Booth",
+                "price": 8000,
+                "stockType": "REUSABLE"
+              },
+              {
+                "name": "Cold Pyro / Fireworks",
+                "price": 12000
+              },
+              {
+                "name": "Bridal Entry Setup",
+                "price": 6000
+              }
+            ],
+            "equipmentAddons": "Stage & Mandap Decor, Floral Entrance, Ambient Lighting, Day-of Coordinator, Guest Welcome Desk, Sound System",
+            "offerBadge": "Early Bird 15% Off",
+            "bannerTagline": "Your Dream Event, Perfectly Planned",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo11": 15,
+              "mo11Pct": 15
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "bufferDays": 1,
+            "blockedDates": []
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "c8dc997b-0599-73ae-4e5f-a55cb6cbdf85",
+      "facilityName": "Elite Planners"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Event Organizer Booking",
+      "slug": "event-organizer-booking"
+    },
+    "merchant": {
+      "id": "c8dc997b-0599-73ae-4e5f-a55cb6cbdf85",
+      "name": "Elite Planners",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-05T09:01:34.789Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796376303918",
+    "merchantId": "17dca546-8456-d5e1-9006-254fea58d4ea",
+    "name": "Compassion Care",
+    "slug": "elder-care-service",
+    "description": "Active bookable units and passes for Elder Care Service.",
+    "basePrice": 400,
+    "price": 0,
+    "durationMinutes": 240,
+    "images": [
+      "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&q=80",
+      "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&auto=format&fit=crop&q=80"
+    ],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Compassion Care",
+      "originalCategory": "Elder Care Service",
+      "listings": [
+        {
+          "id": "list-1796443693681",
+          "name": "Certified Post-Surgery & Senior Companion Care",
+          "imageUrl": "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&auto=format&fit=crop&q=80",
+          "images": [
+            "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&auto=format&fit=crop&q=80"
+          ],
+          "description": "Experienced, background-verified geriatric nurse and senior companion. Handles daily vitals monitoring, medication reminders, post-surgery recovery, mobility support, and live family updates.",
+          "active": true,
+          "price": 400,
+          "originalPrice": 400,
+          "offerBadge": "First Care Deal",
+          "bannerTagline": "Verified Geriatric Caregivers • Compassionate Home Support",
+          "priceUnit": "monthly rent (all inclusive)",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 380,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 360,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 340
+          },
+          "duration": 240,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "Certified Post-Surgery & Senior Companion Care",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "hourlyRate": 400,
+            "careLocation": "BOTH",
+            "yearsExperience": 6,
+            "ageGroups": [
+              "COMPANION",
+              "POST_SURGERY",
+              "VITALS",
+              "Stroke Rehab"
+            ],
+            "extraChildFee": 150,
+            "homeVisitFee": 250,
+            "languages": "English, Tamil, Hindi",
+            "customRateTiers": [
+              {
+                "hours": 4,
+                "isMonthly": false,
+                "label": "Half-Day Care",
+                "price": 1450
+              },
+              {
+                "hours": 12,
+                "isMonthly": false,
+                "label": "Day/Night Shift",
+                "price": 3800
+              },
+              {
+                "hours": 0,
+                "isMonthly": true,
+                "label": "Full-Time Monthly Care",
+                "price": 24000,
+                "monthlyFrom": "09:00",
+                "monthlyTo": "18:00"
+              }
+            ],
+            "cprFirstAidCertified": true,
+            "customCertCards": [
+              {
+                "id": "cert-1796443494111",
+                "label": "BLS Certified",
+                "subtitle": "Basic Life Support & Emergency Care",
+                "checked": true
+              }
+            ],
+            "caregiverQualification": "Certified Nurse (GNM/BSc)",
+            "offerRate": 349,
+            "maxChildren": 3,
+            "shiftDurationHours": 4,
+            "policeVerified": true,
+            "idVerified": true,
+            "availableDays": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "availableFrom": "08:00 AM",
+            "availableTo": "09:00 PM",
+            "gallery": [
+              "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&auto=format&fit=crop&q=80"
+            ],
+            "addons": [
+              {
+                "name": "BP & Sugar Monitoring Kit",
+                "price": 200,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Wheelchair / Mobility Assist",
+                "price": 150,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Doctor Video Tele-Consult",
+                "price": 300,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "equipmentAddons": "Daily Vitals Log, Family WhatsApp Updates, Medication Reminders",
+            "offerBadge": "First Care Deal",
+            "bannerTagline": "Verified Geriatric Caregivers • Compassionate Home Support",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 380,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 360,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 340
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "seniorAgeGroups": [
+              "60–70 yrs",
+              "70–80 yrs",
+              "80+ yrs"
+            ],
+            "_seniorAgeDraft": "",
+            "originalPrice": 400
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "branchId": "main-branch",
+      "merchantId": "17dca546-8456-d5e1-9006-254fea58d4ea",
+      "facilityName": "Compassion Care",
+      "mainImageUrl": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&q=80"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Elder Care Service",
+      "slug": "elder-care-service"
+    },
+    "merchant": {
+      "id": "17dca546-8456-d5e1-9006-254fea58d4ea",
+      "name": "Compassion Care",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-04T09:25:03.918Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Active bookable units and passes for Elder Care Service.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796358002735",
+    "merchantId": "d3f460f8-bf3c-3e72-f822-f1ce090935de",
+    "name": "Babysitting Service",
+    "slug": "babysitting-service",
+    "description": "No description provided for this category.",
+    "basePrice": 350,
+    "price": 0,
+    "durationMinutes": 240,
+    "images": [
+      "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80"
+    ],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "SafeHands Nannies",
+      "originalCategory": "Babysitting Service",
+      "listings": [
+        {
+          "id": "list-1796363100756",
+          "name": "Certified Infant & Toddler Sitter",
+          "imageUrl": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80",
+          "images": [
+            "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80"
+          ],
+          "description": "Experienced, background-verified caregiver for infants and toddlers. Handles feeding, nap routines, creative play, and hourly parent check-ins.",
+          "active": true,
+          "price": 350,
+          "originalPrice": 350,
+          "offerBadge": "First Sit Deal",
+          "bannerTagline": "Verified Pediatric-Trained Caregivers • Safe & Loving Home Care",
+          "priceUnit": "/ hr",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 333,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 315,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 298
+          },
+          "duration": 240,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "Certified Infant & Toddler Sitter",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "hourlyRate": 350,
+            "shiftDurationHours": 4,
+            "maxChildren": 3,
+            "fullDayRate": 0,
+            "cprFirstAidCertified": true,
+            "customRateTiers": [
+              {
+                "hours": 4,
+                "isMonthly": false,
+                "label": "Half-Day Care",
+                "price": 1200
+              },
+              {
+                "hours": 8,
+                "isMonthly": false,
+                "label": "Full-Day Nanny",
+                "price": 2200
+              },
+              {
+                "hours": 0,
+                "isMonthly": true,
+                "label": "Full-Time Monthly",
+                "price": 18000,
+                "monthlyFrom": "08:00",
+                "monthlyTo": "22:00"
+              }
+            ],
+            "careMode": "AFTER_SCHOOL",
+            "careLocation": "BOTH",
+            "policeVerified": true,
+            "availableDays": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri",
+              "Sat",
+              "Sun"
+            ],
+            "yearsExperience": 5,
+            "ageGroups": [
+              "TODDLER",
+              "INFANT",
+              "Newborn (0–6m)"
+            ],
+            "extraChildFee": 100,
+            "homeVisitFee": 150,
+            "languages": "English, Tamil, Hindi",
+            "offerRate": 299,
+            "availableTo": "21:30",
+            "availableFrom": "08:30",
+            "idVerified": true,
+            "gallery": [
+              "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80"
+            ],
+            "addons": [
+              {
+                "name": "Evening / Late-Night Extension",
+                "price": 200,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Homework & Reading Tutoring",
+                "price": 150,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "equipmentAddons": "Age-Safe Activity Kit, Hourly Photo Updates, Meal Warming Support",
+            "offerBadge": "First Sit Deal",
+            "bannerTagline": "Verified Pediatric-Trained Caregivers • Safe & Loving Home Care",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 333,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 315,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 298
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "originalPrice": 350
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "d3f460f8-bf3c-3e72-f822-f1ce090935de",
+      "facilityName": "SafeHands Nannies",
+      "mainImageUrl": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Babysitting Service",
+      "slug": "babysitting-service"
+    },
+    "merchant": {
+      "id": "d3f460f8-bf3c-3e72-f822-f1ce090935de",
+      "name": "SafeHands Nannies",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-04T04:20:02.735Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796270922126",
+    "merchantId": "c26fec4d-6ff6-5b1e-fc3a-294596b2f346",
+    "name": "Pet Grooming",
+    "slug": "pet-grooming",
+    "description": "No description provided for this category.",
+    "basePrice": 1299,
+    "price": 0,
+    "durationMinutes": 90,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Paws & Bubbles",
+      "originalCategory": "Pet Grooming",
+      "listings": [
+        {
+          "id": "list-1796271873643",
+          "name": "Full Breed-Safe Spa & Haircut",
+          "images": [],
+          "description": "Complete head-to-tail spa session using hypoallergenic oatmeal shampoo, sanitized quiet clippers, and breed-specific styling.",
+          "active": true,
+          "price": 1299,
+          "originalPrice": 1299,
+          "offerBadge": "First Spa Deal",
+          "bannerTagline": "Fear-Free Certified Groomers • Organic Coat Care",
+          "priceUnit": "/ session",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 1234,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 1169,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 1104
+          },
+          "duration": 90,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "Full Breed-Safe Spa & Haircut",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "hourlyRate": 1299,
+            "visitMode": "BOTH",
+            "sessionDuration": 90,
+            "mediumFee": 300,
+            "largeFee": 500,
+            "giantFee": 700,
+            "homeVisitFee": 199,
+            "vaccinationRequired": true,
+            "offerRate": 0,
+            "careInclusions": "Warm Herbal Bath, Gentle Blow-Dry, Full Body Haircut, Nail Clipping & Filing, Ear Cleaning, Sanitary & Paw Pad Trim",
+            "coatRules": "Severe matting de-shedding may require extra 20 mins; pets must have up-to-date anti-rabies vaccination.",
+            "petType": "DOG_AND_CAT",
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Tick & Flea Medicated Bath",
+                "price": 299,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Undercoat De-shedding Treatment",
+                "price": 399,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Teeth Brushing & Fresh Breath Gel",
+                "price": 199,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "equipmentAddons": "Organic Oatmeal Shampoo, Cute Bow / Bandana, Post-Grooming Healthy Treat, Sanitized Clippers",
+            "originalPrice": 1299,
+            "offerBadge": "First Spa Deal",
+            "bannerTagline": "Fear-Free Certified Groomers • Organic Coat Care",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 1234,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 1169,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 1104
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        },
+        {
+          "id": "list-1796272034174",
+          "name": "Express Bath, Blow-Dry & Paw Care",
+          "images": [],
+          "description": "Quick 60-minute hygiene refresh with gentle tear-free cleansing bath, low-heat blow-dry, nail trim, and ear cleaning for busy pet parents.",
+          "active": true,
+          "price": 799,
+          "originalPrice": 799,
+          "offerBadge": "Quick Refresh Offer",
+          "bannerTagline": "60-Min Quick Coat Refresh & Paw Care",
+          "priceUnit": "/ session",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 759,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 719,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 679
+          },
+          "duration": 60,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "Express Bath, Blow-Dry & Paw Care",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "hourlyRate": 799,
+            "petType": "DOG",
+            "mediumFee": 200,
+            "largeFee": 350,
+            "giantFee": 500,
+            "homeVisitFee": 149,
+            "careInclusions": "Warm Cleansing Bath, Towel & Low-Heat Blow-Dry, Nail Clipping, Ear Wipe, Coat Brushing",
+            "coatRules": "Ideal for maintenance between haircuts; tick-free coat required for salon bays.",
+            "visitMode": "BOTH",
+            "sessionDuration": 60,
+            "vaccinationRequired": true,
+            "offerRate": 649,
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Paw Butter & Nose Balm Spa",
+                "price": 149,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Sanitary & Face Trim",
+                "price": 249,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "equipmentAddons": "Tear-Free Shampoo, Paw & Nose Balm, Fresh Fragrance Mist",
+            "originalPrice": 799,
+            "offerBadge": "Quick Refresh Offer",
+            "bannerTagline": "60-Min Quick Coat Refresh & Paw Care",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 759,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 719,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 679
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "salonSchedule": {
+              "openTime": "07:00",
+              "closeTime": "20:30",
+              "slotInterval": 60,
+              "capacity": 3,
+              "breakfastBreak": {
+                "enabled": true,
+                "start": "10:30",
+                "end": "11:00"
+              },
+              "lunchBreak": {
+                "enabled": true,
+                "start": "13:00",
+                "end": "14:00"
+              },
+              "blockedSlotsByDate": {}
+            },
+            "maxPetsPerBooking": 4
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "c26fec4d-6ff6-5b1e-fc3a-294596b2f346",
+      "facilityName": "Paws & Bubbles",
+      "homeConvenienceFee": 49,
+      "homeMinOrderValue": 399,
+      "gymAmenities": [
+        "Olympic Barbells & Rogue Racks",
+        "Hi-Tech Cardio & Sled Track",
+        "Steam Sauna & Luxury Showers",
+        "InBody Composition Scan",
+        "RFID Smart Lockers",
+        "Valet Parking"
+      ],
+      "salonSchedule": {
+        "openTime": "09:00",
+        "closeTime": "20:00",
+        "slotInterval": 60,
+        "capacity": 3,
+        "breakfastBreak": {
+          "enabled": false,
+          "start": "10:30",
+          "end": "11:00"
+        },
+        "lunchBreak": {
+          "enabled": true,
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "blockedSlotsByDate": {}
+      }
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Pet Grooming",
+      "slug": "pet-grooming"
+    },
+    "merchant": {
+      "id": "c26fec4d-6ff6-5b1e-fc3a-294596b2f346",
+      "name": "Paws & Bubbles",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-03T04:08:42.126Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796191397451",
+    "merchantId": "57f6b4ae-1c14-cba8-72b2-51a96c88cb20",
+    "name": "AudioWave Cast",
+    "slug": "podcast-studio",
+    "description": "Active bookable units and passes for Podcast Studio.",
+    "basePrice": 1500,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&q=80"
+    ],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "AudioWave Cast",
+      "originalCategory": "Podcast Studio",
+      "listings": [
+        {
+          "id": "list-1796193844246",
+          "name": "STC 55+ Soundproof 4-Mic Audio Podcast Booth",
+          "images": [],
+          "description": "Acoustically isolated 4-mic podcast booth engineered for crystal-clear voice recording, solo shows, and 1-on-1 interviews.",
+          "active": true,
+          "price": 1500,
+          "originalPrice": 1500,
+          "offerBadge": "Creator Launch Deal",
+          "bannerTagline": "Broadcast-Grade 4-Mic Soundproof Booth with On-Site Sound Engineer",
+          "priceUnit": "monthly rent (all inclusive)",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 1425,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 1350,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 1275
+          },
+          "duration": 30,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "STC 55+ Soundproof 4-Mic Audio Podcast Booth",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "hourlyRate": 1500,
+            "studioType": "AUDIO_PODCAST",
+            "customStudioType": "",
+            "floorSize": "1st Floor • 300 sq.ft",
+            "acousticSpecs": "STC 55+ Acoustic Panels • 4 × Shure SM7B",
+            "halfDayRate": 5200,
+            "fullDayRate": 9500,
+            "maxCapacity": 6,
+            "baseIncludedCrew": 4,
+            "extraCrewFeePerHr": 250,
+            "cleaningFee": 0,
+            "hourlyOfferRate": 1299,
+            "halfDayOfferRate": 4499,
+            "fullDayOfferRate": 7999,
+            "includedGear": "4x Shure SM7B Mics, Rodecaster Pro II, 4x Sony MDR-7506 Headphones, Acoustic Bass Traps",
+            "fileDeliveryPolicy": "Instant multitrack WAV offload to client SSD or Google Drive link within 2 hrs",
+            "studioRules": "15 mins setup buffer included. No outside footwear on acoustic carpet. Overtime ₹400/15 mins.",
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Audio Mixing, Mastering & Noise Cleanup",
+                "price": 1200,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Remote Guest Mix-Minus (Riverside / Zoom) ",
+                "price": 500,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "equipmentAddons": "Studio Monitoring Headphones, 1 Gbps Fiber Wi-Fi, Bottled Water, Tea & Coffee",
+            "offerBadge": "Creator Launch Deal",
+            "bannerTagline": "Broadcast-Grade 4-Mic Soundproof Booth with On-Site Sound Engineer",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 1425,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 1350,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 1275
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "salonSchedule": {
+              "openTime": "09:00",
+              "closeTime": "21:00",
+              "slotInterval": 60,
+              "capacity": 4,
+              "breakfastBreak": {
+                "enabled": false,
+                "start": "10:30",
+                "end": "11:00"
+              },
+              "lunchBreak": {
+                "enabled": true,
+                "start": "13:00",
+                "end": "14:00"
+              },
+              "blockedSlotsByDate": {}
+            },
+            "originalPrice": 1500
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        },
+        {
+          "id": "list-1796194249206",
+          "name": "4K Multi-Cam Video Podcast & Creator Suite",
+          "images": [],
+          "description": "Acoustically isolated 4-mic podcast booth engineered for crystal-clear voice recording, solo shows, and 1-on-1 interviews.",
+          "active": true,
+          "price": 2800,
+          "originalPrice": 2800,
+          "offerBadge": "4K Studio Offer",
+          "bannerTagline": "Broadcast-Grade 4-Mic Soundproof Booth with On-Site Sound Engineer",
+          "priceUnit": "monthly rent (all inclusive)",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 2660,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 2520,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 2380
+          },
+          "duration": 30,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "4K Multi-Cam Video Podcast & Creator Suite",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "hourlyRate": 2800,
+            "studioType": "VIDEO_PODCAST",
+            "customStudioType": "",
+            "floorSize": "2nd Floor • 550 sq.ft",
+            "acousticSpecs": "STC 60+ Double-Wall • 4 × Shure SM7B + 3 × Sony FX30 4K",
+            "minHours": 2,
+            "halfDayRate": 9800,
+            "fullDayRate": 18000,
+            "extraCrewFeePerHr": 350,
+            "technicianMode": "ADDON",
+            "cleaningFee": 500,
+            "hourlyOfferRate": 2499,
+            "halfDayOfferRate": 8499,
+            "fullDayOfferRate": 15499,
+            "includedGear": "4x Shure SM7B Mics, Rodecaster Pro II, 4x Sony MDR-7506 Headphones, Acoustic Bass Traps",
+            "fileDeliveryPolicy": "Instant multitrack WAV offload to client SSD or Google Drive link within 2 hrs",
+            "studioRules": "15 mins setup buffer included. No outside footwear on acoustic carpet. Overtime ₹400/15 mins.",
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Dedicated Audio & Video Technician",
+                "price": 880,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Full Video Edit + 3 Vertical Reels/Shorts",
+                "price": 3500,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "equipmentAddons": "Studio Monitoring Headphones, 1 Gbps Fiber Wi-Fi, Bottled Water, Tea & Coffee",
+            "offerBadge": "4K Studio Offer",
+            "bannerTagline": "Broadcast-Grade 4-Mic Soundproof Booth with On-Site Sound Engineer",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 2660,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 2520,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 2380
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "salonSchedule": {
+              "openTime": "11:00",
+              "closeTime": "12:00",
+              "slotInterval": 60,
+              "capacity": 2,
+              "breakfastBreak": {
+                "enabled": false,
+                "start": "10:30",
+                "end": "11:00"
+              },
+              "lunchBreak": {
+                "enabled": true,
+                "start": "13:00",
+                "end": "14:00"
+              },
+              "blockedSlotsByDate": {}
+            },
+            "originalPrice": 2800,
+            "maxCapacity": 6,
+            "baseIncludedCrew": 4
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "branchId": "main-branch",
+      "merchantId": "57f6b4ae-1c14-cba8-72b2-51a96c88cb20",
+      "facilityName": "AudioWave Cast",
+      "mainImageUrl": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&q=80"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Podcast Studio",
+      "slug": "podcast-studio"
+    },
+    "merchant": {
+      "id": "57f6b4ae-1c14-cba8-72b2-51a96c88cb20",
+      "name": "AudioWave Cast",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-02T06:03:17.451Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Active bookable units and passes for Podcast Studio.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796188300259",
+    "merchantId": "198bd77a-f881-cbf5-86f4-97104d9cd3c6",
+    "name": "Training Sessions",
+    "slug": "training-sessions",
+    "description": "No description provided for this category.",
+    "basePrice": 1500,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "EduPro Sessions",
+      "originalCategory": "Training Sessions",
+      "listings": [
+        {
+          "id": "list-1796188858335",
+          "name": "30-Seater Smart Classroom & Training Lab",
+          "images": [],
+          "description": "Purpose-built corporate training room and coding bootcamp lab featuring individual power outlets, ergonomic desks, and breakout lounge access.",
+          "active": true,
+          "price": 1500,
+          "offerBadge": "Bootcamp Special",
+          "bannerTagline": "Ergonomic 30-Seater Training Lab with Interactive Smartboard & Desk Power",
+          "priceUnit": "/ hr",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo11": 15,
+            "mo11Pct": 15
+          },
+          "duration": 30,
+          "metadata": {
+            "workspaceType": "TRAINING_ROOM",
+            "workspaceMode": "ROOM_LEASE",
+            "floorSize": "1st Floor • 850 sq.ft",
+            "minHours": 2,
+            "halfDayRate": 5200,
+            "fullDayRate": 9500,
+            "weeklyRate": 40000,
+            "monthlyRate": 135000,
+            "layouts": "Classroom, Cluster Pods, Workshop",
+            "dayOfferRate": 1250,
+            "halfDayOfferRate": 4449,
+            "fullDayOfferRate": 7999,
+            "weeklyOfferRate": 349999,
+            "monthlyOfferRate": 115000,
+            "includedGear": "75-inch Interactive Smartboard, High-Density 1 Gbps Wi-Fi (50+ Devices), Power Sockets at Every Desk, Dual Magnetic Whiteboards, Collar Mic & Speakers",
+            "studioRules": "Laptops & chargers permitted at all desks. Keep lab pathways clear. Reception QR check-in mandatory.",
+            "hourlyRate": 1500,
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Notepads, Pens & Welcome Kit (30 Pax)",
+                "price": 1500
+              },
+              {
+                "name": "Lunch & Evening Tea Package",
+                "price": 3500
+              }
+            ],
+            "equipmentAddons": "1 Gbps Wi-Fi, Unlimited Tea & Coffee, Whiteboard & Markers, Power Backup",
+            "offerBadge": "Bootcamp Special",
+            "bannerTagline": "Ergonomic 30-Seater Training Lab with Interactive Smartboard & Desk Power",
+            "priceUnit": "/ hr",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo11": 15,
+              "mo11Pct": 15
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "198bd77a-f881-cbf5-86f4-97104d9cd3c6",
+      "facilityName": "EduPro Sessions",
+      "homeConvenienceFee": 49,
+      "homeMinOrderValue": 399,
+      "gymAmenities": [
+        "Olympic Barbells & Rogue Racks",
+        "Hi-Tech Cardio & Sled Track",
+        "Steam Sauna & Luxury Showers",
+        "InBody Composition Scan",
+        "RFID Smart Lockers",
+        "Valet Parking"
+      ],
+      "salonSchedule": {
+        "openTime": "09:00",
+        "closeTime": "21:00",
+        "slotInterval": 60,
+        "capacity": 1,
+        "breakfastBreak": {
+          "enabled": false,
+          "start": "10:30",
+          "end": "11:00"
+        },
+        "lunchBreak": {
+          "enabled": true,
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "blockedSlotsByDate": {}
+      }
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Training Sessions",
+      "slug": "training-sessions"
+    },
+    "merchant": {
+      "id": "198bd77a-f881-cbf5-86f4-97104d9cd3c6",
+      "name": "EduPro Sessions",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-02T05:11:40.259Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796186971716",
+    "merchantId": "da471c80-e77f-f2a6-955b-fa486a1838a4",
+    "name": "Conference Hall",
+    "slug": "conference-hall",
+    "description": "No description provided for this category.",
+    "basePrice": 3500,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Summit Conference",
+      "originalCategory": "Conference Hall",
+      "listings": [
+        {
+          "id": "list-1796187286623",
+          "name": "100-Seater Grand Auditorium & Conference Hall",
+          "images": [],
+          "description": "Acoustically treated 100-seater conference hall built for product launches, annual townhalls, and corporate summits with dedicated registration lobby.",
+          "active": true,
+          "price": 3500,
+          "offerBadge": "Summit & Townhall Deal",
+          "bannerTagline": "100-Seater Soundproof Townhall with 4K Projection & Stage AV",
+          "priceUnit": "/ hr",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo11": 15,
+            "mo11Pct": 15
+          },
+          "duration": 30,
+          "metadata": {
+            "workspaceType": "CONFERENCE_HALL",
+            "workspaceMode": "ROOM_LEASE",
+            "floorSize": "3rd Floor • 2,500 sq.ft",
+            "maxCapacity": 100,
+            "minHours": 2,
+            "halfDayRate": 12000,
+            "fullDayRate": 22000,
+            "weeklyRate": 95000,
+            "monthlyRate": 320000,
+            "layouts": "Theatre, Classroom, Townhall, U-Shape",
+            "dayOfferRate": 2999,
+            "halfDayOfferRate": 9999,
+            "fullDayOfferRate": 18499,
+            "weeklyOfferRate": 79999,
+            "monthlyOfferRate": 275000,
+            "includedGear": "4K Laser Projector & 150-inch Screen, Dolby PA Sound System, 4 Wireless Lapel & Handheld Mics, Podium & Stage Lighting, Dual 1 Gbps Fiber Wi-Fi",
+            "studioRules": "AV tech check 30 mins prior to event. Outside catering requires prior approval. Valid Govt ID at reception.",
+            "hourlyRate": 3500,
+            "gallery": [],
+            "addons": [
+              {
+                "name": "High-Tea & Snacks Buffet (50 Pax)",
+                "price": 4500
+              },
+              {
+                "name": "4K Multi-Cam Livestream Setup",
+                "price": 6000
+              }
+            ],
+            "equipmentAddons": "Dual 1 Gbps Wi-Fi, Dedicated AV Technician, Podium & Stage Mics, Green Room Access",
+            "offerBadge": "Summit & Townhall Deal",
+            "bannerTagline": "100-Seater Soundproof Townhall with 4K Projection & Stage AV",
+            "priceUnit": "/ hr",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo11": 15,
+              "mo11Pct": 15
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "da471c80-e77f-f2a6-955b-fa486a1838a4",
+      "facilityName": "Summit Conference",
+      "homeConvenienceFee": 49,
+      "homeMinOrderValue": 399,
+      "gymAmenities": [
+        "Olympic Barbells & Rogue Racks",
+        "Hi-Tech Cardio & Sled Track",
+        "Steam Sauna & Luxury Showers",
+        "InBody Composition Scan",
+        "RFID Smart Lockers",
+        "Valet Parking"
+      ],
+      "salonSchedule": {
+        "openTime": "08:00",
+        "closeTime": "22:00",
+        "slotInterval": 60,
+        "capacity": 1,
+        "breakfastBreak": {
+          "enabled": false,
+          "start": "10:30",
+          "end": "11:00"
+        },
+        "lunchBreak": {
+          "enabled": true,
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "blockedSlotsByDate": {}
+      }
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Conference Hall",
+      "slug": "conference-hall"
+    },
+    "merchant": {
+      "id": "da471c80-e77f-f2a6-955b-fa486a1838a4",
+      "name": "Summit Conference",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-02T04:49:31.716Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796183739208",
+    "merchantId": "082299ad-a075-b9ab-1ff9-f34412da2720",
+    "name": "Meeting Room",
+    "slug": "meeting-room",
+    "description": "No description provided for this category.",
+    "basePrice": 800,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Boardroom Plus",
+      "originalCategory": "Meeting Room",
+      "listings": [
+        {
+          "id": "list-1796184296780",
+          "name": "10-Seater Executive Glass Boardroom",
+          "images": [],
+          "description": "Private 10-seater glass boardroom ideal for client pitches, sprint planning, and hybrid video calls. Includes reception welcome, high-speed fiber Wi-Fi, and lounge access.",
+          "active": true,
+          "price": 800,
+          "offerBadge": "Corporate Launch Offer",
+          "bannerTagline": "Soundproof Glass Boardroom with 4K AV & Executive Seating",
+          "priceUnit": "/ hr",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo11": 15,
+            "mo11Pct": 15
+          },
+          "duration": 30,
+          "metadata": {
+            "workspaceMode": "ROOM_LEASE",
+            "workspaceType": "MEETING_ROOM",
+            "floorSize": "2nd Floor • 350 sq.ft",
+            "minHours": 4,
+            "halfDayRate": 2800,
+            "fullDayRate": 5000,
+            "weeklyRate": 20000,
+            "monthlyRate": 65000,
+            "halfDayOfferRate": 2299,
+            "fullDayOfferRate": 4299,
+            "includedGear": "1 Gbps Dedicated Wi-Fi, 65-inch 4K Smart TV, Wireless HDMI & Casting, Glass Whiteboard & Markers, Polycom Conference Speaker, Acoustic Soundproofing",
+            "studioRules": "Valid Govt ID required at reception. 15 mins buffer before/after slot. Outside food not allowed inside boardroom.",
+            "hourlyRate": 800,
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Working Lunch & Snacks Box (Per Person)",
+                "price": 299
+              },
+              {
+                "name": "4K Webcam & Pro Mic Kit",
+                "price": 499
+              }
+            ],
+            "equipmentAddons": "Gbps Fiber Wi-Fi, Unlimited Artisan Coffee & Tea, Bottled Water, Whiteboard & Markers, Reception Support",
+            "offerBadge": "Corporate Launch Offer",
+            "bannerTagline": "Soundproof Glass Boardroom with 4K AV & Executive Seating",
+            "priceUnit": "/ hr",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo11": 15,
+              "mo11Pct": 15
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "082299ad-a075-b9ab-1ff9-f34412da2720",
+      "facilityName": "Boardroom Plus",
+      "homeConvenienceFee": 49,
+      "homeMinOrderValue": 399,
+      "gymAmenities": [
+        "Olympic Barbells & Rogue Racks",
+        "Hi-Tech Cardio & Sled Track",
+        "Steam Sauna & Luxury Showers",
+        "InBody Composition Scan",
+        "RFID Smart Lockers",
+        "Valet Parking"
+      ],
+      "salonSchedule": {
+        "openTime": "09:00",
+        "closeTime": "21:00",
+        "slotInterval": 60,
+        "capacity": 1,
+        "breakfastBreak": {
+          "enabled": false,
+          "start": "10:30",
+          "end": "11:00"
+        },
+        "lunchBreak": {
+          "enabled": false,
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "blockedSlotsByDate": {
+          "2026-12-01": [
+            "12:00 PM",
+            "05:00 PM"
+          ],
+          "2026-12-02": [
+            "05:00 PM"
+          ],
+          "2026-12-03": [
+            "05:00 PM"
+          ],
+          "2026-12-04": [
+            "05:00 PM"
+          ],
+          "2026-12-05": [
+            "05:00 PM"
+          ],
+          "2026-12-06": [
+            "05:00 PM"
+          ],
+          "2026-12-07": [
+            "05:00 PM"
+          ]
+        }
+      }
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Meeting Room",
+      "slug": "meeting-room"
+    },
+    "merchant": {
+      "id": "082299ad-a075-b9ab-1ff9-f34412da2720",
+      "name": "Boardroom Plus",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-02T03:55:39.208Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796183731072",
+    "merchantId": "082299ad-a075-b9ab-1ff9-f34412da2720",
+    "name": "mee",
+    "slug": "mee",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Boardroom Plus",
+      "originalCategory": "mee",
+      "listings": []
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "mee",
+      "slug": "mee"
+    },
+    "merchant": {
+      "id": "082299ad-a075-b9ab-1ff9-f34412da2720",
+      "name": "Boardroom Plus",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-02T03:55:31.072Z"
+  },
+  {
+    "id": "svc-1796038416875",
+    "merchantId": "2add955b-f1c9-4fac-1a52-e6dd19887ed4",
+    "name": "Co-working Space",
+    "slug": "co-working-space",
+    "description": "No description provided for this category.",
+    "basePrice": 599,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "chennai anna nager",
+      "merchantName": "Co-working Space - chennai anna nager",
+      "originalCategory": "Co-working Space",
+      "listings": [
+        {
+          "id": "list-1796100896801",
+          "name": "Open Creative Hot Desk Lounge",
+          "images": [],
+          "description": "Bright open-plan coworking floor with ergonomic chairs, phone booths, breakout lounge, and high-speed dual-ISP Wi-Fi.",
+          "active": true,
+          "price": 599,
+          "originalPrice": 599,
+          "offerBadge": "Early Bird Offer",
+          "bannerTagline": "High-Speed 1 Gbps Lounge & Unlimited Specialty Coffee",
+          "priceUnit": "/ seat / day",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo3Price": 569,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo6Price": 539,
+            "mo11": 15,
+            "mo11Pct": 15,
+            "mo11Price": 509
+          },
+          "duration": 30,
+          "metadata": {
+            "surfaceType": "",
+            "turfSize": "",
+            "facilityName": "Open Creative Hot Desk Lounge",
+            "refereeOrManager": "",
+            "totalUnits": 1,
+            "workspaceType": "HOT_DESK",
+            "customWorkspaceType": "",
+            "workspaceMode": "SEAT_PASS",
+            "maxCapacity": 30,
+            "floorSize": "5th Floor • 1,400 sq.ft",
+            "weeklyRate": 2499,
+            "monthlyRate": 6999,
+            "layouts": "24/7 Access • All Days ",
+            "includedGear": "1 Gbps Fiber Wi-Fi, Unlimited Filter Coffee & Tea, Power Backup, Printing Credits",
+            "studioRules": "Valid Govt ID at reception, silent call zones enforced",
+            "gallery": [],
+            "addons": [
+              {
+                "name": "27\" 4K External Monitor",
+                "price": 250,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              },
+              {
+                "name": "Personal Locker Access",
+                "price": 100,
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "bannerTagline": "High-Speed 1 Gbps Lounge & Unlimited Specialty Coffee",
+            "priceUnit": "/ seat / day",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo3Price": 569,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo6Price": 539,
+              "mo11": 15,
+              "mo11Pct": 15,
+              "mo11Price": 509
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0,
+            "weeklyOriginalRate": 2000,
+            "monthlyOriginalRate": 5000,
+            "originalPrice": 599,
+            "offerBadge": "Early Bird Offer",
+            "dayOfferRate": 500,
+            "weeklyOfferRate": 2000,
+            "monthlyOfferRate": 3999
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "totalUnits": 1,
+          "inventoryLeft": 1,
+          "perks": [],
+          "amenities": []
+        },
+        {
+          "id": "list-1796101215874",
+          "name": "10-Seater Glass Boardroom & AV Suite",
+          "images": [],
+          "description": "Sound-insulated 10-seater glass boardroom on the 4th floor with natural daylight, ergonomic executive chairs, 65\" 4K display, and direct reception concierge access.",
+          "active": true,
+          "price": 1200,
+          "bannerTagline": "Executive Glass Boardroom • 4K AV & Concierge Ready",
+          "priceUnit": "monthly rent (all inclusive)",
+          "isTokenAdvanceEnabled": true,
+          "foodFacilityProvided": true,
+          "tenureDiscounts": {
+            "mo3": 5,
+            "mo3Pct": 5,
+            "mo6": 10,
+            "mo6Pct": 10,
+            "mo11": 15,
+            "mo11Pct": 15
+          },
+          "duration": 30,
+          "metadata": {
+            "workspaceType": "Executive Strategy Suite (or Meeting Room / Boardroom)",
+            "customWorkspaceType": "Executive Strategy Suite (or Meeting Room / Boardroom)",
+            "workspaceMode": "ROOM_LEASE",
+            "floorSize": "4th Floor • 420 sq.ft",
+            "minHours": 2,
+            "halfDayRate": 7500,
+            "fullDayRate": 32000,
+            "includedGear": "Included Amenities & AV Tech: 65\" 4K Smart TV, Logitech Video Conferencing Bar, Glass Whiteboard, 1 Gbps Wi-Fi",
+            "studioRules": "15-min setup buffer included, no outside food inside AV suite",
+            "layouts": "Boardroom, U-Shape, Workshop",
+            "hourlyRate": 1200,
+            "gallery": [],
+            "addons": [
+              {
+                "name": "Tea, Coffee & Cookies Platter (10 Pax)",
+                "price": 600
+              }
+            ],
+            "equipmentAddons": "1 Gbps Fiber Wi-Fi, Unlimited Tea & Coffee, Glass Whiteboard & Markers, Power Backup",
+            "bannerTagline": "Executive Glass Boardroom • 4K AV & Concierge Ready",
+            "priceUnit": "monthly rent (all inclusive)",
+            "isTokenAdvanceEnabled": true,
+            "foodFacilityProvided": true,
+            "tenureDiscounts": {
+              "mo3": 5,
+              "mo3Pct": 5,
+              "mo6": 10,
+              "mo6Pct": 10,
+              "mo11": 15,
+              "mo11Pct": 15
+            },
+            "gstEnabled": false,
+            "gstPercentage": 0
+          },
+          "gstEnabled": false,
+          "gstPercentage": 0,
+          "perks": [],
+          "amenities": []
+        }
+      ],
+      "merchantId": "2add955b-f1c9-4fac-1a52-e6dd19887ed4",
+      "facilityName": "Co-working Space - chennai anna nager",
+      "homeConvenienceFee": 49,
+      "homeMinOrderValue": 399,
+      "gymAmenities": [
+        "Olympic Barbells & Rogue Racks",
+        "Hi-Tech Cardio & Sled Track",
+        "Steam Sauna & Luxury Showers",
+        "InBody Composition Scan",
+        "RFID Smart Lockers",
+        "Valet Parking"
+      ],
+      "salonSchedule": {
+        "openTime": "09:00",
+        "closeTime": "21:00",
+        "slotInterval": 60,
+        "capacity": 2,
+        "breakfastBreak": {
+          "enabled": false,
+          "start": "10:30",
+          "end": "11:00"
+        },
+        "lunchBreak": {
+          "enabled": false,
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "blockedSlotsByDate": {
+          "2026-11-30": [],
+          "2026-12-01": []
+        }
+      }
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Co-working Space",
+      "slug": "co-working-space"
+    },
+    "merchant": {
+      "id": "2add955b-f1c9-4fac-1a52-e6dd19887ed4",
+      "name": "Co-working Space - chennai anna nager",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-11-30T11:33:36.875Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796013453099",
+    "merchantId": "b5223c3a-18dd-2e6d-d7e6-d9f9af88120e",
+    "name": "Studio Booking",
+    "slug": "studio-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 1200,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Shutter Studio",
+      "originalCategory": "Studio Booking",
+      "listings": [
+        {
+          "id": "studio-1796013460795",
+          "name": "Cyclorama Floor A — Daylight & Strobe Bay",
+          "duration": 60,
+          "price": 1200,
+          "description": "Sound-treated 1200 sq.ft daylight & strobe photography floor ideal for fashion lookbooks, product shoots, e-commerce catalogs, and portrait sessions.",
+          "active": true,
+          "metadata": {
+            "salonCategory": "PHOTOGRAPHY",
+            "genderTarget": "ALL",
+            "serviceMode": "IN_SALON",
+            "expressAvailable": false,
+            "expressFee": 149,
+            "expressAreas": "",
+            "studioType": "PHOTOGRAPHY",
+            "minHours": 1,
+            "floorSize": "1200 sq.ft",
+            "maxCapacity": 10,
+            "cleaningFee": 50,
+            "includedGear": "18ft curved white cyclorama wall, 2x Godox AD600 Pro strobes, 3x C-stands, softboxes, private makeup & changing room, high-speed Wi-Fi & AC.",
+            "studioRules": "Shoe covers mandatory on white cyc wall, no outside food/drinks near lighting rigs, 15-min wrap-up buffer included, overtime billed at 1.5x/hr.",
+            "addonGearName": "",
+            "addonGearPrice": 0,
+            "addons": [
+              {
+                "name": "Godox RGB Tube Light Kit",
+                "price": 300,
+                "billingMode": "FLAT",
+                "stockType": "REUSABLE"
+              },
+              {
+                "name": "Seamless Backdrop Paper Pull",
+                "price": 300,
+                "billingMode": "FLAT",
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "studioAddons": [
+              {
+                "name": "Godox RGB Tube Light Kit",
+                "price": 300,
+                "billingMode": "FLAT",
+                "stockType": "REUSABLE"
+              },
+              {
+                "name": "Seamless Backdrop Paper Pull",
+                "price": 300,
+                "billingMode": "FLAT",
+                "stockType": "REUSABLE",
+                "maxStock": 5,
+                "currentStock": 5
+              }
+            ],
+            "fullDayRate": 10000,
+            "perPhotoRate": 100,
+            "minPhotos": 20,
+            "unlimitedPhotoPrice": 15000,
+            "unlimitedPhotoHours": 3,
+            "baseIncludedCrew": 0,
+            "extraCrewFeePerHr": 0
+          }
+        }
+      ],
+      "merchantId": "b5223c3a-18dd-2e6d-d7e6-d9f9af88120e",
+      "facilityName": "Shutter Studio",
+      "homeConvenienceFee": 49,
+      "homeMinOrderValue": 399,
+      "gymAmenities": [
+        "Olympic Barbells & Rogue Racks",
+        "Hi-Tech Cardio & Sled Track",
+        "Steam Sauna & Luxury Showers",
+        "InBody Composition Scan",
+        "RFID Smart Lockers",
+        "Valet Parking"
+      ],
+      "salonSchedule": {
+        "openTime": "09:00",
+        "closeTime": "21:00",
+        "slotInterval": 60,
+        "capacity": 2,
+        "breakfastBreak": {
+          "enabled": false,
+          "start": "10:30",
+          "end": "11:00"
+        },
+        "lunchBreak": {
+          "enabled": true,
+          "start": "13:00",
+          "end": "14:00"
+        },
+        "blockedSlotsByDate": {
+          "2026-11-29": [],
+          "2026-11-30": []
+        }
+      }
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Studio Booking",
+      "slug": "studio-booking"
+    },
+    "merchant": {
+      "id": "b5223c3a-18dd-2e6d-d7e6-d9f9af88120e",
+      "name": "Shutter Studio",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-11-30T04:37:33.099Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
     "id": "svc-1795846723979",
     "merchantId": "2ecab9d2-4489-adcb-10ca-5493f964b34d",
     "name": "Electrician Booking",

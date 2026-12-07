@@ -1,5 +1,1187 @@
 [
   {
+    "id": "1796631390040",
+    "ref": "BK-R9BUR2",
+    "serviceId": "list-1796471183197",
+    "serviceName": "Royal Wedding Full Planning (100 Guests)",
+    "merchantName": "Elite Planners",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Elite Planners",
+    "maskedSecretName": "Elite Planners",
+    "merchantId": "c8dc997b-0599-73ae-4e5f-a55cb6cbdf85",
+    "category": "event-organizer",
+    "date": "2026-12-14",
+    "time": "Wedding & Reception • 100 Guests • Client Venue",
+    "amount": 78750,
+    "selectedAddons": [
+      {
+        "name": "Live Brand",
+        "price": 25000
+      },
+      {
+        "name": "Photo Booth",
+        "price": 8000,
+        "stockType": "REUSABLE"
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "durationMinutes": 480,
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "5543444444",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "crewSize": 8,
+      "eventTypes": [
+        "Wedding & Reception",
+        "Birthday & Private Party",
+        "Corporate & Conferences",
+        "Engagement & Sangeet",
+        "Baby Shower"
+      ],
+      "_eventTypeDraft": "",
+      "eventVenueType": "BOTH",
+      "eventServicesOffered": [
+        "Decor",
+        "Lighting",
+        "Catering",
+        "DJ & Sound",
+        "Photography",
+        "MC / Host",
+        "Mehendi Artist",
+        "Photo Booth"
+      ],
+      "_serviceDraft": "",
+      "offerRate": 38250,
+      "extraGuestFee": 350,
+      "customCharges": [
+        {
+          "id": "chg-1796470791735",
+          "label": "Setup & Teardown Fee",
+          "amount": 3000,
+          "unit": "FLAT",
+          "required": true
+        },
+        {
+          "id": "chg-1796470821785",
+          "label": "Overtime",
+          "amount": 2000,
+          "unit": "PER_HOUR",
+          "required": false
+        },
+        {
+          "id": "chg-1796470852296",
+          "label": "Weekend / Peak Day",
+          "amount": 4999,
+          "unit": "FLAT",
+          "required": true
+        }
+      ],
+      "travelCharge": 2500,
+      "maxEventsPerDay": 2,
+      "serviceCity": "Madurai ",
+      "gallery": [],
+      "addons": [
+        {
+          "name": "Live Brand",
+          "price": 25000
+        },
+        {
+          "name": "Photo Booth",
+          "price": 8000,
+          "stockType": "REUSABLE"
+        },
+        {
+          "name": "Cold Pyro / Fireworks",
+          "price": 12000
+        },
+        {
+          "name": "Bridal Entry Setup",
+          "price": 6000
+        }
+      ],
+      "equipmentAddons": "Stage & Mandap Decor, Floral Entrance, Ambient Lighting, Day-of Coordinator, Guest Welcome Desk, Sound System",
+      "offerBadge": "Early Bird 15% Off",
+      "bannerTagline": "Your Dream Event, Perfectly Planned",
+      "priceUnit": "monthly rent (all inclusive)",
+      "isTokenAdvanceEnabled": true,
+      "foodFacilityProvided": true,
+      "tenureDiscounts": {
+        "mo3": 5,
+        "mo3Pct": 5,
+        "mo6": 10,
+        "mo6Pct": 10,
+        "mo11": 15,
+        "mo11Pct": 15
+      },
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "bufferDays": 1,
+      "blockedDates": [],
+      "selectedAddons": [
+        {
+          "id": "Live Brand",
+          "name": "Live Brand",
+          "price": 25000
+        },
+        {
+          "id": "Photo Booth",
+          "name": "Photo Booth",
+          "price": 8000
+        }
+      ],
+      "eventType": "Wedding & Reception",
+      "venueMode": "CLIENT_VENUE",
+      "homeAddress": "vdvvdvgge",
+      "guestCount": 100,
+      "careNotes": "vvevevvev",
+      "emergencyPhone": "5543444444",
+      "eventOrganizerBooking": true,
+      "eventBasePrice": 45000,
+      "eventAddons": [
+        {
+          "id": "Live Brand",
+          "name": "Live Brand",
+          "price": 25000
+        },
+        {
+          "id": "Photo Booth",
+          "name": "Photo Booth",
+          "price": 8000
+        }
+      ],
+      "eventOptionalCharges": {
+        "chg-1796470821785": true
+      },
+      "eventChargeQuantities": {
+        "chg-1796470821785": 1
+      },
+      "eventBreakdown": {
+        "baseTotal": 38250,
+        "rawBase": 45000,
+        "baseGuests": 100,
+        "extraGuestsCount": 0,
+        "extraFee": 350,
+        "extraGuestsTotal": 0,
+        "travelTotal": 2500,
+        "travelLabel": "Travel / Outstation charge",
+        "addonsTotal": 33000,
+        "chosenAddons": [
+          {
+            "id": "Live Brand",
+            "name": "Live Brand",
+            "price": 25000
+          },
+          {
+            "id": "Photo Booth",
+            "name": "Photo Booth",
+            "price": 8000
+          }
+        ],
+        "requiredCharges": [
+          {
+            "label": "Setup & Teardown Fee",
+            "amount": 3000,
+            "unit": "FLAT",
+            "unitText": "flat",
+            "quantity": 1
+          }
+        ],
+        "requiredChargesTotal": 3000,
+        "optionalCharges": [
+          {
+            "label": "Overtime",
+            "amount": 2000,
+            "unit": "PER_HOUR",
+            "unitText": "/ hr",
+            "quantity": 1
+          }
+        ],
+        "optionalChargesTotal": 2000,
+        "grandTotal": 78750,
+        "advanceAmount": 23625,
+        "advancePct": 30,
+        "balanceDue": 55125,
+        "discount": 6750,
+        "hasOffer": true,
+        "dealLabel": "Early Bird 15% Off",
+        "eventDate": "2026-12-14",
+        "isWeekendEvent": false
+      }
+    },
+    "bookedAt": "2026-12-07T08:16:30.040Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 78750,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 78750,
+    "amountPaidByLeader": 78750,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796449622424",
+    "ref": "BK-QN2TOE",
+    "serviceId": "list-1796443693681",
+    "serviceName": "Certified Post-Surgery & Senior Companion Care",
+    "merchantName": "Compassion Care",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Compassion Care",
+    "maskedSecretName": "Compassion Care",
+    "merchantId": "17dca546-8456-d5e1-9006-254fea58d4ea",
+    "category": "elder-care",
+    "date": "2026-12-05",
+    "time": "10:00 AM • 4h Shift • Assisted Care Center",
+    "amount": 2861,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "city": "Alleppey",
+    "durationMinutes": 240,
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "surfaceType": "",
+      "turfSize": "",
+      "facilityName": "Certified Post-Surgery & Senior Companion Care",
+      "refereeOrManager": "",
+      "totalUnits": 1,
+      "hourlyRate": 400,
+      "careLocation": "CARE_CENTER",
+      "yearsExperience": 6,
+      "ageGroups": [
+        "COMPANION",
+        "POST_SURGERY",
+        "VITALS",
+        "Stroke Rehab"
+      ],
+      "extraChildFee": 150,
+      "homeVisitFee": 0,
+      "languages": "English, Tamil, Hindi",
+      "customRateTiers": [
+        {
+          "hours": 4,
+          "isMonthly": false,
+          "label": "Half-Day Care",
+          "price": 1450
+        },
+        {
+          "hours": 12,
+          "isMonthly": false,
+          "label": "Day/Night Shift",
+          "price": 3800
+        },
+        {
+          "hours": 0,
+          "isMonthly": true,
+          "label": "Full-Time Monthly Care",
+          "price": 24000,
+          "monthlyFrom": "09:00",
+          "monthlyTo": "18:00"
+        }
+      ],
+      "cprFirstAidCertified": true,
+      "customCertCards": [
+        {
+          "id": "cert-1796443494111",
+          "label": "BLS Certified",
+          "subtitle": "Basic Life Support & Emergency Care",
+          "checked": true
+        }
+      ],
+      "caregiverQualification": "Certified Nurse (GNM/BSc)",
+      "offerRate": 349,
+      "maxChildren": 3,
+      "shiftDurationHours": 4,
+      "policeVerified": true,
+      "idVerified": true,
+      "availableDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "availableFrom": "08:00 AM",
+      "availableTo": "09:00 PM",
+      "gallery": [
+        "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=800&auto=format&fit=crop&q=80"
+      ],
+      "addons": [
+        {
+          "name": "BP & Sugar Monitoring Kit",
+          "price": 200,
+          "stockType": "REUSABLE",
+          "maxStock": 5,
+          "currentStock": 5
+        },
+        {
+          "name": "Wheelchair / Mobility Assist",
+          "price": 150,
+          "stockType": "REUSABLE",
+          "maxStock": 5,
+          "currentStock": 5
+        },
+        {
+          "name": "Doctor Video Tele-Consult",
+          "price": 300,
+          "stockType": "REUSABLE",
+          "maxStock": 5,
+          "currentStock": 5
+        }
+      ],
+      "equipmentAddons": "Daily Vitals Log, Family WhatsApp Updates, Medication Reminders",
+      "offerBadge": "First Care Deal",
+      "bannerTagline": "Verified Geriatric Caregivers • Compassionate Home Support",
+      "priceUnit": "monthly rent (all inclusive)",
+      "isTokenAdvanceEnabled": true,
+      "foodFacilityProvided": true,
+      "tenureDiscounts": {
+        "mo3": 5,
+        "mo3Pct": 5,
+        "mo3Price": 380,
+        "mo6": 10,
+        "mo6Pct": 10,
+        "mo6Price": 360,
+        "mo11": 15,
+        "mo11Pct": 15,
+        "mo11Price": 340
+      },
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "seniorAgeGroups": [
+        "60–70 yrs",
+        "70–80 yrs",
+        "80+ yrs"
+      ],
+      "_seniorAgeDraft": "",
+      "originalPrice": 400,
+      "bookingMode": "ONE_TIME",
+      "homeAddress": "",
+      "recurringDays": [],
+      "seniorsCount": 2,
+      "careFor": "Senior 1: Mother, Senior 2: Spouse / Self",
+      "seniorAgeRange": "Senior 1: 60–70 yrs, Senior 2: 60–70 yrs",
+      "mobilityLevel": "Bedridden / Wheelchair",
+      "careSpecializations": "Companion & Daily Aid, Bedridden / Post-Surgery",
+      "preferredGender": "Any",
+      "careNotes": "BP & Sugar Check",
+      "emergencyPhone": "4544333333"
+    },
+    "bookedAt": "2026-12-05T05:47:02.424Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2861,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2861,
+    "amountPaidByLeader": 2861,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796375451330",
+    "ref": "BK-4M51SC",
+    "serviceId": "list-1796363100756",
+    "serviceName": "Certified Infant & Toddler Sitter",
+    "merchantName": "SafeHands Nannies",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "SafeHands Nannies",
+    "maskedSecretName": "SafeHands Nannies",
+    "merchantId": "d3f460f8-bf3c-3e72-f822-f1ce090935de",
+    "category": "babysitting",
+    "date": "2026-12-04",
+    "time": "08:30 AM • 4h Shift • Home Visit",
+    "amount": 2094,
+    "selectedAddons": [
+      {
+        "name": "Evening / Late-Night Extension",
+        "price": 200,
+        "stockType": "REUSABLE",
+        "maxStock": 5,
+        "currentStock": 5
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "durationMinutes": 240,
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "surfaceType": "",
+      "turfSize": "",
+      "facilityName": "Certified Infant & Toddler Sitter",
+      "refereeOrManager": "",
+      "totalUnits": 1,
+      "hourlyRate": 350,
+      "shiftDurationHours": 4,
+      "maxChildren": 3,
+      "fullDayRate": 0,
+      "cprFirstAidCertified": true,
+      "customRateTiers": [
+        {
+          "hours": 4,
+          "isMonthly": false,
+          "label": "Half-Day Care",
+          "price": 1200
+        },
+        {
+          "hours": 8,
+          "isMonthly": false,
+          "label": "Full-Day Nanny",
+          "price": 2200
+        },
+        {
+          "hours": 0,
+          "isMonthly": true,
+          "label": "Full-Time Monthly",
+          "price": 18000,
+          "monthlyFrom": "08:00",
+          "monthlyTo": "22:00"
+        }
+      ],
+      "careMode": "AFTER_SCHOOL",
+      "careLocation": "HOME_VISIT",
+      "policeVerified": true,
+      "availableDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "yearsExperience": 5,
+      "ageGroups": [
+        "TODDLER",
+        "INFANT",
+        "Newborn (0–6m)"
+      ],
+      "extraChildFee": 100,
+      "homeVisitFee": 150,
+      "languages": "English, Tamil, Hindi",
+      "offerRate": 299,
+      "availableTo": "21:30",
+      "availableFrom": "08:30",
+      "idVerified": true,
+      "gallery": [
+        "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&auto=format&fit=crop&q=80"
+      ],
+      "addons": [
+        {
+          "name": "Evening / Late-Night Extension",
+          "price": 200,
+          "stockType": "REUSABLE",
+          "maxStock": 5,
+          "currentStock": 5
+        },
+        {
+          "name": "Homework & Reading Tutoring",
+          "price": 150,
+          "stockType": "REUSABLE",
+          "maxStock": 5,
+          "currentStock": 5
+        }
+      ],
+      "equipmentAddons": "Age-Safe Activity Kit, Hourly Photo Updates, Meal Warming Support",
+      "offerBadge": "First Sit Deal",
+      "bannerTagline": "Verified Pediatric-Trained Caregivers • Safe & Loving Home Care",
+      "priceUnit": "monthly rent (all inclusive)",
+      "isTokenAdvanceEnabled": true,
+      "foodFacilityProvided": true,
+      "tenureDiscounts": {
+        "mo3": 5,
+        "mo3Pct": 5,
+        "mo3Price": 333,
+        "mo6": 10,
+        "mo6Pct": 10,
+        "mo6Price": 315,
+        "mo11": 15,
+        "mo11Pct": 15,
+        "mo11Price": 298
+      },
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "originalPrice": 350,
+      "bookingMode": "ONE_TIME",
+      "homeAddress": "148u urbanrise appartment chennai paur",
+      "recurringDays": [],
+      "childrenCount": 1,
+      "ageBrackets": "Toddler (1–3 yrs)",
+      "careNotes": "my boy is too sensitive u can take to go out to stop while crying",
+      "emergencyPhone": "2445524522"
+    },
+    "bookedAt": "2026-12-04T09:10:51.330Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2094,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2094,
+    "amountPaidByLeader": 2094,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796277956591",
+    "ref": "BK-QS6JWF",
+    "serviceId": "list-1796271873643",
+    "serviceName": "Full Breed-Safe Spa & Haircut",
+    "merchantName": "Paws & Bubbles",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Paws & Bubbles",
+    "maskedSecretName": "Paws & Bubbles",
+    "merchantId": "c26fec4d-6ff6-5b1e-fc3a-294596b2f346",
+    "category": "pet-grooming",
+    "date": "2026-12-03",
+    "time": "02:00 PM (90 mins)",
+    "amount": 2621,
+    "selectedAddons": [
+      {
+        "name": "Undercoat De-shedding Treatment",
+        "price": 399
+      },
+      {
+        "name": "Teeth Brushing & Fresh Breath Gel",
+        "price": 199
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "durationMinutes": 90,
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "addons": [
+        {
+          "name": "Tick & Flea Medicated Bath",
+          "price": 299
+        },
+        {
+          "name": "Undercoat De-shedding Treatment",
+          "price": 399
+        },
+        {
+          "name": "Teeth Brushing & Fresh Breath Gel",
+          "price": 199
+        }
+      ],
+      "selectedAddons": [
+        {
+          "name": "Undercoat De-shedding Treatment",
+          "price": 399
+        },
+        {
+          "name": "Teeth Brushing & Fresh Breath Gel",
+          "price": 199
+        }
+      ],
+      "addonsCost": 598,
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "petGrooming": {
+        "packageId": "list-1796271873643",
+        "packageName": "Full Breed-Safe Spa & Haircut",
+        "petType": "DOG",
+        "petSize": "MEDIUM",
+        "petCount": 1,
+        "dogCount": 1,
+        "dogSize": "MEDIUM",
+        "catCount": 0,
+        "petName": "chotu",
+        "visitMode": "IN_SALON",
+        "date": "2026-12-03",
+        "time": "02:00 PM",
+        "duration": 90,
+        "contactPhone": "9493972852",
+        "vaccinationConfirmed": true,
+        "coatNotes": "nothing freindly type",
+        "addons": [
+          {
+            "name": "Undercoat De-shedding Treatment",
+            "price": 399
+          },
+          {
+            "name": "Teeth Brushing & Fresh Breath Gel",
+            "price": 199
+          }
+        ]
+      }
+    },
+    "bookedAt": "2026-12-03T06:05:56.591Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2621,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2621,
+    "amountPaidByLeader": 2621,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796203901882",
+    "ref": "BK-UX2CM1",
+    "serviceId": "list-1796193844246",
+    "serviceName": "STC 55+ Soundproof 4-Mic Audio Podcast Booth",
+    "merchantName": "AudioWave Cast",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "AudioWave Cast",
+    "maskedSecretName": "AudioWave Cast",
+    "merchantId": "57f6b4ae-1c14-cba8-72b2-51a96c88cb20",
+    "category": "podcast",
+    "date": "2026-12-02",
+    "time": "10:00 AM (1h)",
+    "amount": 2978,
+    "selectedAddons": [
+      {
+        "name": "Audio Mixing, Mastering & Noise Cleanup",
+        "price": 1200
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "Beta Softnet (OPC) Pvt Ltd",
+    "metadata": {
+      "addons": [
+        {
+          "name": "Audio Mixing, Mastering & Noise Cleanup",
+          "price": 1200
+        },
+        {
+          "name": "Remote Guest Mix-Minus (Riverside / Zoom) ",
+          "price": 500
+        }
+      ],
+      "selectedAddons": [
+        {
+          "name": "Audio Mixing, Mastering & Noise Cleanup",
+          "price": 1200
+        }
+      ],
+      "addonsCost": 1200,
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "workspaceBooking": {
+        "unitId": "list-1796193844246",
+        "unitName": "STC 55+ Soundproof 4-Mic Audio Podcast Booth",
+        "workspaceType": "HOT_DESK",
+        "workspaceMode": "ROOM_LEASE",
+        "pricingMode": "HOURLY",
+        "date": "2026-12-02",
+        "startTime": "10:00 AM",
+        "hours": 1,
+        "seatsCount": 1,
+        "addons": [
+          {
+            "name": "Audio Mixing, Mastering & Noise Cleanup",
+            "price": 1200
+          }
+        ],
+        "unitRate": 1299,
+        "contactPhone": "46643634643",
+        "companyNotes": "Beta Softnet (OPC) Pvt Ltd",
+        "floorSize": "1st Floor • 300 sq.ft",
+        "workspaceRules": "15 mins setup buffer included. No outside footwear on acoustic carpet. Overtime ₹400/15 mins."
+      }
+    },
+    "bookedAt": "2026-12-02T09:31:41.882Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2978,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2978,
+    "amountPaidByLeader": 2978,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796189313295",
+    "ref": "BK-H05AB8",
+    "serviceId": "list-1796188858335",
+    "serviceName": "30-Seater Smart Classroom & Training Lab",
+    "merchantName": "EduPro Sessions",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "EduPro Sessions",
+    "maskedSecretName": "EduPro Sessions",
+    "merchantId": "198bd77a-f881-cbf5-86f4-97104d9cd3c6",
+    "category": "training",
+    "date": "2026-12-02",
+    "time": "Monthly Lease",
+    "amount": 137499,
+    "selectedAddons": [
+      {
+        "name": "Notepads, Pens & Welcome Kit (30 Pax)",
+        "price": 1500
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHN@bnxmail.com",
+    "notes": "Beta Softnet OPC) Pvt Itd",
+    "metadata": {
+      "addons": [
+        {
+          "name": "Notepads, Pens & Welcome Kit (30 Pax)",
+          "price": 1500
+        },
+        {
+          "name": "Lunch & Evening Tea Package",
+          "price": 3500
+        }
+      ],
+      "selectedAddons": [
+        {
+          "name": "Notepads, Pens & Welcome Kit (30 Pax)",
+          "price": 1500
+        }
+      ],
+      "addonsCost": 1500,
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "workspaceBooking": {
+        "unitId": "list-1796188858335",
+        "unitName": "30-Seater Smart Classroom & Training Lab",
+        "workspaceType": "TRAINING_ROOM",
+        "workspaceMode": "ROOM_LEASE",
+        "pricingMode": "MONTHLY",
+        "date": "2026-12-02",
+        "startTime": "09:00 AM",
+        "hours": 10,
+        "seatsCount": 1,
+        "selectedLayout": "Classroom",
+        "addons": [
+          {
+            "name": "Notepads, Pens & Welcome Kit (30 Pax)",
+            "price": 1500
+          }
+        ],
+        "unitRate": 1250,
+        "contactPhone": "54554355435",
+        "companyNotes": "Beta Softnet OPC) Pvt Itd",
+        "floorSize": "1st Floor • 850 sq.ft",
+        "workspaceRules": "Laptops & chargers permitted at all desks. Keep lab pathways clear. Reception QR check-in mandatory."
+      }
+    },
+    "bookedAt": "2026-12-02T05:28:33.295Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 137499,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 137499,
+    "amountPaidByLeader": 137499,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796187856700",
+    "ref": "BK-UBWD8B",
+    "serviceId": "list-1796187286623",
+    "serviceName": "100-Seater Grand Auditorium & Conference Hall",
+    "merchantName": "Summit Conference",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Summit Conference",
+    "maskedSecretName": "Summit Conference",
+    "merchantId": "da471c80-e77f-f2a6-955b-fa486a1838a4",
+    "category": "conference",
+    "date": "2026-12-02",
+    "time": "10:00 AM (Full-Day (8h))",
+    "amount": 27168,
+    "selectedAddons": [
+      {
+        "name": "High-Tea & Snacks Buffet (50 Pax)",
+        "price": 4500
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHNUKUMAR@bnxmail.com",
+    "notes": "Beta Softnet (OPC) Pvt Ltd",
+    "metadata": {
+      "addons": [
+        {
+          "name": "High-Tea & Snacks Buffet (50 Pax)",
+          "price": 4500
+        },
+        {
+          "name": "4K Multi-Cam Livestream Setup",
+          "price": 6000
+        }
+      ],
+      "selectedAddons": [
+        {
+          "name": "High-Tea & Snacks Buffet (50 Pax)",
+          "price": 4500
+        }
+      ],
+      "addonsCost": 4500,
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "workspaceBooking": {
+        "unitId": "list-1796187286623",
+        "unitName": "100-Seater Grand Auditorium & Conference Hall",
+        "workspaceType": "CONFERENCE_HALL",
+        "workspaceMode": "ROOM_LEASE",
+        "pricingMode": "FULL_DAY",
+        "date": "2026-12-02",
+        "startTime": "10:00 AM",
+        "hours": 8,
+        "seatsCount": 1,
+        "selectedLayout": "Classroom",
+        "addons": [
+          {
+            "name": "High-Tea & Snacks Buffet (50 Pax)",
+            "price": 4500
+          }
+        ],
+        "unitRate": 2999,
+        "contactPhone": "8293934425",
+        "companyNotes": "Beta Softnet (OPC) Pvt Ltd",
+        "floorSize": "3rd Floor • 2,500 sq.ft",
+        "workspaceRules": "AV tech check 30 mins prior to event. Outside catering requires prior approval. Valid Govt ID at reception."
+      }
+    },
+    "bookedAt": "2026-12-02T05:04:16.701Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 27168,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 27168,
+    "amountPaidByLeader": 27168,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796185028936",
+    "ref": "BK-5GZ5BM",
+    "serviceId": "list-1796184296780",
+    "serviceName": "10-Seater Executive Glass Boardroom",
+    "merchantName": "Boardroom Plus",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Boardroom Plus",
+    "maskedSecretName": "Boardroom Plus",
+    "merchantId": "082299ad-a075-b9ab-1ff9-f34412da2720",
+    "category": "meeting-room",
+    "date": "2026-12-02",
+    "time": "10:00 AM (4h)",
+    "amount": 4394,
+    "selectedAddons": [
+      {
+        "name": "4K Webcam & Pro Mic Kit",
+        "price": 499
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHNUR@bnxmail.com",
+    "notes": "Beta Softnet Pvt Ltd",
+    "metadata": {
+      "addons": [
+        {
+          "name": "Working Lunch & Snacks Box (Per Person)",
+          "price": 299
+        },
+        {
+          "name": "4K Webcam & Pro Mic Kit",
+          "price": 499
+        }
+      ],
+      "selectedAddons": [
+        {
+          "name": "4K Webcam & Pro Mic Kit",
+          "price": 499
+        }
+      ],
+      "addonsCost": 499,
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "workspaceBooking": {
+        "unitId": "list-1796184296780",
+        "unitName": "10-Seater Executive Glass Boardroom",
+        "workspaceType": "MEETING_ROOM",
+        "workspaceMode": "ROOM_LEASE",
+        "pricingMode": "HOURLY",
+        "date": "2026-12-02",
+        "startTime": "10:00 AM",
+        "hours": 4,
+        "seatsCount": 1,
+        "addons": [
+          {
+            "name": "4K Webcam & Pro Mic Kit",
+            "price": 499
+          }
+        ],
+        "unitRate": 800,
+        "contactPhone": "4342",
+        "companyNotes": "Beta Softnet Pvt Ltd",
+        "floorSize": "2nd Floor • 350 sq.ft",
+        "workspaceRules": "Valid Govt ID required at reception. 15 mins buffer before/after slot. Outside food not allowed inside boardroom."
+      }
+    },
+    "bookedAt": "2026-12-02T04:17:08.936Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 4394,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 4394,
+    "amountPaidByLeader": 4394,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796117466941",
+    "ref": "BK-SMZMPH",
+    "serviceId": "list-1796100896801",
+    "serviceName": "Open Creative Hot Desk Lounge",
+    "merchantName": "Co-working Space - chennai anna nager",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Co-working Space - chennai anna nager",
+    "maskedSecretName": "Co-working Space - chennai anna nager",
+    "merchantId": "2add955b-f1c9-4fac-1a52-e6dd19887ed4",
+    "category": "coworking",
+    "date": "2026-12-01",
+    "time": "Day Pass (1 Seat)",
+    "amount": 737,
+    "selectedAddons": [
+      {
+        "name": "Personal Locker Access",
+        "price": 100
+      }
+    ],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "addons": [
+        {
+          "name": "27\" 4K External Monitor",
+          "price": 250
+        },
+        {
+          "name": "Personal Locker Access",
+          "price": 100
+        }
+      ],
+      "selectedAddons": [
+        {
+          "name": "Personal Locker Access",
+          "price": 100
+        }
+      ],
+      "addonsCost": 100,
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "workspaceBooking": {
+        "unitId": "list-1796100896801",
+        "unitName": "Open Creative Hot Desk Lounge",
+        "workspaceType": "HOT_DESK",
+        "workspaceMode": "SEAT_PASS",
+        "pricingMode": "DAY_PASS",
+        "date": "2026-12-01",
+        "startTime": "09:00 AM",
+        "hours": 10,
+        "seatsCount": 1,
+        "addons": [
+          {
+            "name": "Personal Locker Access",
+            "price": 100
+          }
+        ],
+        "unitRate": 500,
+        "contactPhone": "54334646",
+        "companyNotes": "",
+        "floorSize": "2nd Floor • 1,400 sq.ft",
+        "workspaceRules": "Valid Govt ID at reception, silent call zones enforced"
+      }
+    },
+    "bookedAt": "2026-12-01T09:31:06.941Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 737,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 737,
+    "amountPaidByLeader": 737,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796031836841",
+    "ref": "BK-5YTKGQ",
+    "serviceId": "studio-1796013460795",
+    "serviceName": "Cyclorama Floor A — Daylight & Strobe Bay (Unlimited Photos (3h))",
+    "merchantName": "Shutter Studio",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Shutter Studio",
+    "maskedSecretName": "Shutter Studio",
+    "merchantId": "b5223c3a-18dd-2e6d-d7e6-d9f9af88120e",
+    "category": "studio",
+    "date": "2026-11-30",
+    "time": "02:00 PM (Unlimited Photos (3h))",
+    "amount": 18496,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHNR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "studioBooking": {
+        "floorId": "studio-1796013460795",
+        "floorName": "Cyclorama Floor A — Daylight & Strobe Bay",
+        "studioType": "PHOTOGRAPHY",
+        "bookingMode": "UNLIMITED_PHOTOS",
+        "extraCrewFee": 0,
+        "date": "2026-11-30",
+        "startTime": "02:00 PM",
+        "hours": 3,
+        "hourlyRate": 1200,
+        "cleaningFee": 50,
+        "crewSize": 4,
+        "contactPhone": "45454334",
+        "shootPurpose": "",
+        "addonGear": {
+          "name": "Godox RGB Tube Light Kit, Seamless Backdrop Paper Pull",
+          "price": 600
+        },
+        "addons": [
+          {
+            "name": "Godox RGB Tube Light Kit",
+            "price": 300,
+            "billingMode": "FLAT",
+            "stockType": "REUSABLE",
+            "maxStock": 5,
+            "currentStock": 5,
+            "refilledAt": 0
+          },
+          {
+            "name": "Seamless Backdrop Paper Pull",
+            "price": 300,
+            "billingMode": "FLAT",
+            "stockType": "REUSABLE",
+            "maxStock": 5,
+            "currentStock": 5,
+            "refilledAt": 0
+          }
+        ],
+        "floorSize": "1200 sq.ft",
+        "studioRules": "Shoe covers mandatory on white cyc wall, no outside food/drinks near lighting rigs, 15-min wrap-up buffer included, overtime billed at 1.5x/hr."
+      }
+    },
+    "bookedAt": "2026-11-30T09:43:56.841Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 18496,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 18496,
+    "amountPaidByLeader": 18496,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796026911628",
+    "ref": "BK-4XZEIN",
+    "serviceId": "studio-1796013460795",
+    "serviceName": "Cyclorama Floor A — Daylight & Strobe Bay (1h)",
+    "merchantName": "Shutter Studio",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Shutter Studio",
+    "maskedSecretName": "Shutter Studio",
+    "merchantId": "b5223c3a-18dd-2e6d-d7e6-d9f9af88120e",
+    "category": "studio",
+    "date": "2026-11-30",
+    "time": "10:00 AM (1 hrs)",
+    "amount": 1858,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "+91 99887 76655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "studioBooking": {
+        "floorId": "studio-1796013460795",
+        "floorName": "Cyclorama Floor A — Daylight & Strobe Bay",
+        "studioType": "PHOTOGRAPHY",
+        "date": "2026-11-30",
+        "startTime": "10:00 AM",
+        "hours": 1,
+        "hourlyRate": 1200,
+        "cleaningFee": 50,
+        "crewSize": 10,
+        "contactPhone": "99323232322",
+        "shootPurpose": "",
+        "addonGear": {
+          "name": "Seamless Backdrop Paper Pull",
+          "price": 300
+        },
+        "addons": [
+          {
+            "name": "Seamless Backdrop Paper Pull",
+            "price": 300,
+            "billingMode": "FLAT",
+            "stockType": "REUSABLE",
+            "maxStock": 5,
+            "currentStock": 5,
+            "refilledAt": 0
+          }
+        ],
+        "floorSize": "1200 sq.ft",
+        "studioRules": "Shoe covers mandatory on white cyc wall, no outside food/drinks near lighting rigs, 15-min wrap-up buffer included, overtime billed at 1.5x/hr."
+      }
+    },
+    "bookedAt": "2026-11-30T08:21:51.628Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 1858,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 1858,
+    "amountPaidByLeader": 1858,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
     "id": "1795864654131",
     "ref": "BK-9ENEH7",
     "serviceId": "svc-1795854598473",

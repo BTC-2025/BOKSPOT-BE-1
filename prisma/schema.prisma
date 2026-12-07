@@ -461,3 +461,51 @@ enum NotificationType {
   CHECKIN_SUCCESS
   REVIEW_REQUEST
 }
+
+enum TaskOwnerType {
+  CUSTOMER
+  MERCHANT
+}
+
+model TaskList {
+  id        String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  ownerType TaskOwnerType @default(CUSTOMER) @map("owner_type")
+  ownerId   String        @map("owner_id") @db.Uuid
+  name      String
+  position  Int           @default(0)
+  createdAt DateTime      @default(now()) @map("created_at")
+  updatedAt DateTime      @updatedAt @map("updated_at")
+  tasks     Task[]
+
+  @@index([ownerType, ownerId])
+  @@map("task_lists")
+}
+
+model Task {
+  id           String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId       String        @map("user_id") @db.Uuid
+  ownerType    TaskOwnerType @default(CUSTOMER) @map("owner_type")
+  ownerId      String        @map("owner_id") @db.Uuid
+  branchId     String?       @map("branch_id") @db.Uuid
+  assignedToId String?       @map("assigned_to_id") @db.Uuid
+  listId       String?       @map("list_id") @db.Uuid
+  title        String
+  notes        String?
+  subtasks     Json?
+  dueAt        DateTime?     @map("due_at")
+  starred      Boolean       @default(false)
+  completed    Boolean       @default(false)
+  completedAt  DateTime?     @map("completed_at")
+  repeat       String        @default("none")
+  position     Int           @default(0)
+  bookingId    String?       @map("booking_id")
+  source       String        @default("manual")
+  autoKey      String?       @map("auto_key")
+  createdAt    DateTime      @default(now()) @map("created_at")
+  updatedAt    DateTime      @updatedAt @map("updated_at")
+  list         TaskList?     @relation(fields: [listId], references: [id], onDelete: SetNull)
+
+  @@unique([ownerType, ownerId, autoKey])
+  @@index([ownerType, ownerId, completed])
+  @@map("tasks")
+}
