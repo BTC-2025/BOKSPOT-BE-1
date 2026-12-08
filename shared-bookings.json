@@ -1,5 +1,185 @@
 [
   {
+    "id": "1796644066293",
+    "ref": "BK-VH108U",
+    "serviceId": "list-1796471183197",
+    "serviceName": "Royal Wedding Full Planning (100 Guests)",
+    "merchantName": "Elite Planners",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Elite Planners",
+    "maskedSecretName": "Elite Planners",
+    "merchantId": "c8dc997b-0599-73ae-4e5f-a55cb6cbdf85",
+    "category": "event-organizer",
+    "date": "2026-12-14",
+    "time": "Wedding & Reception • 100 Guests • Our Venue",
+    "amount": 43250,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "city": "Chennai",
+    "durationMinutes": 480,
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "8486495684",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "crewSize": 8,
+      "eventTypes": [
+        "Wedding & Reception",
+        "Birthday & Private Party",
+        "Corporate & Conferences",
+        "Engagement & Sangeet",
+        "Baby Shower"
+      ],
+      "_eventTypeDraft": "",
+      "eventVenueType": "BOTH",
+      "eventServicesOffered": [
+        "Decor",
+        "Lighting",
+        "Catering",
+        "DJ & Sound",
+        "Photography",
+        "MC / Host",
+        "Mehendi Artist",
+        "Photo Booth"
+      ],
+      "_serviceDraft": "",
+      "offerRate": 38250,
+      "extraGuestFee": 350,
+      "customCharges": [
+        {
+          "id": "chg-1796470791735",
+          "label": "Setup & Teardown Fee",
+          "amount": 3000,
+          "unit": "FLAT",
+          "required": true
+        },
+        {
+          "id": "chg-1796470821785",
+          "label": "Overtime",
+          "amount": 2000,
+          "unit": "PER_HOUR",
+          "required": false
+        },
+        {
+          "id": "chg-1796470852296",
+          "label": "Weekend / Peak Day",
+          "amount": 4999,
+          "unit": "FLAT",
+          "required": true
+        }
+      ],
+      "travelCharge": 2500,
+      "maxEventsPerDay": 2,
+      "serviceCity": "Madurai ",
+      "gallery": [],
+      "addons": [
+        {
+          "name": "Live Brand",
+          "price": 25000
+        },
+        {
+          "name": "Photo Booth",
+          "price": 8000,
+          "stockType": "REUSABLE"
+        },
+        {
+          "name": "Cold Pyro / Fireworks",
+          "price": 12000
+        },
+        {
+          "name": "Bridal Entry Setup",
+          "price": 6000
+        }
+      ],
+      "equipmentAddons": "Stage & Mandap Decor, Floral Entrance, Ambient Lighting, Day-of Coordinator, Guest Welcome Desk, Sound System",
+      "offerBadge": "Early Bird 15% Off",
+      "bannerTagline": "Your Dream Event, Perfectly Planned",
+      "priceUnit": "monthly rent (all inclusive)",
+      "isTokenAdvanceEnabled": true,
+      "foodFacilityProvided": true,
+      "tenureDiscounts": {
+        "mo3": 5,
+        "mo3Pct": 5,
+        "mo6": 10,
+        "mo6Pct": 10,
+        "mo11": 15,
+        "mo11Pct": 15
+      },
+      "gstEnabled": false,
+      "gstPercentage": 0,
+      "bufferDays": 1,
+      "blockedDates": [],
+      "selectedAddons": [],
+      "eventType": "Wedding & Reception",
+      "venueMode": "OUR_VENUE",
+      "homeAddress": "Elite Planners Venue",
+      "guestCount": 100,
+      "careNotes": "vniiufvnevef",
+      "emergencyPhone": "8486495684",
+      "eventOrganizerBooking": true,
+      "eventBasePrice": 45000,
+      "eventAddons": [],
+      "eventOptionalCharges": {
+        "chg-1796470821785": true
+      },
+      "eventChargeQuantities": {
+        "chg-1796470821785": 1
+      },
+      "eventBreakdown": {
+        "baseTotal": 38250,
+        "rawBase": 45000,
+        "baseGuests": 100,
+        "extraGuestsCount": 0,
+        "extraFee": 350,
+        "extraGuestsTotal": 0,
+        "travelTotal": 0,
+        "travelLabel": "Travel / Outstation charge",
+        "addonsTotal": 0,
+        "chosenAddons": [],
+        "requiredCharges": [
+          {
+            "label": "Setup & Teardown Fee",
+            "amount": 3000,
+            "unit": "FLAT",
+            "unitText": "flat",
+            "quantity": 1
+          }
+        ],
+        "requiredChargesTotal": 3000,
+        "optionalCharges": [
+          {
+            "label": "Overtime",
+            "amount": 2000,
+            "unit": "PER_HOUR",
+            "unitText": "/ hr",
+            "quantity": 1
+          }
+        ],
+        "optionalChargesTotal": 2000,
+        "grandTotal": 43250,
+        "advanceAmount": 12975,
+        "advancePct": 30,
+        "balanceDue": 30275,
+        "discount": 6750,
+        "hasOffer": true,
+        "dealLabel": "Early Bird 15% Off",
+        "eventDate": "2026-12-14",
+        "isWeekendEvent": false
+      }
+    },
+    "bookedAt": "2026-12-07T11:47:46.294Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 43250,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 43250,
+    "amountPaidByLeader": 43250,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
     "id": "1796631390040",
     "ref": "BK-R9BUR2",
     "serviceId": "list-1796471183197",

@@ -1,5 +1,41 @@
 [
   {
+    "id": "svc-1796702439824",
+    "merchantId": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
+    "name": "Temple Dharshan Booking",
+    "slug": "temple-dharshan-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Tirumala Balaji Darshan",
+      "originalCategory": "Temple Dharshan Booking",
+      "listings": []
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Temple Dharshan Booking",
+      "slug": "temple-dharshan-booking"
+    },
+    "merchant": {
+      "id": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
+      "name": "Tirumala Balaji Darshan",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-08T04:00:39.825Z"
+  },
+  {
     "id": "svc-1796461294789",
     "merchantId": "c8dc997b-0599-73ae-4e5f-a55cb6cbdf85",
     "name": "Event Organizer Booking",
