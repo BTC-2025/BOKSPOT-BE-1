@@ -1,5 +1,2744 @@
 [
   {
+    "id": "1797941309441",
+    "ref": "BK-GP725R",
+    "serviceId": "list_1797939185264",
+    "serviceName": "Hyundai Creta SX Automatic / Maruti Swift",
+    "merchantName": "DriveEasy SelfDrive",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "DriveEasy SelfDrive",
+    "maskedSecretName": "DriveEasy SelfDrive",
+    "merchantId": "82e436b6-169b-56bc-ab00-1d1d3bee335f",
+    "category": "SELF-DRIVE CAR RENTAL",
+    "date": "2026-12-23",
+    "time": "09:00 AM • 3 Days • 1 Unit • Hub Pickup",
+    "amount": 17699,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNUKUMARKR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "car-rental",
+      "brandModel": "Hyundai • 2025 Petrol Automatic",
+      "stockUnits": 3,
+      "minOrderQty": 1,
+      "engineCc": "648cc",
+      "carBodyType": "SUV",
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "seatingCapacity": "5-Seater",
+      "fastagIncluded": true,
+      "kmLimitPerDay": 250,
+      "extraKmRate": 12,
+      "fuelPolicy": "Level-to-Level",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "hourly_and_daily",
+      "hourlyRate": 299,
+      "dailyRate": 2499,
+      "weekendRate": 0,
+      "securityDeposit": 3000,
+      "depositMode": "per_booking",
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 250,
+      "includedKit": [
+        "Active FASTag",
+        "Original RC & Insurance",
+        "Spare Tyre & Jack",
+        "24x7 Roadside Assistance"
+      ],
+      "addons": [
+        {
+          "name": "ISOFIX Child Baby Seat × 1",
+          "price": 747,
+          "qty": 1
+        },
+        {
+          "name": "Unlimited KM Upgrade × 1",
+          "price": 1797,
+          "qty": 1
+        },
+        {
+          "name": "Roof Luggage Carrier × 2",
+          "price": 1794,
+          "qty": 2
+        },
+        {
+          "name": "Damage Waiver Protection",
+          "price": 597,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 3000,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "pickupTimeSlots": [
+        "08:00 AM",
+        "09:00 AM",
+        "10:00 AM",
+        "11:00 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "04:00 PM",
+        "06:00 PM",
+        "08:00 PM"
+      ],
+      "deliveryFee": 499,
+      "operatorAvailable": true,
+      "operatorFee": 1200,
+      "kycRequirement": "driving_license",
+      "customKycText": "",
+      "damageWaiverAvailable": true,
+      "damageWaiverFee": 199,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "car-rental",
+        "durationMode": "daily",
+        "days": 3,
+        "hours": 0,
+        "qty": 1,
+        "pickupDate": "2026-12-23",
+        "pickupTime": "09:00 AM",
+        "handoverMode": "hub_pickup",
+        "includeOperator": false,
+        "includeDamageWaiver": true,
+        "securityDeposit": 3000,
+        "taxableSubtotal": 12432,
+        "kycRequirement": "driving_license",
+        "customKycText": "",
+        "kycDocNumber": "ewfwf",
+        "lateFeePerHour": 250
+      },
+      "visitDate": "2026-12-23",
+      "date": "2026-12-23",
+      "guestCount": 1,
+      "selectedSlot": "09:00 AM • 3 Days • 1 Unit • Hub Pickup",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "ISOFIX Child Baby Seat × 1",
+            "price": 747,
+            "qty": 1
+          },
+          {
+            "name": "Unlimited KM Upgrade × 1",
+            "price": 1797,
+            "qty": 1
+          },
+          {
+            "name": "Roof Luggage Carrier × 2",
+            "price": 1794,
+            "qty": 2
+          },
+          {
+            "name": "Damage Waiver Protection",
+            "price": 597,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 3000,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 2238,
+      "totalAmount": 17670
+    },
+    "bookedAt": "2026-12-22T12:08:29.441Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 17699,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 17699,
+    "amountPaidByLeader": 17699,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797938315528",
+    "ref": "BK-7ONDW1",
+    "serviceId": "list_1797937367104",
+    "serviceName": "Honda Activa 6G / Royal Enfield Classic 350",
+    "merchantName": "Zoom2Wheelers",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Zoom2Wheelers",
+    "maskedSecretName": "Zoom2Wheelers",
+    "merchantId": "3169534f-0d6e-5f83-9471-8888d35f2cd4",
+    "category": "BIKE & SCOOTER RENTAL",
+    "date": "2026-12-22",
+    "time": "08:00 AM • 8 Hrs • 1 Unit • Hub Pickup",
+    "amount": 2171,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNUKUMARKR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "bike-rental",
+      "brandModel": "Honda • 110cc BS6 Gearless",
+      "stockUnits": 8,
+      "minOrderQty": 1,
+      "engineCc": "110cc",
+      "bikeType": "Gearless Scooter",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 5,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "hourly_and_daily",
+      "hourlyRate": 79,
+      "dailyRate": 499,
+      "weekendRate": 0,
+      "securityDeposit": 1000,
+      "depositMode": "per_unit",
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 50,
+      "includedKit": [
+        "1 ISI Certified Helmet",
+        "Original RC & Insurance Copy",
+        "First-Aid & Tool Kit"
+      ],
+      "addons": [
+        {
+          "name": "Extra Pillion Helmet × 1",
+          "price": 49,
+          "qty": 1
+        },
+        {
+          "name": "Mobile Mount & USB Charger × 1",
+          "price": 49,
+          "qty": 1
+        },
+        {
+          "name": "Waterproof Rain Poncho × 1",
+          "price": 39,
+          "qty": 1
+        },
+        {
+          "name": "Damage Waiver Protection",
+          "price": 199,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 1000,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "pickupTimeSlots": [
+        "08:00 AM",
+        "09:00 AM",
+        "10:00 AM",
+        "11:00 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "04:00 PM",
+        "06:00 PM",
+        "08:00 PM"
+      ],
+      "deliveryFee": 199,
+      "operatorAvailable": false,
+      "operatorFee": 0,
+      "kycRequirement": "driving_license",
+      "customKycText": "",
+      "damageWaiverAvailable": true,
+      "damageWaiverFee": 199,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "bike-rental",
+        "durationMode": "hourly",
+        "days": 0,
+        "hours": 8,
+        "qty": 1,
+        "pickupDate": "2026-12-22",
+        "pickupTime": "08:00 AM",
+        "handoverMode": "hub_pickup",
+        "includeOperator": false,
+        "includeDamageWaiver": true,
+        "securityDeposit": 1000,
+        "taxableSubtotal": 968,
+        "kycRequirement": "driving_license",
+        "customKycText": "",
+        "kycDocNumber": "dcdwdwwd",
+        "lateFeePerHour": 50
+      },
+      "visitDate": "2026-12-22",
+      "date": "2026-12-22",
+      "guestCount": 1,
+      "selectedSlot": "08:00 AM • 8 Hrs • 1 Unit • Hub Pickup",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Extra Pillion Helmet × 1",
+            "price": 49,
+            "qty": 1
+          },
+          {
+            "name": "Mobile Mount & USB Charger × 1",
+            "price": 49,
+            "qty": 1
+          },
+          {
+            "name": "Waterproof Rain Poncho × 1",
+            "price": 39,
+            "qty": 1
+          },
+          {
+            "name": "Damage Waiver Protection",
+            "price": 199,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 1000,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 174,
+      "totalAmount": 2142
+    },
+    "bookedAt": "2026-12-22T11:18:35.528Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2171,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2171,
+    "amountPaidByLeader": 2171,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797928696394",
+    "ref": "BK-T26C0H",
+    "serviceId": "list_1797923986806",
+    "serviceName": "Cushioned Banquet Chairs / 10x10 Canopy Tent",
+    "merchantName": "Party Supply Co",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Party Supply Co",
+    "maskedSecretName": "Party Supply Co",
+    "merchantId": "8ca6acea-f6bf-dfa4-28f8-3e0bb5045924",
+    "category": "EVENT EQUIPMENT",
+    "date": "2026-12-23",
+    "time": "02:00 PM • 2 Days • 110 Units • Delivery",
+    "amount": 31382,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNUKUMARKR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "event-equip",
+      "brandModel": "EventPro • Heavy-Duty Steel",
+      "stockUnits": 200,
+      "minOrderQty": 10,
+      "engineCc": "648cc",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 8,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "daily_only",
+      "hourlyRate": 0,
+      "dailyRate": 85,
+      "weekendRate": 0,
+      "securityDeposit": 1500,
+      "depositMode": "per_booking",
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 50,
+      "includedKit": [
+        "Cleaned & Sanitized Units",
+        "Protective Covers",
+        "Tie-Down Weights"
+      ],
+      "addons": [
+        {
+          "name": "White Stretch Chair Covers × 2",
+          "price": 100,
+          "qty": 2
+        },
+        {
+          "name": "On-Site Setup & Teardown Crew × 4",
+          "price": 6000,
+          "qty": 4
+        },
+        {
+          "name": "Doorstep / Venue Delivery",
+          "price": 499,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 1500,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "delivery",
+        "hub_pickup"
+      ],
+      "pickupTimeSlots": [
+        "08:00 AM",
+        "09:00 AM",
+        "10:00 AM",
+        "11:00 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "04:00 PM",
+        "06:00 PM",
+        "08:00 PM"
+      ],
+      "deliveryFee": 499,
+      "operatorAvailable": false,
+      "operatorFee": 1500,
+      "kycRequirement": "govt_id",
+      "customKycText": "",
+      "damageWaiverAvailable": false,
+      "damageWaiverFee": 199,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "event-equip",
+        "durationMode": "daily",
+        "days": 2,
+        "hours": 0,
+        "qty": 110,
+        "pickupDate": "2026-12-23",
+        "pickupTime": "02:00 PM",
+        "handoverMode": "delivery",
+        "deliveryAddress": "csr marrage hall madurai ",
+        "includeOperator": false,
+        "includeDamageWaiver": false,
+        "securityDeposit": 1500,
+        "taxableSubtotal": 25299,
+        "kycRequirement": "govt_id",
+        "customKycText": "",
+        "kycDocNumber": "visnndn",
+        "lateFeePerHour": 50
+      },
+      "visitDate": "2026-12-23",
+      "date": "2026-12-23",
+      "guestCount": 110,
+      "selectedSlot": "02:00 PM • 2 Days • 110 Units • Delivery",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "White Stretch Chair Covers × 2",
+            "price": 100,
+            "qty": 2
+          },
+          {
+            "name": "On-Site Setup & Teardown Crew × 4",
+            "price": 6000,
+            "qty": 4
+          },
+          {
+            "name": "Doorstep / Venue Delivery",
+            "price": 499,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 1500,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 4554,
+      "totalAmount": 31353
+    },
+    "bookedAt": "2026-12-22T08:38:16.394Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 31382,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 31382,
+    "amountPaidByLeader": 31382,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797923214779",
+    "ref": "BK-012W9Z",
+    "serviceId": "list_1797913591787",
+    "serviceName": "JBL EON 2000W Party PA + Dual Wireless Mics",
+    "merchantName": "Bass Drop Audio",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Bass Drop Audio",
+    "maskedSecretName": "Bass Drop Audio",
+    "merchantId": "a6020993-655b-a8ae-9571-5fe2d048fee4",
+    "category": "SOUND SYSTEM RENTAL",
+    "date": "2026-12-22",
+    "time": "08:00 AM • 3 Days • 2 Units • Hub Pickup",
+    "amount": 32608,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "RAVI KUMAR",
+    "customerPhone": "9988776655",
+    "customerEmail": "RAVIKR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "sound-system",
+      "brandModel": "JBL Pro • 2000W Active PA",
+      "stockUnits": 4,
+      "minOrderQty": 1,
+      "engineCc": "648cc",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 8,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "hourly_and_daily",
+      "hourlyRate": 300,
+      "dailyRate": 3499,
+      "weekendRate": 3000,
+      "securityDeposit": 2500,
+      "depositMode": "per_booking",
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 350,
+      "includedKit": [
+        "2 Active PA Speakers",
+        "8-Channel Mixer",
+        "2 Wireless Handheld Mics",
+        "Speaker Stands & XLR Cables"
+      ],
+      "addons": [
+        {
+          "name": "Extra 18\" Powered Subwoofer × 1",
+          "price": 4497,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 2500,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "pickupTimeSlots": [
+        "08:00 AM",
+        "09:00 AM",
+        "10:00 AM",
+        "11:00 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "04:00 PM",
+        "06:00 PM",
+        "08:00 PM"
+      ],
+      "deliveryFee": 499,
+      "operatorAvailable": false,
+      "operatorFee": 1200,
+      "kycRequirement": "govt_id",
+      "customKycText": "",
+      "damageWaiverAvailable": false,
+      "damageWaiverFee": 199,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "sound-system",
+        "durationMode": "daily",
+        "days": 3,
+        "hours": 0,
+        "qty": 2,
+        "pickupDate": "2026-12-22",
+        "pickupTime": "08:00 AM",
+        "handoverMode": "hub_pickup",
+        "includeOperator": false,
+        "includeDamageWaiver": false,
+        "securityDeposit": 2500,
+        "taxableSubtotal": 25491,
+        "kycRequirement": "govt_id",
+        "customKycText": "",
+        "kycDocNumber": "dwwcwc",
+        "lateFeePerHour": 350
+      },
+      "visitDate": "2026-12-22",
+      "date": "2026-12-22",
+      "guestCount": 2,
+      "selectedSlot": "08:00 AM • 3 Days • 2 Units • Hub Pickup",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Extra 18\" Powered Subwoofer × 1",
+            "price": 4497,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 2500,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 4588,
+      "totalAmount": 32579
+    },
+    "bookedAt": "2026-12-22T07:06:54.779Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 32608,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 32608,
+    "amountPaidByLeader": 32608,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797853020857",
+    "ref": "BK-7BZ2MP",
+    "serviceId": "list_1797851100148",
+    "serviceName": "Sony A7 IV + 24-70mm f/2.8 GM II",
+    "merchantName": "Lens Crafters",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Lens Crafters",
+    "maskedSecretName": "Lens Crafters",
+    "merchantId": "580e355e-092a-53f1-657c-643cf6178419",
+    "category": "CAMERA RENTAL",
+    "date": "2026-12-21",
+    "time": "08:00 AM • 1 Day • 2 Units • Delivery",
+    "amount": 12723,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "RAVI KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "ravikr@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "camera",
+      "brandModel": "Sony Alpha • E-Mount Full Frame",
+      "stockUnits": 3,
+      "minOrderQty": 1,
+      "engineCc": "648cc",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 8,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "daily_only",
+      "hourlyRate": 0,
+      "dailyRate": 1799,
+      "weekendRate": 18248,
+      "securityDeposit": 5000,
+      "depositMode": "per_booking",
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 180,
+      "includedKit": [
+        "2 NP-FZ100 Batteries",
+        "Dual Fast Charger",
+        "64GB UHS-II SD Card",
+        "Padded Hard Case"
+      ],
+      "addons": [
+        {
+          "name": "Rode Wireless Go II Mic × 1",
+          "price": 399,
+          "qty": 1
+        },
+        {
+          "name": "Doorstep / Venue Delivery",
+          "price": 199,
+          "qty": 1
+        },
+        {
+          "name": "Camera Assistant / Technician",
+          "price": 3000,
+          "qty": 1
+        },
+        {
+          "name": "Damage Waiver Protection",
+          "price": 498,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 5000,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "pickupTimeSlots": [
+        "08:00 AM",
+        "09:00 AM",
+        "10:00 AM",
+        "11:00 AM",
+        "12:00 PM",
+        "02:00 PM",
+        "04:00 PM",
+        "06:00 PM",
+        "08:00 PM"
+      ],
+      "deliveryFee": 199,
+      "operatorAvailable": true,
+      "operatorFee": 3000,
+      "kycRequirement": "govt_id",
+      "customKycText": "",
+      "damageWaiverAvailable": true,
+      "damageWaiverFee": 249,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": true,
+      "rentalBooking": {
+        "rentalKind": "camera",
+        "durationMode": "daily",
+        "days": 1,
+        "hours": 0,
+        "qty": 2,
+        "pickupDate": "2026-12-21",
+        "pickupTime": "08:00 AM",
+        "handoverMode": "delivery",
+        "deliveryAddress": "vihhsnjosnf",
+        "includeOperator": true,
+        "includeDamageWaiver": true,
+        "securityDeposit": 5000,
+        "taxableSubtotal": 7694,
+        "kycRequirement": "govt_id",
+        "customKycText": "",
+        "kycDocNumber": "jjjjjj j",
+        "lateFeePerHour": 180
+      },
+      "visitDate": "2026-12-21",
+      "date": "2026-12-21",
+      "guestCount": 2,
+      "selectedSlot": "08:00 AM • 1 Day • 2 Units • Delivery",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Rode Wireless Go II Mic × 1",
+            "price": 399,
+            "qty": 1
+          },
+          {
+            "name": "Doorstep / Venue Delivery",
+            "price": 199,
+            "qty": 1
+          },
+          {
+            "name": "Camera Assistant / Technician",
+            "price": 3000,
+            "qty": 1
+          },
+          {
+            "name": "Damage Waiver Protection",
+            "price": 498,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 5000,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 0,
+      "totalAmount": 12694
+    },
+    "bookedAt": "2026-12-21T11:37:00.857Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 12723,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 12723,
+    "amountPaidByLeader": 12723,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797841845033",
+    "ref": "BK-TGZNEJ",
+    "serviceId": "list_1797831625528",
+    "serviceName": "Royal Enfield Interceptor 650 Twin",
+    "merchantName": "Rev Rider",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "Rev Rider",
+    "maskedSecretName": "Rev Rider",
+    "merchantId": "22acc0cf-989e-dd2a-0a3e-d6c510abae14",
+    "category": "SPORTS BIKE RENTAL",
+    "date": "2026-12-21",
+    "time": "1 Day • 4 Units • Delivery",
+    "amount": 33519,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "ravi",
+    "customerPhone": "9988776655",
+    "customerEmail": "ravi@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "sports-bike",
+      "brandModel": "Royal Enfield • 648cc BS6",
+      "stockUnits": 5,
+      "minOrderQty": 4,
+      "cycleType": "MTB",
+      "frameSize": "M (17\")",
+      "gearCount": "21-Speed",
+      "cycleVariants": [
+        {
+          "cycleType": "MTB",
+          "frameSize": "M (17\")",
+          "gearCount": "21-Speed"
+        }
+      ],
+      "engineCc": "648cc",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 8,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [
+        {
+          "label": "svsdv",
+          "value": "vdsv"
+        }
+      ],
+      "billingMode": "daily_only",
+      "hourlyRate": 0,
+      "dailyRate": 1899,
+      "weekendRate": 10000,
+      "securityDeposit": 3000,
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 190,
+      "includedKit": [
+        "1 ISI Certified Helmet",
+        "Disc Lock",
+        "Original RC & Insurance Copy"
+      ],
+      "addons": [
+        {
+          "name": "Pillion Helmet × 1",
+          "price": 99,
+          "qty": 1
+        },
+        {
+          "name": "Armored Riding Jacket × 1",
+          "price": 249,
+          "qty": 1
+        },
+        {
+          "name": "Touring Saddle Bags × 1",
+          "price": 199,
+          "qty": 1
+        },
+        {
+          "name": "Doorstep / Venue Delivery",
+          "price": 400,
+          "qty": 1
+        },
+        {
+          "name": "Technician / Setup Crew",
+          "price": 1300,
+          "qty": 1
+        },
+        {
+          "name": "Damage Waiver Protection",
+          "price": 15996,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 3000,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "deliveryFee": 400,
+      "operatorAvailable": true,
+      "operatorFee": 1300,
+      "kycRequirement": "driving_license",
+      "customKycText": "",
+      "damageWaiverAvailable": true,
+      "damageWaiverFee": 3999,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "sports-bike",
+        "durationMode": "daily",
+        "days": 1,
+        "hours": 0,
+        "qty": 4,
+        "pickupDate": "2026-12-21",
+        "pickupTime": "10:00 AM",
+        "handoverMode": "delivery",
+        "deliveryAddress": "cvcwer",
+        "includeOperator": true,
+        "includeDamageWaiver": true,
+        "securityDeposit": 3000,
+        "taxableSubtotal": 25839,
+        "kycRequirement": "driving_license",
+        "customKycText": "",
+        "kycDocNumber": "deec",
+        "selectedVariant": {
+          "cycleType": "MTB",
+          "frameSize": "M (17\")",
+          "gearCount": "21-Speed"
+        },
+        "lateFeePerHour": 190
+      },
+      "visitDate": "2026-12-21",
+      "date": "2026-12-21",
+      "guestCount": 4,
+      "selectedSlot": "10:00 AM • 1 Day • 4 Units • Delivery",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Pillion Helmet × 1",
+            "price": 99,
+            "qty": 1
+          },
+          {
+            "name": "Armored Riding Jacket × 1",
+            "price": 249,
+            "qty": 1
+          },
+          {
+            "name": "Touring Saddle Bags × 1",
+            "price": 199,
+            "qty": 1
+          },
+          {
+            "name": "Doorstep / Venue Delivery",
+            "price": 400,
+            "qty": 1
+          },
+          {
+            "name": "Technician / Setup Crew",
+            "price": 1300,
+            "qty": 1
+          },
+          {
+            "name": "Damage Waiver Protection",
+            "price": 15996,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 3000,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 4651,
+      "totalAmount": 33490
+    },
+    "bookedAt": "2026-12-21T08:30:45.033Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 33519,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 33519,
+    "amountPaidByLeader": 33519,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797830225135",
+    "ref": "BK-FIZ4XK",
+    "serviceId": "list_1797678613306",
+    "serviceName": "e.g. Trek Marlin 7 MTB (21-Speed)",
+    "merchantName": "City Wheels",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "City Wheels",
+    "maskedSecretName": "City Wheels",
+    "merchantId": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+    "category": "CYCLE RENTAL",
+    "date": "2026-12-21",
+    "time": "1 Day • 2 Units • Delivery",
+    "amount": 1809,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "cycle",
+      "brandModel": "Trek • 2025 Hybrid",
+      "stockUnits": 10,
+      "minOrderQty": 1,
+      "cycleType": "MTB",
+      "frameSize": "M (17\")",
+      "gearCount": "21-Speed",
+      "cycleVariants": [
+        {
+          "cycleType": "MTB",
+          "frameSize": "M (17\")",
+          "gearCount": "21-Speed"
+        }
+      ],
+      "engineCc": "648cc",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 8,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "hourly_and_daily",
+      "hourlyRate": 99,
+      "dailyRate": 399,
+      "weekendRate": 0,
+      "securityDeposit": 500,
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 50,
+      "includedKit": [
+        "Safety Helmet",
+        "Cable Lock & Key",
+        "Bottle Holder",
+        "Front/Rear LED"
+      ],
+      "addons": [
+        {
+          "name": "Extra Helmet × 1",
+          "price": 49,
+          "qty": 1
+        },
+        {
+          "name": "Handlebar Phone Mount × 1",
+          "price": 39,
+          "qty": 1
+        },
+        {
+          "name": "Doorstep / Venue Delivery",
+          "price": 199,
+          "qty": 1
+        },
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 500,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "deliveryFee": 199,
+      "operatorAvailable": false,
+      "operatorFee": 0,
+      "kycRequirement": "driving_license",
+      "customKycText": "",
+      "damageWaiverAvailable": false,
+      "damageWaiverFee": 199,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "cycle",
+        "durationMode": "daily",
+        "days": 1,
+        "hours": 0,
+        "qty": 2,
+        "pickupDate": "2026-12-21",
+        "pickupTime": "10:00 AM",
+        "handoverMode": "delivery",
+        "deliveryAddress": "old katpadi near brammapuram old police station vellore",
+        "includeOperator": false,
+        "includeDamageWaiver": false,
+        "securityDeposit": 500,
+        "taxableSubtotal": 1085,
+        "kycRequirement": "driving_license",
+        "customKycText": "",
+        "kycDocNumber": "v SH fave",
+        "selectedVariant": {
+          "cycleType": "MTB",
+          "frameSize": "M (17\")",
+          "gearCount": "21-Speed"
+        },
+        "lateFeePerHour": 50
+      },
+      "visitDate": "2026-12-21",
+      "date": "2026-12-21",
+      "guestCount": 2,
+      "selectedSlot": "10:00 AM • 1 Day • 2 Units • Delivery",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Extra Helmet × 1",
+            "price": 49,
+            "qty": 1
+          },
+          {
+            "name": "Handlebar Phone Mount × 1",
+            "price": 39,
+            "qty": 1
+          },
+          {
+            "name": "Doorstep / Venue Delivery",
+            "price": 199,
+            "qty": 1
+          },
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 500,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 195,
+      "totalAmount": 1780
+    },
+    "bookedAt": "2026-12-21T05:17:05.135Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 1809,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 1809,
+    "amountPaidByLeader": 1809,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797681164190",
+    "ref": "BK-HNLXXN",
+    "serviceId": "list_1797678613306",
+    "serviceName": "e.g. Trek Marlin 7 MTB (21-Speed)",
+    "merchantName": "City Wheels",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "City Wheels",
+    "maskedSecretName": "City Wheels",
+    "merchantId": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+    "category": "CYCLE RENTAL",
+    "date": "2026-12-19",
+    "time": "1 Day • 1 Unit • Hub Pickup",
+    "amount": 1000,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISH@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "rentalKind": "cycle",
+      "brandModel": "Trek • 2025 Hybrid",
+      "stockUnits": 10,
+      "minOrderQty": 1,
+      "cycleType": "MTB",
+      "frameSize": "M (17\")",
+      "gearCount": "21-Speed",
+      "cycleVariants": [
+        {
+          "cycleType": "MTB",
+          "frameSize": "M (17\")",
+          "gearCount": "21-Speed"
+        }
+      ],
+      "engineCc": "648cc",
+      "kmLimitPerDay": 150,
+      "extraKmRate": 8,
+      "fuelPolicy": "Full-to-Full",
+      "cameraMount": "Sony E-Mount",
+      "sensorFormat": "Full Frame",
+      "audioWattage": "2000W Active PA",
+      "micCount": "2 Wireless Mics",
+      "eventUnitLabel": "Per Unit",
+      "dimensions": "Standard Event Grade",
+      "customSpecs": [],
+      "billingMode": "hourly_and_daily",
+      "hourlyRate": 99,
+      "dailyRate": 399,
+      "weekendRate": 0,
+      "securityDeposit": 500,
+      "minDurationDays": 1,
+      "maxDurationDays": 14,
+      "lateFeePerHour": 50,
+      "includedKit": [
+        "Safety Helmet",
+        "Cable Lock & Key",
+        "Bottle Holder",
+        "Front/Rear LED"
+      ],
+      "addons": [
+        {
+          "name": "Refundable Security Deposit (0% GST)",
+          "price": 500,
+          "qty": 1
+        }
+      ],
+      "handoverModes": [
+        "hub_pickup",
+        "delivery"
+      ],
+      "deliveryFee": 199,
+      "operatorAvailable": false,
+      "operatorFee": 0,
+      "kycRequirement": "driving_license",
+      "customKycText": "",
+      "damageWaiverAvailable": false,
+      "damageWaiverFee": 199,
+      "cancellationPolicy": "flexible",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rentalBooking": {
+        "rentalKind": "cycle",
+        "durationMode": "daily",
+        "days": 1,
+        "hours": 0,
+        "qty": 1,
+        "pickupDate": "2026-12-19",
+        "handoverMode": "hub_pickup",
+        "includeOperator": false,
+        "includeDamageWaiver": false,
+        "securityDeposit": 500,
+        "taxableSubtotal": 399,
+        "kycRequirement": "driving_license",
+        "customKycText": "",
+        "selectedVariant": {
+          "cycleType": "MTB",
+          "frameSize": "M (17\")",
+          "gearCount": "21-Speed"
+        },
+        "lateFeePerHour": 50
+      },
+      "visitDate": "2026-12-19",
+      "date": "2026-12-19",
+      "guestCount": 1,
+      "selectedSlot": "1 Day • 1 Unit • Hub Pickup",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Refundable Security Deposit (0% GST)",
+            "price": 500,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 72,
+      "totalAmount": 971
+    },
+    "bookedAt": "2026-12-19T11:52:44.190Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 1000,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 1000,
+    "amountPaidByLeader": 1000,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797593159069",
+    "ref": "BK-EIP0O1",
+    "serviceId": "list_1797593064914",
+    "serviceName": "Anirudh Hukum World Tour — Chennai",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "6043fd64-f325-5583-8946-e0bbb75f26ce",
+    "category": "Concert Tickets",
+    "date": "2026-12-18",
+    "time": "Gates 17:00 • 20:00",
+    "amount": 4748,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNUR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "genre": "Hip-Hop / Rap",
+      "customGenre": "",
+      "headliner": "Anirudh Ravichander ",
+      "supportingActs": [],
+      "ageLimit": "All Ages",
+      "arenaName": "YMCA Open Air Arena",
+      "layoutPreset": "stadium",
+      "zones": [
+        {
+          "id": "zone-fanpit",
+          "name": "Fan Pit (Front Stage)",
+          "accessType": "standing",
+          "phase": "Phase 1",
+          "price": 3999,
+          "capacity": 400,
+          "proximityNote": "Closest to Main Stage • Standing",
+          "wheelchairAccessible": false,
+          "maxPerBooking": 6
+        },
+        {
+          "id": "zone-vip",
+          "name": "VIP Elevated Deck",
+          "accessType": "seated",
+          "phase": "Phase 1",
+          "price": 5971,
+          "capacity": 200,
+          "proximityNote": "Elevated Viewing Deck + Dedicated Bar",
+          "wheelchairAccessible": true,
+          "maxPerBooking": 6
+        },
+        {
+          "id": "zone-ga",
+          "name": "GA Standing (Gold)",
+          "accessType": "standing",
+          "phase": "Early Bird",
+          "price": 1499,
+          "capacity": 1500,
+          "proximityNote": "Main Ground Standing • First-Come Entry",
+          "wheelchairAccessible": true,
+          "maxPerBooking": 10
+        }
+      ],
+      "addons": [],
+      "concertDate": "2026-12-18",
+      "gatesOpenTime": "17:00",
+      "openingActTime": "18:30",
+      "headlinerTime": "20:00",
+      "curfewTime": "22:30",
+      "totalCapacity": 2100,
+      "facilities": [
+        "Medical Aid",
+        "Food & Bar Zones",
+        "Parking",
+        "Wheelchair Platform"
+      ],
+      "entryMode": "qr_mticket",
+      "reEntryAllowed": false,
+      "cancellationPolicy": "non_refundable",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "visitDate": "2026-12-18",
+      "date": "2026-12-18",
+      "guestCount": 1,
+      "selectedSlot": "Gates 17:00 • 20:00",
+      "zoneBreakdown": [
+        {
+          "id": "zone-fanpit",
+          "name": "Fan Pit (Front Stage)",
+          "price": 3999,
+          "qty": 1
+        }
+      ],
+      "tiers": [
+        {
+          "id": "zone-fanpit",
+          "name": "Fan Pit (Front Stage)",
+          "price": 3999,
+          "qty": 1
+        }
+      ],
+      "studioBooking": {
+        "addons": []
+      },
+      "gstAmount": 720,
+      "totalAmount": 4719
+    },
+    "bookedAt": "2026-12-18T11:25:59.069Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 4748,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 4748,
+    "amountPaidByLeader": 4748,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797592579057",
+    "ref": "BK-BXZ9KZ",
+    "serviceId": "sg-18815466",
+    "serviceName": "Castle Tour",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "sg-18815466",
+    "category": "Concert Tickets",
+    "date": "2026-12-18",
+    "time": "Gates 17:00 • 10:00",
+    "amount": 2859,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "genre": "concert",
+      "headliner": "Castle Tour",
+      "ageLimit": "All Ages",
+      "arenaName": "Cherokee Ranch & Castle",
+      "layoutPreset": "stadium",
+      "concertDate": "2026-12-18",
+      "gatesOpenTime": "17:00",
+      "headlinerTime": "10:00",
+      "entryMode": "qr_mticket",
+      "reEntryAllowed": false,
+      "cancellationPolicy": "non_refundable",
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "zones": [
+        {
+          "id": "sg-18815466-fanpit",
+          "name": "Fan Pit (Front Stage)",
+          "accessType": "standing",
+          "phase": "Phase 1",
+          "price": 2398,
+          "proximityNote": "Closest to Main Stage • Standing",
+          "wheelchairAccessible": false,
+          "maxPerBooking": 6
+        },
+        {
+          "id": "sg-18815466-vip",
+          "name": "VIP Elevated Deck",
+          "accessType": "seated",
+          "phase": "Phase 1",
+          "price": 3748,
+          "proximityNote": "Elevated Viewing Deck + Lounge",
+          "wheelchairAccessible": true,
+          "maxPerBooking": 6
+        },
+        {
+          "id": "sg-18815466-ga",
+          "name": "GA Standing",
+          "accessType": "standing",
+          "phase": "Phase 1",
+          "price": 1499,
+          "proximityNote": "Main Ground Standing • First-Come Entry",
+          "wheelchairAccessible": true,
+          "maxPerBooking": 8
+        }
+      ],
+      "visitDate": "2026-12-18",
+      "date": "2026-12-18",
+      "guestCount": 1,
+      "selectedSlot": "Gates 17:00 • 10:00",
+      "zoneBreakdown": [
+        {
+          "id": "sg-18815466-fanpit",
+          "name": "Fan Pit (Front Stage)",
+          "price": 2398,
+          "qty": 1
+        }
+      ],
+      "tiers": [
+        {
+          "id": "sg-18815466-fanpit",
+          "name": "Fan Pit (Front Stage)",
+          "price": 2398,
+          "qty": 1
+        }
+      ],
+      "addons": [],
+      "studioBooking": {
+        "addons": []
+      },
+      "gstAmount": 432,
+      "totalAmount": 2830
+    },
+    "bookedAt": "2026-12-18T11:16:19.057Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2859,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2859,
+    "amountPaidByLeader": 2859,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797566645083",
+    "ref": "BK-NTC2ZY",
+    "serviceId": "list_1797566176207",
+    "serviceName": "Ponniyin Selvan: Stage Epic",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "e4a69557-1b75-5404-9257-01419210fba0",
+    "category": "Theatre Shows",
+    "date": "2026-12-18",
+    "time": "03:30 PM • Main Auditorium",
+    "amount": 1587,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "genre": "Drama",
+      "customGenre": "",
+      "language": "Tamil",
+      "ageRating": "All Ages",
+      "duration": "2h 15m",
+      "intermission": "15 min Intermission",
+      "director": "Directed by Karthikeya",
+      "cast": [
+        "raja",
+        "rani",
+        "thalapathi"
+      ],
+      "auditoriumName": "Main Auditorium",
+      "layoutPreset": "black_box",
+      "sections": [
+        {
+          "id": "sec-orchestra",
+          "name": "Orchestra (Front)",
+          "price": 800,
+          "rowCount": 3,
+          "seatsPerRow": 10,
+          "aisleStyle": "center",
+          "sightlineNote": "Direct Stage View • Front Acoustics",
+          "wheelchairAccessible": true,
+          "maxPerBooking": 6
+        },
+        {
+          "id": "sec-dress-circle",
+          "name": "Dress Circle",
+          "price": 500,
+          "rowCount": 3,
+          "seatsPerRow": 12,
+          "aisleStyle": "two_aisles",
+          "sightlineNote": "Elevated Center View • Best Acoustics",
+          "wheelchairAccessible": false,
+          "maxPerBooking": 8
+        },
+        {
+          "id": "sec-balcony",
+          "name": "Balcony",
+          "price": 300,
+          "rowCount": 2,
+          "seatsPerRow": 12,
+          "aisleStyle": "center",
+          "sightlineNote": "Upper Gallery • Full Stage Overview",
+          "wheelchairAccessible": false,
+          "maxPerBooking": 8
+        }
+      ],
+      "blockedSeats": [],
+      "addons": [
+        {
+          "id": "addon-prog",
+          "name": "Printed Programme Booklet",
+          "price": 100,
+          "qty": 1
+        },
+        {
+          "id": "addon-refresh",
+          "name": "Intermission Coffee & Snacks",
+          "price": 220,
+          "qty": 1
+        }
+      ],
+      "scheduleMode": "single_day",
+      "showDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "doorsOpenMinutes": 30,
+      "showtimes": [
+        {
+          "id": "st-matinee",
+          "time": "03:30 PM",
+          "label": "Matinee"
+        },
+        {
+          "id": "st-evening",
+          "time": "07:00 PM",
+          "label": "Evening"
+        }
+      ],
+      "totalCapacity": 90,
+      "facilities": [
+        "AC Auditorium",
+        "Acoustic Sound",
+        "Wheelchair Access",
+        "Valet Parking"
+      ],
+      "lateEntryPolicy": "intermission_only",
+      "cancellationPolicy": "moderate",
+      "instantQrEnabled": true,
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "visitDate": "2026-12-18",
+      "date": "2026-12-18",
+      "guestCount": 2,
+      "selectedSlot": "03:30 PM • Main Auditorium",
+      "selectedSeats": [
+        "D12",
+        "E10"
+      ],
+      "sectionBreakdown": [
+        {
+          "name": "Dress Circle",
+          "price": 500,
+          "qty": 2
+        }
+      ],
+      "tiers": [
+        {
+          "name": "Dress Circle",
+          "price": 500,
+          "qty": 2
+        }
+      ],
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Printed Programme Booklet",
+            "price": 100,
+            "qty": 1
+          },
+          {
+            "name": "Intermission Coffee & Snacks",
+            "price": 220,
+            "qty": 1
+          }
+        ]
+      },
+      "gstAmount": 238,
+      "totalAmount": 1558
+    },
+    "bookedAt": "2026-12-18T04:04:05.084Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 1587,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 1587,
+    "amountPaidByLeader": 1587,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797419073552",
+    "ref": "BK-7W11FW",
+    "serviceId": "evt-1797418738729",
+    "serviceName": "Sunset Music & Food Carnival 2026",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "992e0ecc-caa7-52c5-9cb8-eb151d8048bd",
+    "category": "Events & Festivals",
+    "date": "2026-12-10",
+    "time": "Gates 16:00 • 17:00",
+    "amount": 5217,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "eventType": "Carnival / Mela",
+      "customEventType": "",
+      "lineup": [
+        "Live Band",
+        "DJ Night",
+        "25+ Food Stalls",
+        "Flea Market"
+      ],
+      "ageLimit": "All Ages",
+      "dressCode": "Smart Casual / Festive",
+      "facilities": [
+        "Parking",
+        "Food Court",
+        "Restrooms",
+        "First Aid"
+      ],
+      "tiers": [
+        {
+          "id": "tier-ga",
+          "name": "General Admission",
+          "price": 499,
+          "qty": 1
+        },
+        {
+          "id": "tier-vip",
+          "name": "VIP Lounge Pass",
+          "price": 1499,
+          "qty": 2
+        }
+      ],
+      "addons": [
+        {
+          "id": "addon-fb",
+          "name": "F&B Coupon (₹500)",
+          "price": 450,
+          "qty": 2
+        }
+      ],
+      "scheduleMode": "single_day",
+      "eventDate": "2026-12-10",
+      "endDate": "",
+      "gatesOpenTime": "16:00",
+      "startTime": "17:00",
+      "endTime": "23:00",
+      "totalCapacity": 500,
+      "reEntryAllowed": false,
+      "cancellationPolicy": "non_refundable",
+      "instantQrEnabled": true,
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rulesText": "Carry a valid Govt ID. Outside food, drinks, and professional cameras are prohibited.",
+      "visitDate": "2026-12-10",
+      "date": "2026-12-10",
+      "selectedSlot": "Gates 16:00 • 17:00",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "F&B Coupon (₹500)",
+            "price": 900,
+            "qty": 2
+          }
+        ]
+      },
+      "gstAmount": 791,
+      "totalAmount": 5188
+    },
+    "bookedAt": "2026-12-16T11:04:33.552Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 5217,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 5217,
+    "amountPaidByLeader": 5217,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797394030247",
+    "ref": "BK-LST0EV",
+    "serviceId": "wrk-1797393707004",
+    "serviceName": "Weekend Pottery & Wheel Throwing",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "4d4ba8c4-4b45-54ab-89e0-3f89606bd1e9",
+    "category": "Workshops / Classes",
+    "date": "2026-12-16",
+    "time": "10:00 – 12:30",
+    "amount": 619,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "workshopType": "Dance & Music",
+      "customWorkshopType": "",
+      "instructorName": "RAVI",
+      "instructorBio": "8+ yrs • Certified Ceramic Artist",
+      "skillLevel": "Advanced",
+      "ageGroup": "All Ages (12+)",
+      "language": "English, Tamil, Hindi",
+      "materialsIncluded": true,
+      "materialsNote": "All raw materials, tools & apron provided at the studio",
+      "facilities": [
+        "AC Studio",
+        "Materials Provided",
+        "Refreshments",
+        "Parking"
+      ],
+      "tiers": [
+        {
+          "id": "tier-single",
+          "name": "Single Seat",
+          "price": 500,
+          "qty": 1
+        }
+      ],
+      "addons": [],
+      "scheduleFormat": "recurring_weekly",
+      "sessionDate": "",
+      "endDate": "",
+      "startTime": "10:00",
+      "endTime": "12:30",
+      "maxSeats": 15,
+      "weeklyOff": [
+        "Mon"
+      ],
+      "certificateProvided": true,
+      "cancellationPolicy": "moderate",
+      "instantQrEnabled": true,
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rulesText": "No prior experience needed. Arrive 15 mins early for setup. All materials are provided at the venue.",
+      "visitDate": "2026-12-16",
+      "date": "2026-12-16",
+      "selectedSlot": "10:00 – 12:30",
+      "studioBooking": {
+        "addons": []
+      },
+      "gstAmount": 90,
+      "totalAmount": 590
+    },
+    "bookedAt": "2026-12-16T04:07:10.248Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 619,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 619,
+    "amountPaidByLeader": 619,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797315999185",
+    "ref": "BK-4WQNZL",
+    "serviceId": "gam-1797314172270",
+    "serviceName": "VIP PS5 Lounge Pod",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "5ef7ac5b-f41e-d1bd-8741-498129d65866",
+    "category": "Gaming Arena Booking",
+    "date": "2026-12-15",
+    "time": "10:00 AM (1 hr)",
+    "amount": 617,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "gamingType": "PS5 Pod",
+      "customGamingType": "",
+      "hardwareSpecs": "PS5 • 4K 120Hz OLED • DualSense",
+      "popularGames": [
+        "EA FC 25",
+        "Tekken 8",
+        "GTA V"
+      ],
+      "facilities": [
+        "AC Lounge",
+        "High-Speed Fiber",
+        "Pro Headsets",
+        "Parking"
+      ],
+      "hourlyRate": 150,
+      "weekendHourlyRate": 200,
+      "weekendPricingEnabled": false,
+      "includedPlayers": 2,
+      "maxPlayersPerStation": 4,
+      "extraPlayerFee": 50,
+      "packages": [
+        {
+          "id": "pkg-3h",
+          "name": "3-Hour Squad Pack",
+          "hours": 3,
+          "price": 399,
+          "description": "Save ₹51 on 3 continuous hours"
+        }
+      ],
+      "addons": [
+        {
+          "id": "addon-ctrl",
+          "name": "Extra DualSense Controller",
+          "price": 50,
+          "qty": 1
+        },
+        {
+          "id": "addon-snack",
+          "name": "Energy Drink + Nachos",
+          "price": 149,
+          "qty": 2
+        }
+      ],
+      "openTime": "10:00",
+      "closeTime": "23:00",
+      "totalStations": 6,
+      "slotIntervalMins": 60,
+      "minBookingHours": 1,
+      "maxBookingHours": 4,
+      "weeklyOff": [],
+      "cancellationPolicy": "moderate",
+      "instantQrEnabled": true,
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rulesText": "Arrive 10 mins before your slot. Outside food & drinks are not allowed. Controller/equipment damage charges apply.",
+      "visitDate": "2026-12-15",
+      "date": "2026-12-15",
+      "selectedSlot": "10:00 AM (1 hr)",
+      "stationsCount": 1,
+      "durationHours": 1,
+      "playersCount": 2,
+      "tiers": [
+        {
+          "name": "1 Station(s) × 1 hr(s)",
+          "price": 150,
+          "qty": 1
+        }
+      ],
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Extra DualSense Controller",
+            "price": 50,
+            "qty": 1
+          },
+          {
+            "name": "Energy Drink + Nachos",
+            "price": 298,
+            "qty": 2
+          }
+        ]
+      },
+      "gstAmount": 90,
+      "totalAmount": 588
+    },
+    "bookedAt": "2026-12-15T06:26:39.185Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 617,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 617,
+    "amountPaidByLeader": 617,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797247235232",
+    "ref": "BK-66AHJJ",
+    "serviceId": "exh-1797226526172",
+    "serviceName": "Modern Art & Light Expo 2026",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "23c3e74f-1cdd-5a44-9756-76afcafd8e36",
+    "category": "Exhibition Entry",
+    "date": "2026-12-18",
+    "time": "6:00 PM – 8:00 PM",
+    "amount": 1221,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "RAM PRASHAD T K",
+    "customerPhone": "9988776655",
+    "customerEmail": "ram@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "exhibitionType": "Art Gallery",
+      "customExhibitionType": "",
+      "venueName": "",
+      "address": "",
+      "city": "",
+      "mapLink": "",
+      "isOngoing": false,
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-29",
+      "highlights": [],
+      "facilities": [
+        "Parking",
+        "Wheelchair Ramp",
+        "Restrooms",
+        "Cafe / Food Court",
+        "Cloakroom"
+      ],
+      "tiers": [
+        {
+          "id": "tier-adult",
+          "name": "Adult Entry",
+          "price": 150,
+          "qty": 2
+        },
+        {
+          "id": "tier-child",
+          "name": "Child (3–12 yrs)",
+          "price": 80,
+          "qty": 2
+        }
+      ],
+      "addons": [
+        {
+          "id": "addon-1797226341957",
+          "name": "Guided Tour",
+          "price": 300,
+          "qty": 1
+        },
+        {
+          "id": "addon-1797226342605",
+          "name": "Souvenir Catalog",
+          "price": 250,
+          "qty": 1
+        }
+      ],
+      "entryMode": "time_slot",
+      "openTime": "10:00",
+      "closeTime": "21:04",
+      "slotDurationMins": 120,
+      "maxCapacity": 1000,
+      "weeklyOff": [
+        "Mon"
+      ],
+      "cutoffMins": 30,
+      "reEntryAllowed": false,
+      "ageLimit": "All Ages",
+      "cancellationPolicy": "moderate",
+      "instantQrEnabled": true,
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rulesText": "Please carry a valid ID for discounted student/senior tickets. Flash photography is prohibited.",
+      "visitDate": "2026-12-18",
+      "date": "2026-12-18",
+      "selectedSlot": "6:00 PM – 8:00 PM",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Guided Tour",
+            "price": 300,
+            "qty": 1
+          },
+          {
+            "name": "Souvenir Catalog",
+            "price": 250,
+            "qty": 1
+          }
+        ]
+      },
+      "tierQty": {
+        "tier-adult": 2,
+        "tier-child": 2
+      },
+      "addonQty": {
+        "addon-1797226341957": 1,
+        "addon-1797226342605": 1
+      },
+      "gstAmount": 182,
+      "totalAmount": 1192
+    },
+    "bookedAt": "2026-12-14T11:20:35.232Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 1221,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 1221,
+    "amountPaidByLeader": 1221,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1797239116096",
+    "ref": "BK-5ATC0T",
+    "serviceId": "exh-1797226526172",
+    "serviceName": "Modern Art & Light Expo 2026",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "",
+    "category": "Exhibition Entry",
+    "date": "2026-12-14",
+    "time": "10:00 AM – 12:00 PM",
+    "amount": 2578,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "9988776655",
+    "customerEmail": "VISHNUKUMARKR@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "exhibitionType": "Art Gallery",
+      "customExhibitionType": "",
+      "venueName": "",
+      "address": "",
+      "city": "",
+      "mapLink": "",
+      "isOngoing": false,
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-29",
+      "highlights": [],
+      "facilities": [
+        "Parking",
+        "Wheelchair Ramp",
+        "Restrooms",
+        "Cafe / Food Court",
+        "Cloakroom"
+      ],
+      "tiers": [
+        {
+          "id": "tier-adult",
+          "name": "Adult Entry",
+          "price": 150,
+          "qty": 2
+        },
+        {
+          "id": "tier-child",
+          "name": "Child (3–12 yrs)",
+          "price": 80,
+          "qty": 2
+        }
+      ],
+      "addons": [
+        {
+          "id": "addon-1797226341957",
+          "name": "Guided Tour",
+          "price": 300,
+          "qty": 4
+        },
+        {
+          "id": "addon-1797226342605",
+          "name": "Souvenir Catalog",
+          "price": 250,
+          "qty": 2
+        }
+      ],
+      "entryMode": "time_slot",
+      "openTime": "10:00",
+      "closeTime": "21:04",
+      "slotDurationMins": 120,
+      "maxCapacity": 1000,
+      "weeklyOff": [
+        "Mon"
+      ],
+      "cutoffMins": 30,
+      "reEntryAllowed": false,
+      "ageLimit": "All Ages",
+      "cancellationPolicy": "moderate",
+      "instantQrEnabled": true,
+      "gstPercent": 18,
+      "gstInclusive": false,
+      "rulesText": "Please carry a valid ID for discounted student/senior tickets. Flash photography is prohibited.",
+      "visitDate": "2026-12-14",
+      "date": "2026-12-14",
+      "selectedSlot": "10:00 AM – 12:00 PM",
+      "studioBooking": {
+        "addons": [
+          {
+            "name": "Guided Tour",
+            "price": 1200,
+            "qty": 4
+          },
+          {
+            "name": "Souvenir Catalog",
+            "price": 500,
+            "qty": 2
+          }
+        ]
+      },
+      "tierQty": {
+        "tier-adult": 2,
+        "tier-child": 2
+      },
+      "addonQty": {
+        "addon-1797226342605": 2,
+        "addon-1797226341957": 4
+      },
+      "gstAmount": 389,
+      "totalAmount": 2549
+    },
+    "bookedAt": "2026-12-14T09:05:16.096Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 2578,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 2578,
+    "amountPaidByLeader": 2578,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "BKG-P3H8O87BB",
+    "ref": "REF-PB9TBZ8E1",
+    "merchantId": "merchant-id",
+    "merchantName": "BOKSPOT Merchant",
+    "serviceName": "Service",
+    "amount": 13500,
+    "date": "Dec 12, 2026",
+    "time": "10:00 AM",
+    "status": "CONFIRMED",
+    "createdAt": "2026-12-12T09:44:22.929Z"
+  },
+  {
+    "id": "1796894825413",
+    "ref": "BK-6A0L6R",
+    "serviceId": "svc-1796878374840",
+    "serviceName": "sri kapaleeshwarar temple (homam)",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "ba9e2c2c-f7e1-5e7a-95ba-d5b7c546f146",
+    "category": "darshan",
+    "date": "2026-12-10",
+    "time": "07:00 - 08:00",
+    "amount": 1280,
+    "selectedAddons": [
+      {
+        "id": "ad-1796893958915",
+        "name": "Cloakroom Locker",
+        "price": 30,
+        "stockLimit": 5,
+        "stockMode": "consumable"
+      }
+    ],
+    "status": "CONFIRMED",
+    "customerName": "Ravichandran K R",
+    "customerPhone": "4985943894",
+    "customerEmail": "VIshhnu@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Vedic Purohit Services",
+      "originalCategory": "pooja slot booking",
+      "listings": [
+        {
+          "id": "lst-1796893984927",
+          "name": "sri kapaleeshwarar temple",
+          "description": "Lord Shiva",
+          "price": 100,
+          "unit": "ticket",
+          "images": [],
+          "status": "PENDING_APPROVAL",
+          "darshanData": {
+            "bookingMode": "walkin",
+            "ticketMode": "special_tickets",
+            "useTimeSlots": false,
+            "bookingClosesMinsBefore": 29,
+            "cutoffMins": 120,
+            "showTicketAt": "Main Mandapam",
+            "templeName": "sri kapaleeshwarar temple",
+            "mainDeity": "Lord Shiva",
+            "city": "Chennai",
+            "pincode": "600001",
+            "fullAddress": "6th Street Mahal",
+            "lat": "13.0338",
+            "lng": "80.2695",
+            "sessions": [
+              {
+                "id": "ses-1",
+                "name": "Morning Darshan",
+                "start": "06:00",
+                "end": "12:00"
+              },
+              {
+                "id": "ses-1796891794374",
+                "name": "Evening Darshan",
+                "start": "16:00",
+                "end": "20:00"
+              }
+            ],
+            "openPastMidnight": false,
+            "weeklySchedule": {
+              "Mon": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Tue": {
+                "status": "Modified",
+                "sessions": [
+                  {
+                    "id": "Tue-ses-1",
+                    "name": "Morning Darshan",
+                    "start": "06:00",
+                    "end": "12:00"
+                  },
+                  {
+                    "id": "Tue-ses-1796891794374",
+                    "name": "Evening Darshan",
+                    "start": "16:00",
+                    "end": "21:00"
+                  }
+                ]
+              },
+              "Wed": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Thu": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Fri": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Sat": {
+                "status": "Closed",
+                "sessions": []
+              },
+              "Sun": {
+                "status": "Regular",
+                "sessions": []
+              }
+            },
+            "helplineNumber": "9984390234",
+            "facilities": [
+              "Medical",
+              "Cloakroom",
+              "Parking",
+              "Drinking Water",
+              "Wheelchair Ramp"
+            ],
+            "customFacilities": [],
+            "description": "",
+            "howToReach": "",
+            "coverPhoto": "",
+            "galleryPhotos": [],
+            "trustRegNumber": " e.g. TN-TRUST-2024-8812 ",
+            "templeProofName": "",
+            "authLetterName": "",
+            "tiers": [
+              {
+                "id": "tier-special",
+                "name": "Special Darshan Ticket",
+                "price": 100,
+                "maxDevotees": 6,
+                "requiredIdTypes": [
+                  "Aadhaar"
+                ],
+                "eligibilityNote": ""
+              }
+            ],
+            "customTierTypes": [],
+            "customIdTypes": [],
+            "slotMode": "all",
+            "slotLengthMins": 60,
+            "peoplePerSlot": 50,
+            "sharedSlots": [
+              {
+                "id": "allday-0-ses-1",
+                "start": "06:00",
+                "end": "12:00",
+                "quotaByTier": {
+                  "tier-special": 999999
+                },
+                "disabledTiers": []
+              },
+              {
+                "id": "allday-1-ses-1796891794374",
+                "start": "16:00",
+                "end": "20:00",
+                "quotaByTier": {
+                  "tier-special": 999999
+                },
+                "disabledTiers": []
+              }
+            ],
+            "weeklySlots": {},
+            "reportingBufferMins": 30,
+            "entryGate": "",
+            "bookingWindowDays": 30,
+            "cutoffHours": 2,
+            "specialDates": [],
+            "oneIdPerDay": false,
+            "mandatoryIdProof": false,
+            "dressCodeMen": "Modest / Traditional attire",
+            "dressCodeWomen": "",
+            "dressCodeKids": "",
+            "prohibitedItems": "",
+            "addons": [
+              {
+                "id": "ad-1796893958915",
+                "name": "Cloakroom Locker",
+                "price": 30,
+                "stockLimit": 5,
+                "stockMode": "consumable"
+              },
+              {
+                "id": "ad-1796893964979",
+                "name": "Prasadam ",
+                "price": 100,
+                "stockLimit": 5,
+                "stockMode": "consumable"
+              }
+            ],
+            "cancellationPolicy": "Non-refundable",
+            "nameChangeAllowed": true,
+            "paymentMode": "",
+            "poojaItems": [
+              {
+                "id": "pooja-1796891926701-afy",
+                "name": "Sahasranamam",
+                "price": 250,
+                "duration": "1 hr",
+                "timings": "07:00 - 08:00, 18:00 - 19:00, 09:00 - 10:00",
+                "samagriMode": "optional",
+                "samagriItems": "Flowers, Coconut, Fruits, Incense",
+                "samagriPrice": 200
+              },
+              {
+                "id": "pooja-1796892287736",
+                "name": "homam",
+                "price": 500,
+                "duration": "1 hr",
+                "timings": "07:00 - 08:00",
+                "samagriMode": "included",
+                "samagriItems": "Flowers, Coconut, Ghee, Fruits"
+              }
+            ],
+            "poojaType": "homam"
+          }
+        }
+      ],
+      "merchantId": "ba9e2c2c-f7e1-5e7a-95ba-d5b7c546f146",
+      "facilityName": "Vedic Purohit Services",
+      "emergencyPhone": "4985943894",
+      "notes": "",
+      "devotees": 2,
+      "darshanTier": "homam",
+      "poojaType": "homam",
+      "sankalpamName": "Vishnu Kumar K R",
+      "nakshatra": "Utram",
+      "gotra": "Ubamanyam",
+      "occasion": "General Blessing",
+      "prasadamMode": "temple",
+      "addons": [
+        {
+          "id": "ad-1796893958915",
+          "name": "Cloakroom Locker",
+          "price": 30,
+          "stockLimit": 5,
+          "stockMode": "consumable"
+        }
+      ],
+      "selectedAddons": [
+        {
+          "id": "ad-1796893958915",
+          "name": "Cloakroom Locker",
+          "price": 30
+        }
+      ]
+    },
+    "bookedAt": "2026-12-10T09:27:05.413Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 1280,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 1280,
+    "amountPaidByLeader": 1280,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
+    "id": "1796792195746",
+    "ref": "BK-J8G51B",
+    "serviceId": "svc-1796702439824",
+    "serviceName": "Sri Kapaleeshwarar Temple (Special Darshan)",
+    "merchantName": "BokSpot Verified Partner",
+    "isLuxeBlindBooking": false,
+    "realHotelName": "BokSpot Verified Partner",
+    "maskedSecretName": "BokSpot Verified Partner",
+    "merchantId": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
+    "category": "darshan",
+    "date": "2026-12-09",
+    "time": "06:00 - 12:00",
+    "amount": 383,
+    "selectedAddons": [],
+    "status": "CONFIRMED",
+    "customerName": "VISHNU KUMAR KR",
+    "customerPhone": "4352353525",
+    "customerEmail": "VISHNU@bnxmail.com",
+    "notes": "",
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Tirumala Balaji Darshan",
+      "originalCategory": "Temple Dharshan Booking",
+      "listings": [
+        {
+          "id": "lst-1796725176101",
+          "name": "Sri Kapaleeshwarar Temple",
+          "description": "Lord Shiva (Kapaleeshwarar)",
+          "price": 100,
+          "unit": "ticket",
+          "images": [],
+          "status": "PENDING_APPROVAL",
+          "darshanData": {
+            "bookingMode": "slots",
+            "ticketMode": "special_tickets",
+            "useTimeSlots": false,
+            "maxPeoplePerDay": 200,
+            "bookingClosesMinsBefore": 30,
+            "cutoffMins": 120,
+            "showTicketAt": "Special queue entrance, North Gate",
+            "templeName": "Sri Kapaleeshwarar Temple",
+            "mainDeity": "Lord Shiva (Kapaleeshwarar)",
+            "city": "Chennai",
+            "pincode": "600004",
+            "fullAddress": "234, Ramakrishna Mutt Road, Mylapore",
+            "lat": "13.0338 ",
+            "lng": " 80.2695",
+            "sessions": [
+              {
+                "id": "ses-1",
+                "name": "Morning Darshan",
+                "start": "06:00",
+                "end": "12:00"
+              },
+              {
+                "id": "ses-1796725080663",
+                "name": "Evening Darshan",
+                "start": "16:00",
+                "end": "20:00"
+              }
+            ],
+            "openPastMidnight": false,
+            "weeklySchedule": {
+              "Mon": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Tue": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Wed": {
+                "status": "Closed",
+                "sessions": []
+              },
+              "Thu": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Fri": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Sat": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Sun": {
+                "status": "Modified",
+                "sessions": [
+                  {
+                    "id": "Sun-ses-1",
+                    "name": "Morning Darshan",
+                    "start": "05:00",
+                    "end": "12:00"
+                  },
+                  {
+                    "id": "Sun-ses-1796725080663",
+                    "name": "Evening Darshan",
+                    "start": "16:00",
+                    "end": "19:00"
+                  }
+                ]
+              }
+            },
+            "helplineNumber": "9876543210",
+            "facilities": [
+              "Cloakroom",
+              "Drinking Water",
+              "Parking"
+            ],
+            "customFacilities": [],
+            "description": "",
+            "howToReach": "",
+            "coverPhoto": "",
+            "galleryPhotos": [],
+            "trustRegNumber": "TN-HRCE-2024-108",
+            "templeProofName": "",
+            "authLetterName": "",
+            "tiers": [
+              {
+                "id": "tier-special",
+                "name": "Special Darshan",
+                "price": 100,
+                "maxDevotees": 6,
+                "requiredIdTypes": [
+                  "Aadhaar"
+                ],
+                "eligibilityNote": ""
+              },
+              {
+                "id": "tier-1796725129201",
+                "name": "VIP Darshan",
+                "price": 300,
+                "maxDevotees": 4,
+                "requiredIdTypes": [
+                  "Aadhaar"
+                ],
+                "eligibilityNote": ""
+              }
+            ],
+            "customTierTypes": [],
+            "customIdTypes": [],
+            "slotMode": "all",
+            "slotLengthMins": 60,
+            "peoplePerSlot": 50,
+            "sharedSlots": [
+              {
+                "id": "allday-0-ses-1",
+                "start": "06:00",
+                "end": "12:00",
+                "quotaByTier": {
+                  "tier-special": 200,
+                  "tier-1796725129201": 200
+                },
+                "disabledTiers": []
+              },
+              {
+                "id": "allday-1-ses-1796725080663",
+                "start": "16:00",
+                "end": "20:00",
+                "quotaByTier": {
+                  "tier-special": 200,
+                  "tier-1796725129201": 200
+                },
+                "disabledTiers": []
+              }
+            ],
+            "weeklySlots": {},
+            "reportingBufferMins": 30,
+            "entryGate": "",
+            "bookingWindowDays": 30,
+            "cutoffHours": 2,
+            "specialDates": [],
+            "oneIdPerDay": false,
+            "mandatoryIdProof": true,
+            "dressCodeMen": "Modest / Traditional attire",
+            "dressCodeWomen": "",
+            "dressCodeKids": "",
+            "prohibitedItems": "",
+            "addons": [
+              {
+                "id": "ad-1796725149881",
+                "name": "Prasadam / Laddu",
+                "price": 100,
+                "stockLimit": 5,
+                "stockMode": "consumable"
+              },
+              {
+                "id": "ad-1796725150321",
+                "name": "Cloakroom Locker",
+                "price": 30,
+                "stockLimit": 5,
+                "stockMode": "reusable"
+              }
+            ],
+            "cancellationPolicy": "Partial",
+            "nameChangeAllowed": false,
+            "paymentMode": ""
+          }
+        }
+      ],
+      "merchantId": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
+      "facilityName": "Tirumala Balaji Darshan",
+      "emergencyPhone": "4352353525",
+      "notes": "",
+      "devotees": 2,
+      "darshanTier": "Special Darshan",
+      "addons": [
+        {
+          "id": "ad-1796725149881",
+          "name": "Prasadam / Laddu",
+          "price": 100,
+          "stockLimit": 5,
+          "stockMode": "consumable"
+        }
+      ]
+    },
+    "bookedAt": "2026-12-09T04:56:35.746Z",
+    "paymentMethod": "upi",
+    "payMode": "FULL_ONLINE",
+    "advancePaid": 383,
+    "balanceAtVenue": 0,
+    "isSplitEnabled": false,
+    "splitCount": 1,
+    "splitPerPerson": 383,
+    "amountPaidByLeader": 383,
+    "splitPaidMembers": 1,
+    "splitInitiatorPaysNow": true
+  },
+  {
     "id": "1796644066293",
     "ref": "BK-VH108U",
     "serviceId": "list-1796471183197",
@@ -4485,26 +7224,6 @@
     "jobOtp": "7192",
     "notes": "Air conditioner leaking water in master bedroom.",
     "bookedAt": "2026-10-19T04:09:54.288Z"
-  },
-  {
-    "id": "test-rental-001",
-    "ref": "BK-BIKE55",
-    "serviceId": "srv-bike-01",
-    "serviceName": "Royal Enfield Hunter 350 (Dapper Ash)",
-    "merchantName": "Zoom2Wheelers",
-    "merchantId": "3169534f-0d6e-5f83-9471-8888d35f2cd4",
-    "category": "bike-rental",
-    "date": "2026-10-20",
-    "time": "Pickup: 09:00 AM (24h Rental)",
-    "amount": 1500,
-    "status": "PENDING",
-    "customerName": "Dinesh Kumar",
-    "customerPhone": "+91 96554 43322",
-    "securityDeposit": 2000,
-    "securityDepositStatus": "HELD",
-    "drivingLicenseVerified": true,
-    "notes": "Customer uploaded valid DL. 2 ISI Helmets requested.",
-    "bookedAt": "2026-10-19T04:08:14.316Z"
   },
   {
     "id": "test-htl-001",
