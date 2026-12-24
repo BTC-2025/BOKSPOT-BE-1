@@ -154,6 +154,67 @@ export class MerchantsService {
     });
   }
 
+  async getCabOps(merchantId: string) {
+    const merchant = await this.prisma.merchant.findUnique({ where: { id: merchantId } });
+    if (!merchant) return { vehicles: [], drivers: [], preferences: null, walletTxs: [] };
+    const meta = (merchant.metadata as Record<string, any>) || {};
+    return meta.cabOps || { vehicles: [], drivers: [], preferences: null, walletTxs: [] };
+  }
+
+  async saveCabOps(merchantId: string, body: Record<string, any>) {
+    const merchant = await this.prisma.merchant.findUnique({ where: { id: merchantId } });
+    const meta = (merchant?.metadata as Record<string, any>) || {};
+    const prevCabOps = (meta.cabOps as Record<string, any>) || {};
+    const nextCabOps = {
+      vehicles: Array.isArray(body.vehicles) ? body.vehicles : (prevCabOps.vehicles || []),
+      drivers: Array.isArray(body.drivers) ? body.drivers : (prevCabOps.drivers || []),
+      preferences: body.preferences !== undefined ? body.preferences : (prevCabOps.preferences ?? null),
+      walletTxs: Array.isArray(body.walletTxs) ? body.walletTxs : (prevCabOps.walletTxs || []),
+      updatedAt: new Date().toISOString(),
+    };
+
+    if (!merchant) {
+      let owner = await this.prisma.user.findFirst({ where: { deletedAt: null } });
+      if (!owner) {
+        owner = await this.prisma.user.create({
+          data: {
+            externalAuthId: `sys-owner-${Date.now()}`,
+            email: `partner-${Date.now()}@bokspot.local`,
+            name: 'BOKSPOT Fleet Partner',
+          },
+        });
+      }
+      await this.prisma.merchant.create({
+        data: {
+          id: merchantId,
+          ownerId: owner.id,
+          name: body.merchantName || 'Cab Fleet Partner',
+          slug: this.generateSlug(body.merchantName || 'cab-fleet-partner'),
+          email: `cab-${merchantId.slice(0, 8)}@bokspot.local`,
+          address: body.city || 'Chennai',
+          city: body.city || 'Chennai',
+          state: 'Tamil Nadu',
+          postalCode: '600001',
+          latitude: 13.0827,
+          longitude: 80.2707,
+          metadata: { cabOps: nextCabOps },
+        },
+      });
+      return nextCabOps;
+    }
+
+    await this.prisma.merchant.update({
+      where: { id: merchantId },
+      data: {
+        metadata: {
+          ...meta,
+          cabOps: nextCabOps,
+        },
+      },
+    });
+    return nextCabOps;
+  }
+
   private generateSlug(name: string): string {
     return name
       .toLowerCase()

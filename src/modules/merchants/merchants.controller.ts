@@ -1,4 +1,4 @@
-import { Controller, Get, Post, Patch, Param, Body, Query } from '@nestjs/common';
+import { Controller, Get, Post, Patch, Put, Param, Body, Query } from '@nestjs/common';
 import { ApiTags, ApiBearerAuth, ApiOperation, ApiQuery } from '@nestjs/swagger';
 import { MerchantsService } from './merchants.service';
 import { CreateMerchantDto } from './dto/create-merchant.dto';
@@ -90,6 +90,49 @@ export class MerchantsController {
       const m = merchants.find((item) => item.slug === slug);
       if (m) return m;
       throw e;
+    }
+  }
+
+  @Get(':id/cab-ops')
+  @Public()
+  @ApiOperation({ summary: 'Get real-time cab vehicles, drivers, preferences & wallet from backend' })
+  async getCabOps(@Param('id') id: string) {
+    try {
+      return await this.merchantsService.getCabOps(id);
+    } catch {
+      const merchants = this.readSharedMerchants();
+      const m = merchants.find((item) => item.id === id);
+      return m?.metadata?.cabOps || { vehicles: [], drivers: [], preferences: null, walletTxs: [] };
+    }
+  }
+
+  @Put(':id/cab-ops')
+  @Public()
+  @ApiOperation({ summary: 'Save real-time cab vehicles, drivers, preferences & wallet to backend' })
+  async saveCabOps(@Param('id') id: string, @Body() body: Record<string, any>) {
+    try {
+      return await this.merchantsService.saveCabOps(id, body);
+    } catch {
+      const merchants = this.readSharedMerchants();
+      const idx = merchants.findIndex((item) => item.id === id);
+      const prev = idx >= 0 ? (merchants[idx].metadata?.cabOps || {}) : {};
+      const nextCabOps = {
+        vehicles: Array.isArray(body.vehicles) ? body.vehicles : (prev.vehicles || []),
+        drivers: Array.isArray(body.drivers) ? body.drivers : (prev.drivers || []),
+        preferences: body.preferences !== undefined ? body.preferences : (prev.preferences ?? null),
+        walletTxs: Array.isArray(body.walletTxs) ? body.walletTxs : (prev.walletTxs || []),
+        updatedAt: new Date().toISOString(),
+      };
+      if (idx >= 0) {
+        merchants[idx] = {
+          ...merchants[idx],
+          metadata: { ...(merchants[idx].metadata || {}), cabOps: nextCabOps },
+        };
+      } else {
+        merchants.push({ id, metadata: { cabOps: nextCabOps } });
+      }
+      this.writeSharedMerchants(merchants);
+      return nextCabOps;
     }
   }
 
