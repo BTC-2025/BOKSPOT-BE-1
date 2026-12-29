@@ -509,3 +509,194 @@ model Task {
   @@index([ownerType, ownerId, completed])
   @@map("tasks")
 }
+
+// ============================================================
+// Platform Administration, RBAC & Support Tickets
+// ============================================================
+
+enum AdminAccountStatus {
+  INVITED
+  ACTIVE
+  SUSPENDED
+  REVOKED
+}
+
+enum AdminScopeType {
+  CATEGORY
+  CITY
+}
+
+enum TicketTargetType {
+  ADMIN
+  BUSINESS
+}
+
+enum TicketPriority {
+  LOW
+  NORMAL
+  HIGH
+  URGENT
+}
+
+enum TicketStatus {
+  OPEN
+  PENDING
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+}
+
+enum TicketMessageSender {
+  USER
+  ADMIN
+  MERCHANT
+  INTERNAL_NOTE
+}
+
+model AdminRole {
+  id              String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code            String           @unique
+  name            String
+  description     String?
+  isSystem        Boolean          @default(false) @map("is_system")
+  isActive        Boolean          @default(true) @map("is_active")
+  createdAt       DateTime         @default(now()) @map("created_at")
+  updatedAt       DateTime         @updatedAt @map("updated_at")
+  accounts        AdminAccount[]
+  rolePermissions RolePermission[]
+
+  @@index([code])
+  @@map("admin_roles")
+}
+
+model Permission {
+  id              String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  key             String           @unique
+  module          String
+  description     String?
+  createdAt       DateTime         @default(now()) @map("created_at")
+  rolePermissions RolePermission[]
+
+  @@index([module])
+  @@map("admin_permissions")
+}
+
+model RolePermission {
+  id           String     @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  roleId       String     @map("role_id") @db.Uuid
+  permissionId String     @map("permission_id") @db.Uuid
+  createdAt    DateTime   @default(now()) @map("created_at")
+  role         AdminRole  @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission   Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@unique([roleId, permissionId])
+  @@map("admin_role_permissions")
+}
+
+model AdminAccount {
+  id                 String             @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  externalAuthId     String?            @unique @map("external_auth_id")
+  email              String             @unique
+  name               String
+  passwordHash       String?            @map("password_hash")
+  roleId             String             @map("role_id") @db.Uuid
+  status             AdminAccountStatus @default(INVITED)
+  mfaEnabled         Boolean            @default(false) @map("mfa_enabled")
+  mfaSecretEncrypted String?            @map("mfa_secret_encrypted")
+  tokenVersion       Int                @default(1) @map("token_version")
+  invitedById        String?            @map("invited_by_id") @db.Uuid
+  inviteTokenHash    String?            @map("invite_token_hash")
+  inviteExpiresAt    DateTime?          @map("invite_expires_at")
+  lastLoginAt        DateTime?          @map("last_login_at")
+  suspendedAt        DateTime?          @map("suspended_at")
+  suspendReason      String?            @map("suspend_reason")
+  createdAt          DateTime           @default(now()) @map("created_at")
+  updatedAt          DateTime           @updatedAt @map("updated_at")
+  role               AdminRole          @relation(fields: [roleId], references: [id])
+  scopes             AdminScope[]
+  auditLogs          AuditLog[]
+
+  @@index([email])
+  @@index([roleId])
+  @@index([status])
+  @@map("admin_accounts")
+}
+
+model AdminScope {
+  id         String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  adminId    String         @map("admin_id") @db.Uuid
+  scopeType  AdminScopeType @map("scope_type")
+  scopeValue String         @map("scope_value")
+  createdAt  DateTime       @default(now()) @map("created_at")
+  admin      AdminAccount   @relation(fields: [adminId], references: [id], onDelete: Cascade)
+
+  @@unique([adminId, scopeType, scopeValue])
+  @@index([adminId, scopeType])
+  @@map("admin_scopes")
+}
+
+model AuditLog {
+  id         String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  actorId    String?       @map("actor_id") @db.Uuid
+  actorEmail String?       @map("actor_email")
+  actorRole  String?       @map("actor_role")
+  action     String
+  targetType String        @map("target_type")
+  targetId   String?       @map("target_id")
+  reason     String?
+  changes    Json?
+  ipAddress  String?       @map("ip_address")
+  userAgent  String?       @map("user_agent")
+  createdAt  DateTime      @default(now()) @map("created_at")
+  actor      AdminAccount? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  @@index([actorId])
+  @@index([action])
+  @@index([targetType, targetId])
+  @@index([createdAt])
+  @@map("admin_audit_logs")
+}
+
+model SupportTicket {
+  id              String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  ticketCode      String           @unique @map("ticket_code")
+  targetType      TicketTargetType @map("target_type")
+  userId          String?          @map("user_id") @db.Uuid
+  customerEmail   String?          @map("customer_email")
+  customerName    String?          @map("customer_name")
+  merchantId      String?          @map("merchant_id") @db.Uuid
+  merchantName    String?          @map("merchant_name")
+  categorySlug    String?          @map("category_slug")
+  city            String?
+  subject         String
+  message         String
+  priority        TicketPriority   @default(NORMAL)
+  status          TicketStatus     @default(OPEN)
+  assignedAdminId String?          @map("assigned_admin_id") @db.Uuid
+  bookingId       String?          @map("booking_id")
+  createdAt       DateTime         @default(now()) @map("created_at")
+  updatedAt       DateTime         @updatedAt @map("updated_at")
+  resolvedAt      DateTime?        @map("resolved_at")
+  messages        TicketMessage[]
+
+  @@index([targetType, status])
+  @@index([userId])
+  @@index([merchantId])
+  @@index([categorySlug])
+  @@index([city])
+  @@map("support_tickets")
+}
+
+model TicketMessage {
+  id         String              @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  ticketId   String              @map("ticket_id") @db.Uuid
+  senderType TicketMessageSender @map("sender_type")
+  senderId   String?             @map("sender_id")
+  senderName String?             @map("sender_name")
+  body       String
+  createdAt  DateTime            @default(now()) @map("created_at")
+  ticket     SupportTicket       @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  @@index([ticketId])
+  @@map("ticket_messages")
+}

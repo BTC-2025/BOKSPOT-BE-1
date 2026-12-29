@@ -1,12 +1,15 @@
-import { Injectable, Logger } from '@nestjs/common';
-import * as fs from 'fs';
-import * as path from 'path';
+import { Injectable } from '@nestjs/common';
+import { PrismaService } from '../../common/prisma/prisma.service';
+import { AdminPrincipal } from '../admin/admin.constants';
 
 export interface Ticket {
   id: string;
+  ticketCode?: string;
   targetType: 'ADMIN' | 'BUSINESS';
   merchantId?: string;
   merchantName?: string;
+  categorySlug?: string;
+  city?: string;
   subject: string;
   message: string;
   status: 'OPEN' | 'PENDING' | 'RESOLVED';
@@ -15,55 +18,84 @@ export interface Ticket {
 
 @Injectable()
 export class TicketsService {
-  private readonly logger = new Logger(TicketsService.name);
-  private readonly filePath = path.resolve(process.cwd(), 'shared-tickets.json');
+  constructor(private readonly prisma: PrismaService) {}
 
-  private readTickets(): Ticket[] {
-    try {
-      if (fs.existsSync(this.filePath)) {
-        const data = fs.readFileSync(this.filePath, 'utf8');
-        return JSON.parse(data) || [];
-      }
-    } catch (error) {
-      this.logger.error('Error reading shared-tickets.json', error);
-    }
-    return [];
-  }
-
-  private writeTickets(tickets: Ticket[]) {
-    try {
-      fs.writeFileSync(this.filePath, JSON.stringify(tickets, null, 2), 'utf8');
-    } catch (error) {
-      this.logger.error('Error writing to shared-tickets.json', error);
-    }
-  }
-
-  findAll(): Ticket[] {
-    return this.readTickets();
-  }
-
-  create(ticketData: Omit<Ticket, 'id' | 'status' | 'createdAt'>): Ticket {
-    const tickets = this.readTickets();
-    const newTicket: Ticket = {
-      ...ticketData,
-      id: 'TKT-' + Math.random().toString(36).substring(2, 8).toUpperCase(),
-      status: 'OPEN',
-      createdAt: new Date().toISOString(),
+  private toTicket(row: any): Ticket {
+    return {
+      id: row.ticketCode || row.id,
+      ticketCode: row.ticketCode,
+      targetType: row.targetType,
+      merchantId: row.merchantId ?? undefined,
+      merchantName: row.merchantName ?? undefined,
+      categorySlug: row.categorySlug ?? undefined,
+      city: row.city ?? undefined,
+      subject: row.subject,
+      message: row.message,
+      status: row.status,
+      createdAt: row.createdAt instanceof Date ? row.createdAt.toISOString() : String(row.createdAt),
     };
-    
-    // Add to top of list
-    tickets.unshift(newTicket);
-    this.writeTickets(tickets);
-    return newTicket;
   }
 
-  updateStatus(id: string, status: 'OPEN' | 'PENDING' | 'RESOLVED'): Ticket | null {
-    const tickets = this.readTickets();
-    const index = tickets.findIndex(t => t.id === id);
-    if (index === -1) return null;
+  async findAll(filters?: { admin?: AdminPrincipal; category?: string; city?: string }): Promise<Ticket[]> {
+    const where: any = {};
+    if (filters?.category) {
+      where.categorySlug = filters.category.trim().toLowerCase();
+    } else if (
+      filters?.admin &&
+      filters.admin.roleCode !== 'SUPER_ADMIN' &&
+      filters.admin.categoryScopes.length > 0
+    ) {
+      where.categorySlug = { in: filters.admin.categoryScopes };
+    }
 
-    tickets[index].status = status;
-    this.writeTickets(tickets);
-    return tickets[index];
+    if (filters?.city) {
+      where.city = { equals: filters.city.trim(), mode: 'insensitive' };
+    } else if (
+      filters?.admin &&
+      filters.admin.roleCode !== 'SUPER_ADMIN' &&
+      filters.admin.cityScopes.length > 0
+    ) {
+      where.city = { in: filters.admin.cityScopes, mode: 'insensitive' };
+    }
+
+    const rows = await this.prisma.supportTicket.findMany({
+      where,
+      orderBy: { createdAt: 'desc' },
+    });
+    return rows.map((r) => this.toTicket(r));
+  }
+
+  async create(ticketData: Omit<Ticket, 'id' | 'status' | 'createdAt'>): Promise<Ticket> {
+    const ticketCode = 'TKT-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+    const row = await this.prisma.supportTicket.create({
+      data: {
+        ticketCode,
+        targetType: ticketData.targetType,
+        merchantId: ticketData.merchantId || null,
+        merchantName: ticketData.merchantName || null,
+        categorySlug: ticketData.categorySlug ? ticketData.categorySlug.trim().toLowerCase() : null,
+        city: ticketData.city ? ticketData.city.trim().toLowerCase() : null,
+        subject: ticketData.subject,
+        message: ticketData.message,
+        status: 'OPEN',
+      },
+    });
+    return this.toTicket(row);
+  }
+
+  async updateStatus(id: string, status: 'OPEN' | 'PENDING' | 'RESOLVED'): Promise<Ticket | null> {
+    const existing = await this.prisma.supportTicket.findFirst({
+      where: { OR: [{ ticketCode: id }, { id: /^[0-9a-f-]{36}$/i.test(id) ? id : '00000000-0000-0000-0000-000000000000' }] },
+    });
+    if (!existing) return null;
+
+    const updated = await this.prisma.supportTicket.update({
+      where: { id: existing.id },
+      data: {
+        status,
+        resolvedAt: status === 'RESOLVED' ? new Date() : null,
+      },
+    });
+    return this.toTicket(updated);
   }
 }
