@@ -524,6 +524,19 @@ enum AdminAccountStatus {
 enum AdminScopeType {
   CATEGORY
   CITY
+  BUSINESS
+}
+
+enum AccessScopeMode {
+  ALL
+  SELECTED
+  NONE
+}
+
+enum AccessValidityType {
+  NO_EXPIRY
+  TEMPORARY
+  CUSTOM
 }
 
 enum TicketTargetType {
@@ -558,14 +571,20 @@ model AdminRole {
   code            String           @unique
   name            String
   description     String?
+  departmentId    String?          @map("department_id") @db.Uuid
   isSystem        Boolean          @default(false) @map("is_system")
   isActive        Boolean          @default(true) @map("is_active")
+  version         Int              @default(1)
+  archivedAt      DateTime?        @map("archived_at")
   createdAt       DateTime         @default(now()) @map("created_at")
   updatedAt       DateTime         @updatedAt @map("updated_at")
+  department      AdminDepartment? @relation(fields: [departmentId], references: [id], onDelete: SetNull)
   accounts        AdminAccount[]
   rolePermissions RolePermission[]
+  invitations     AdminInvitation[]
 
   @@index([code])
+  @@index([departmentId])
   @@map("admin_roles")
 }
 
@@ -598,6 +617,8 @@ model AdminAccount {
   externalAuthId     String?            @unique @map("external_auth_id")
   email              String             @unique
   name               String
+  phone              String?
+  avatarUrl          String?            @map("avatar_url")
   passwordHash       String?            @map("password_hash")
   roleId             String             @map("role_id") @db.Uuid
   status             AdminAccountStatus @default(INVITED)
@@ -612,9 +633,17 @@ model AdminAccount {
   suspendReason      String?            @map("suspend_reason")
   createdAt          DateTime           @default(now()) @map("created_at")
   updatedAt          DateTime           @updatedAt @map("updated_at")
-  role               AdminRole          @relation(fields: [roleId], references: [id])
-  scopes             AdminScope[]
-  auditLogs          AuditLog[]
+  role               AdminRole           @relation(fields: [roleId], references: [id])
+  scopes                 AdminScope[]
+  auditLogs              AuditLog[]
+  sessions               AdminSession[]
+  recoveryCodes          AdminRecoveryCode[]
+  notifications          AdminNotification[]
+  departmentMemberships  AdminDepartmentMembership[]
+  managedDepartments     AdminDepartment[]           @relation("DepartmentManager")
+  sentInvitations        AdminInvitation[]           @relation("InvitedByAdmin")
+  receivedInvitations    AdminInvitation[]           @relation("AdminAccountInvitations")
+  accessConfig           AdminAccessConfig?
 
   @@index([email])
   @@index([roleId])
@@ -635,23 +664,58 @@ model AdminScope {
   @@map("admin_scopes")
 }
 
+model AdminAccessConfig {
+  id             String             @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  adminId        String             @unique @map("admin_id") @db.Uuid
+  cityMode       AccessScopeMode    @default(ALL) @map("city_mode")
+  categoryMode   AccessScopeMode    @default(ALL) @map("category_mode")
+  businessMode   AccessScopeMode    @default(ALL) @map("business_mode")
+  validityType   AccessValidityType @default(NO_EXPIRY) @map("validity_type")
+  validFrom      DateTime?          @map("valid_from")
+  validUntil     DateTime?          @map("valid_until")
+  isRevoked      Boolean            @default(false) @map("is_revoked")
+  revokedAt      DateTime?          @map("revoked_at")
+  revokedById    String?            @map("revoked_by_id") @db.Uuid
+  revokeReason   String?            @map("revoke_reason")
+  version        Int                @default(1)
+  updatedById    String?            @map("updated_by_id") @db.Uuid
+  updatedByEmail String?            @map("updated_by_email")
+  createdAt      DateTime           @default(now()) @map("created_at")
+  updatedAt      DateTime           @updatedAt @map("updated_at")
+  admin          AdminAccount       @relation(fields: [adminId], references: [id], onDelete: Cascade)
+
+  @@index([validityType, validUntil])
+  @@index([isRevoked])
+  @@map("admin_access_configs")
+}
+
 model AuditLog {
-  id         String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
-  actorId    String?       @map("actor_id") @db.Uuid
-  actorEmail String?       @map("actor_email")
-  actorRole  String?       @map("actor_role")
-  action     String
-  targetType String        @map("target_type")
-  targetId   String?       @map("target_id")
-  reason     String?
-  changes    Json?
-  ipAddress  String?       @map("ip_address")
-  userAgent  String?       @map("user_agent")
-  createdAt  DateTime      @default(now()) @map("created_at")
-  actor      AdminAccount? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+  id              String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  actorId         String?       @map("actor_id") @db.Uuid
+  actorEmail      String?       @map("actor_email")
+  actorName       String?       @map("actor_name")
+  actorRole       String?       @map("actor_role")
+  actorDepartment String?       @map("actor_department")
+  action          String
+  module          String?
+  result          String?
+  severity        String?
+  targetType      String        @map("target_type")
+  targetId        String?       @map("target_id")
+  targetLabel     String?       @map("target_label")
+  reason          String?
+  changes         Json?
+  ipAddress       String?       @map("ip_address")
+  userAgent       String?       @map("user_agent")
+  requestId       String?       @map("request_id")
+  createdAt       DateTime      @default(now()) @map("created_at")
+  actor           AdminAccount? @relation(fields: [actorId], references: [id], onDelete: SetNull)
 
   @@index([actorId])
   @@index([action])
+  @@index([module])
+  @@index([result])
+  @@index([severity])
   @@index([targetType, targetId])
   @@index([createdAt])
   @@map("admin_audit_logs")
@@ -699,4 +763,142 @@ model TicketMessage {
 
   @@index([ticketId])
   @@map("ticket_messages")
+}
+
+model AdminSession {
+  id           String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  adminId      String       @map("admin_id") @db.Uuid
+  tokenVersion Int          @map("token_version")
+  ipAddress    String?      @map("ip_address")
+  userAgent    String?      @map("user_agent")
+  lastActiveAt DateTime     @default(now()) @map("last_active_at")
+  revokedAt    DateTime?    @map("revoked_at")
+  createdAt    DateTime     @default(now()) @map("created_at")
+  admin        AdminAccount @relation(fields: [adminId], references: [id], onDelete: Cascade)
+
+  @@index([adminId, revokedAt])
+  @@map("admin_sessions")
+}
+
+model AdminRecoveryCode {
+  id        String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  adminId   String       @map("admin_id") @db.Uuid
+  codeHash  String       @map("code_hash")
+  usedAt    DateTime?    @map("used_at")
+  createdAt DateTime     @default(now()) @map("created_at")
+  admin     AdminAccount @relation(fields: [adminId], references: [id], onDelete: Cascade)
+
+  @@index([adminId, usedAt])
+  @@map("admin_recovery_codes")
+}
+
+model AdminNotification {
+  id               String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  recipientAdminId String?       @map("recipient_admin_id") @db.Uuid
+  type             String
+  title            String
+  message          String
+  link             String?
+  isRead           Boolean       @default(false) @map("is_read")
+  readAt           DateTime?     @map("read_at")
+  createdAt        DateTime      @default(now()) @map("created_at")
+  recipient        AdminAccount? @relation(fields: [recipientAdminId], references: [id], onDelete: Cascade)
+
+  @@index([recipientAdminId, isRead, createdAt])
+  @@map("admin_notifications")
+}
+
+enum DepartmentStatus {
+  ACTIVE
+  INACTIVE
+  ARCHIVED
+}
+
+model AdminDepartment {
+  id             String                      @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  name           String                      @unique
+  code           String                      @unique
+  description    String?
+  icon           String                      @default("building")
+  status         DepartmentStatus            @default(ACTIVE)
+  managerId      String?                     @map("manager_id") @db.Uuid
+  allowedModules String[]                    @default([]) @map("allowed_modules")
+  createdAt      DateTime                    @default(now()) @map("created_at")
+  updatedAt      DateTime                    @updatedAt @map("updated_at")
+  archivedAt     DateTime?                   @map("archived_at")
+  manager        AdminAccount?               @relation("DepartmentManager", fields: [managerId], references: [id], onDelete: SetNull)
+  memberships    AdminDepartmentMembership[]
+  roles          AdminRole[]
+  invitations    AdminInvitation[]
+
+  @@index([status])
+  @@index([managerId])
+  @@map("admin_departments")
+}
+
+model AdminDepartmentMembership {
+  id           String          @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  departmentId String          @map("department_id") @db.Uuid
+  adminId      String          @map("admin_id") @db.Uuid
+  isPrimary    Boolean         @default(true) @map("is_primary")
+  joinedAt     DateTime        @default(now()) @map("joined_at")
+  department   AdminDepartment @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  admin        AdminAccount    @relation(fields: [adminId], references: [id], onDelete: Cascade)
+
+  @@unique([departmentId, adminId])
+  @@index([adminId, isPrimary])
+  @@map("admin_department_memberships")
+}
+
+enum InvitationStatus {
+  PENDING
+  ACCEPTED
+  EXPIRED
+  REVOKED
+}
+
+enum InvitationEmailStatus {
+  NOT_CONFIGURED
+  SENT
+  FAILED
+}
+
+model AdminInvitation {
+  id                  String                @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email               String
+  name                String
+  phone               String?
+  departmentId        String?               @map("department_id") @db.Uuid
+  roleId              String                @map("role_id") @db.Uuid
+  categoryScopes      String[]              @default([]) @map("category_scopes")
+  cityScopes          String[]              @default([]) @map("city_scopes")
+  personalMessage     String?               @map("personal_message")
+  invitedById         String                @map("invited_by_id") @db.Uuid
+  adminAccountId      String?               @map("admin_account_id") @db.Uuid
+  tokenHash           String                @unique @map("token_hash")
+  status              InvitationStatus      @default(PENDING)
+  validityHours       Int                   @default(24) @map("validity_hours")
+  expiresAt           DateTime              @map("expires_at")
+  acceptedAt          DateTime?             @map("accepted_at")
+  revokedAt           DateTime?             @map("revoked_at")
+  revokedById         String?               @map("revoked_by_id") @db.Uuid
+  revocationReason    String?               @map("revocation_reason")
+  resendCount         Int                   @default(0) @map("resend_count")
+  lastResentAt        DateTime?             @map("last_resent_at")
+  emailDeliveryStatus InvitationEmailStatus @default(NOT_CONFIGURED) @map("email_delivery_status")
+  emailError          String?               @map("email_error")
+  createdAt           DateTime              @default(now()) @map("created_at")
+  updatedAt           DateTime              @updatedAt @map("updated_at")
+
+  department   AdminDepartment? @relation(fields: [departmentId], references: [id], onDelete: SetNull)
+  role         AdminRole        @relation(fields: [roleId], references: [id])
+  invitedBy    AdminAccount     @relation("InvitedByAdmin", fields: [invitedById], references: [id])
+  adminAccount AdminAccount?    @relation("AdminAccountInvitations", fields: [adminAccountId], references: [id], onDelete: SetNull)
+
+  @@index([status, expiresAt])
+  @@index([email])
+  @@index([invitedById])
+  @@index([departmentId])
+  @@index([roleId])
+  @@map("admin_invitations")
 }

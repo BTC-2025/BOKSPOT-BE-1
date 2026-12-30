@@ -35,6 +35,7 @@ const websocket_module_1 = require("./modules/websocket/websocket.module");
 const booking_types_module_1 = require("./modules/booking-types/booking-types.module");
 const tickets_module_1 = require("./modules/tickets/tickets.module");
 const tasks_module_1 = require("./modules/tasks/tasks.module");
+const admin_module_1 = require("./modules/admin/admin.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -83,6 +84,7 @@ exports.AppModule = AppModule = __decorate([
             booking_types_module_1.BookingTypesModule,
             tickets_module_1.TicketsModule,
             tasks_module_1.TasksModule,
+            admin_module_1.AdminModule,
         ],
     })
 ], AppModule);

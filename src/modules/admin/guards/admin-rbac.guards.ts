@@ -1,5 +1,6 @@
 import { CanActivate, ExecutionContext, ForbiddenException, Injectable } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
+import { canAdminAccessResource } from '../admin-access.evaluator';
 import { AdminPrincipal } from '../admin.constants';
 import {
   ADMIN_PERMISSIONS_KEY,
@@ -70,6 +71,9 @@ export class AdminScopeGuard implements CanActivate {
     if (!admin) throw new ForbiddenException('Admin authentication required');
 
     if (admin.roleCode === 'SUPER_ADMIN') return true;
+    if (admin.accessStatus && admin.accessStatus !== 'ACTIVE') {
+      throw new ForbiddenException(`Operational access is ${admin.accessStatus.toLowerCase()}`);
+    }
 
     const extractValue = (key?: string): string | undefined => {
       if (!key) return undefined;
@@ -78,17 +82,16 @@ export class AdminScopeGuard implements CanActivate {
     };
 
     const requestedCategory = extractValue(scopeOptions.categoryParam);
-    if (requestedCategory && admin.categoryScopes.length > 0) {
-      if (!admin.categoryScopes.includes(requestedCategory)) {
-        throw new ForbiddenException(`Access denied for category scope: ${requestedCategory}`);
-      }
-    }
-
     const requestedCity = extractValue(scopeOptions.cityParam);
-    if (requestedCity && admin.cityScopes.length > 0) {
-      if (!admin.cityScopes.includes(requestedCity)) {
-        throw new ForbiddenException(`Access denied for city scope: ${requestedCity}`);
-      }
+
+    if (
+      (requestedCategory || requestedCity) &&
+      !canAdminAccessResource(admin, {
+        category: requestedCategory,
+        city: requestedCity,
+      })
+    ) {
+      throw new ForbiddenException('Access denied for requested city or category scope');
     }
 
     return true;

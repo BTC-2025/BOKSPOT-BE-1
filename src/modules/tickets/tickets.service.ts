@@ -1,5 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import { PrismaService } from '../../common/prisma/prisma.service';
+import { buildTicketScopeWhere } from '../admin/admin-access.evaluator';
 import { AdminPrincipal } from '../admin/admin.constants';
 
 export interface Ticket {
@@ -37,26 +38,18 @@ export class TicketsService {
   }
 
   async findAll(filters?: { admin?: AdminPrincipal; category?: string; city?: string }): Promise<Ticket[]> {
-    const where: any = {};
+    const scopeWhere = buildTicketScopeWhere(filters?.admin);
+    const andConditions: any[] = [];
+    if (Object.keys(scopeWhere).length > 0) {
+      andConditions.push(scopeWhere);
+    }
     if (filters?.category) {
-      where.categorySlug = filters.category.trim().toLowerCase();
-    } else if (
-      filters?.admin &&
-      filters.admin.roleCode !== 'SUPER_ADMIN' &&
-      filters.admin.categoryScopes.length > 0
-    ) {
-      where.categorySlug = { in: filters.admin.categoryScopes };
+      andConditions.push({ categorySlug: filters.category.trim().toLowerCase() });
     }
-
     if (filters?.city) {
-      where.city = { equals: filters.city.trim(), mode: 'insensitive' };
-    } else if (
-      filters?.admin &&
-      filters.admin.roleCode !== 'SUPER_ADMIN' &&
-      filters.admin.cityScopes.length > 0
-    ) {
-      where.city = { in: filters.admin.cityScopes, mode: 'insensitive' };
+      andConditions.push({ city: { equals: filters.city.trim(), mode: 'insensitive' } });
     }
+    const where = andConditions.length > 0 ? { AND: andConditions } : {};
 
     const rows = await this.prisma.supportTicket.findMany({
       where,
@@ -80,6 +73,19 @@ export class TicketsService {
         status: 'OPEN',
       },
     });
+    try {
+      await this.prisma.adminNotification.create({
+        data: {
+          recipientAdminId: null,
+          type: 'TICKET_CREATED',
+          title: `New Support Ticket (${ticketCode})`,
+          message: ticketData.subject,
+          link: '/superadmin/tickets',
+        },
+      });
+    } catch {
+      // Non-blocking notification
+    }
     return this.toTicket(row);
   }
 

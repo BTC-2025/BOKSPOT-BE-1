@@ -1,16 +1,20 @@
 import {
   BadRequestException,
   ConflictException,
+  ForbiddenException,
   Injectable,
   NotFoundException,
+  Optional,
 } from '@nestjs/common';
 import * as crypto from 'crypto';
 import { PrismaService } from '../../common/prisma/prisma.service';
+import { RedisService } from '../../common/redis/redis.service';
 import {
   ADMIN_PERMISSIONS,
   AdminPrincipal,
   INITIAL_ADMIN_ROLES,
 } from './admin.constants';
+import { buildTicketScopeWhere } from './admin-access.evaluator';
 import { AdminAuditService } from './admin-audit.service';
 import {
   AssignRolePermissionsDto,
@@ -25,6 +29,7 @@ export class AdminService {
   constructor(
     private readonly prisma: PrismaService,
     private readonly auditService: AdminAuditService,
+    @Optional() private readonly redis?: RedisService,
   ) {}
 
   async seedDefaultRolesAndPermissions() {
@@ -95,6 +100,10 @@ export class AdminService {
       include: {
         role: { select: { id: true, code: true, name: true } },
         scopes: true,
+        departmentMemberships: {
+          where: { isPrimary: true },
+          include: { department: { select: { id: true, name: true, code: true, status: true } } },
+        },
       },
       orderBy: { createdAt: 'desc' },
     });
@@ -103,9 +112,12 @@ export class AdminService {
       id: a.id,
       email: a.email,
       name: a.name,
+      phone: a.phone ?? null,
+      avatarUrl: a.avatarUrl ?? null,
       status: a.status,
       mfaEnabled: a.mfaEnabled,
       role: a.role,
+      department: a.departmentMemberships[0]?.department ?? null,
       categoryScopes: a.scopes.filter((s) => s.scopeType === 'CATEGORY').map((s) => s.scopeValue),
       cityScopes: a.scopes.filter((s) => s.scopeType === 'CITY').map((s) => s.scopeValue),
       lastLoginAt: a.lastLoginAt,
@@ -122,9 +134,25 @@ export class AdminService {
       throw new ConflictException('An admin account with this email already exists');
     }
 
+    if (dto.roleCode === 'SUPER_ADMIN') {
+      throw new ForbiddenException('Cannot invite new accounts with the protected SUPER_ADMIN role');
+    }
+
     const role = await this.prisma.adminRole.findUnique({ where: { code: dto.roleCode } });
-    if (!role || !role.isActive) {
-      throw new BadRequestException(`Invalid or inactive role: ${dto.roleCode}`);
+    if (!role || !role.isActive || role.archivedAt) {
+      throw new BadRequestException(`Invalid, inactive, or archived role: ${dto.roleCode}`);
+    }
+
+    if (dto.departmentId) {
+      const dept = await this.prisma.adminDepartment.findUnique({ where: { id: dto.departmentId } });
+      if (!dept || dept.status !== 'ACTIVE') {
+        throw new BadRequestException('Selected department is invalid or not ACTIVE');
+      }
+      if (role.departmentId && role.departmentId !== dept.id) {
+        throw new BadRequestException('Selected role is not compatible with the selected department');
+      }
+    } else if (role.departmentId) {
+      throw new BadRequestException('Selected role requires its assigned department');
     }
 
     const rawInviteToken = crypto.randomBytes(32).toString('hex');
@@ -140,6 +168,13 @@ export class AdminService {
         invitedById: actor.id,
         inviteTokenHash,
         inviteExpiresAt,
+        ...(dto.departmentId
+          ? {
+              departmentMemberships: {
+                create: { departmentId: dto.departmentId, isPrimary: true },
+              },
+            }
+          : {}),
         scopes: {
           create: [
             ...(dto.categoryScopes || []).map((val) => ({
@@ -171,6 +206,20 @@ export class AdminService {
       },
     });
 
+    try {
+      await this.prisma.adminNotification.create({
+        data: {
+          recipientAdminId: null,
+          type: 'ADMIN_INVITED',
+          title: 'New Admin Invitation Sent',
+          message: `${actor.email} invited ${email} as ${role.code}.`,
+          link: '/superadmin/admins?tab=invitations',
+        },
+      });
+    } catch {
+      // Non-blocking notification
+    }
+
     return {
       id: created.id,
       email: created.email,
@@ -184,10 +233,29 @@ export class AdminService {
   }
 
   async updateAdminRole(actor: AdminPrincipal, adminId: string, dto: UpdateAdminRoleDto) {
+    if (actor.id === adminId) {
+      throw new ForbiddenException('Self-demotion or modifying your own role is not permitted');
+    }
     const target = await this.ensureNotLastActiveSuperAdmin(adminId);
+    if (target.role.code === 'SUPER_ADMIN') {
+      throw new ForbiddenException('Protected SUPER_ADMIN account cannot be reassigned');
+    }
+    if (dto.roleCode === 'SUPER_ADMIN') {
+      throw new ForbiddenException('Cannot assign SUPER_ADMIN via ordinary role assignment');
+    }
+
     const nextRole = await this.prisma.adminRole.findUnique({ where: { code: dto.roleCode } });
-    if (!nextRole || !nextRole.isActive) {
-      throw new BadRequestException(`Invalid or inactive role: ${dto.roleCode}`);
+    if (!nextRole || !nextRole.isActive || nextRole.archivedAt) {
+      throw new BadRequestException(`Invalid, inactive, or archived role: ${dto.roleCode}`);
+    }
+
+    const membership = await this.prisma.adminDepartmentMembership.findFirst({
+      where: { adminId, isPrimary: true },
+    });
+    if (nextRole.departmentId && membership && nextRole.departmentId !== membership.departmentId) {
+      throw new BadRequestException(
+        'Target role belongs to a different department. Transfer the admin department first.',
+      );
     }
 
     const updated = await this.prisma.adminAccount.update({
@@ -260,18 +328,27 @@ export class AdminService {
 
   async suspendAdmin(actor: AdminPrincipal, adminId: string, reason: string) {
     if (actor.id === adminId) {
-      throw new BadRequestException('Cannot suspend your own active session');
+      throw new ForbiddenException('Cannot suspend your own active account');
     }
-    await this.ensureNotLastActiveSuperAdmin(adminId);
+    const target = await this.ensureNotLastActiveSuperAdmin(adminId);
+    if (target.role.code === 'SUPER_ADMIN') {
+      throw new ForbiddenException('Protected SUPER_ADMIN account cannot be suspended');
+    }
 
-    const updated = await this.prisma.adminAccount.update({
-      where: { id: adminId },
-      data: {
-        status: 'SUSPENDED',
-        suspendedAt: new Date(),
-        suspendReason: reason,
-        tokenVersion: { increment: 1 },
-      },
+    const updated = await this.prisma.$transaction(async (tx) => {
+      await tx.adminSession.updateMany({
+        where: { adminId, revokedAt: null },
+        data: { revokedAt: new Date() },
+      });
+      return tx.adminAccount.update({
+        where: { id: adminId },
+        data: {
+          status: 'SUSPENDED',
+          suspendedAt: new Date(),
+          suspendReason: reason,
+          tokenVersion: { increment: 1 },
+        },
+      });
     });
 
     await this.auditService.log({
@@ -289,10 +366,30 @@ export class AdminService {
   }
 
   async reactivateAdmin(actor: AdminPrincipal, adminId: string, reason: string) {
-    const target = await this.prisma.adminAccount.findUnique({ where: { id: adminId } });
+    const target = await this.prisma.adminAccount.findUnique({
+      where: { id: adminId },
+      include: {
+        role: true,
+        departmentMemberships: {
+          where: { isPrimary: true },
+          include: { department: true },
+        },
+      },
+    });
     if (!target) throw new NotFoundException('Admin account not found');
     if (!target.passwordHash) {
       throw new BadRequestException('Invited admin has not completed account activation');
+    }
+    if (!target.role.isActive || target.role.archivedAt) {
+      throw new BadRequestException(
+        'Cannot reactivate account because its assigned role is inactive or archived. Reassign a valid role first.',
+      );
+    }
+    const dept = target.departmentMemberships[0]?.department;
+    if (dept && dept.status !== 'ACTIVE') {
+      throw new BadRequestException(
+        `Cannot reactivate account because its assigned department "${dept.name}" is ${dept.status.toLowerCase()}.`,
+      );
     }
 
     const updated = await this.prisma.adminAccount.update({
@@ -322,9 +419,15 @@ export class AdminService {
     const target = await this.prisma.adminAccount.findUnique({ where: { id: adminId } });
     if (!target) throw new NotFoundException('Admin account not found');
 
-    const updated = await this.prisma.adminAccount.update({
-      where: { id: adminId },
-      data: { tokenVersion: { increment: 1 } },
+    const updated = await this.prisma.$transaction(async (tx) => {
+      await tx.adminSession.updateMany({
+        where: { adminId, revokedAt: null },
+        data: { revokedAt: new Date() },
+      });
+      return tx.adminAccount.update({
+        where: { id: adminId },
+        data: { tokenVersion: { increment: 1 } },
+      });
     });
 
     await this.auditService.log({
@@ -453,6 +556,232 @@ export class AdminService {
       orderBy: { createdAt: 'desc' },
       take,
     });
+  }
+
+  async listNotifications(admin: AdminPrincipal, limit = 25) {
+    const where = {
+      OR: [{ recipientAdminId: admin.id }, { recipientAdminId: null }],
+    };
+    const [items, unreadCount] = await Promise.all([
+      this.prisma.adminNotification.findMany({
+        where,
+        orderBy: { createdAt: 'desc' },
+        take: Math.min(50, Math.max(1, limit)),
+      }),
+      this.prisma.adminNotification.count({
+        where: { ...where, isRead: false },
+      }),
+    ]);
+    return { items, unreadCount };
+  }
+
+  async markNotificationRead(admin: AdminPrincipal, notificationId: string) {
+    const existing = await this.prisma.adminNotification.findFirst({
+      where: {
+        id: notificationId,
+        OR: [{ recipientAdminId: admin.id }, { recipientAdminId: null }],
+      },
+    });
+    if (!existing) throw new NotFoundException('Notification not found');
+    return this.prisma.adminNotification.update({
+      where: { id: existing.id },
+      data: { isRead: true, readAt: new Date() },
+    });
+  }
+
+  async markAllNotificationsRead(admin: AdminPrincipal) {
+    const res = await this.prisma.adminNotification.updateMany({
+      where: {
+        isRead: false,
+        OR: [{ recipientAdminId: admin.id }, { recipientAdminId: null }],
+      },
+      data: { isRead: true, readAt: new Date() },
+    });
+    return { updatedCount: res.count };
+  }
+
+  async globalSearch(admin: AdminPrincipal, query: string) {
+    const q = (query || '').trim();
+    if (q.length < 2) {
+      return {
+        query: q,
+        customers: [],
+        businesses: [],
+        bookings: [],
+        tickets: [],
+        admins: [],
+        unavailable: [] as string[],
+      };
+    }
+
+    const perms = new Set(admin.permissions);
+    const unavailable: string[] = [];
+
+    const customersPromise = perms.has('users.read')
+      ? this.prisma.user.findMany({
+          where: {
+            deletedAt: null,
+            OR: [
+              { name: { contains: q, mode: 'insensitive' } },
+              { email: { contains: q, mode: 'insensitive' } },
+              { phone: { contains: q, mode: 'insensitive' } },
+            ],
+          },
+          select: { id: true, name: true, email: true, phone: true, isActive: true },
+          take: 5,
+        })
+      : (unavailable.push('Customers (missing users.read)'), Promise.resolve([]));
+
+    const bizWhere: any = {
+      deletedAt: null,
+      OR: [
+        { name: { contains: q, mode: 'insensitive' } },
+        { email: { contains: q, mode: 'insensitive' } },
+        { city: { contains: q, mode: 'insensitive' } },
+      ],
+    };
+    if (admin.roleCode !== 'SUPER_ADMIN') {
+      if (admin.cityMode === 'NONE' || admin.businessMode === 'NONE') {
+        bizWhere.id = '00000000-0000-0000-0000-000000000000';
+      } else {
+        if (admin.cityMode === 'SELECTED') {
+          bizWhere.city = admin.cityScopes.length
+            ? { in: admin.cityScopes, mode: 'insensitive' }
+            : '___NONE___';
+        }
+        if (admin.businessMode === 'SELECTED') {
+          bizWhere.id = admin.businessScopes?.length
+            ? { in: admin.businessScopes }
+            : '00000000-0000-0000-0000-000000000000';
+        }
+      }
+    }
+
+    const businessesPromise = perms.has('merchants.read')
+      ? this.prisma.merchant.findMany({
+          where: bizWhere,
+          select: { id: true, name: true, city: true, isVerified: true, isActive: true },
+          take: 5,
+        })
+      : (unavailable.push('Businesses (missing merchants.read)'), Promise.resolve([]));
+
+    const bookingsPromise =
+      perms.has('analytics.global.read') || perms.has('admin.accounts.read')
+        ? this.prisma.booking.findMany({
+            where: {
+              deletedAt: null,
+              OR: [
+                { bookingReference: { contains: q, mode: 'insensitive' } },
+                { notes: { contains: q, mode: 'insensitive' } },
+              ],
+            },
+            select: {
+              id: true,
+              bookingReference: true,
+              status: true,
+              totalAmount: true,
+              currency: true,
+            },
+            take: 5,
+          })
+        : (unavailable.push('Bookings (missing analytics.global.read)'), Promise.resolve([]));
+
+    const ticketScope = buildTicketScopeWhere(admin);
+    const ticketWhere: any = {
+      AND: [
+        ...(Object.keys(ticketScope).length > 0 ? [ticketScope] : []),
+        {
+          OR: [
+            { ticketCode: { contains: q, mode: 'insensitive' } },
+            { subject: { contains: q, mode: 'insensitive' } },
+            { customerName: { contains: q, mode: 'insensitive' } },
+            { merchantName: { contains: q, mode: 'insensitive' } },
+          ],
+        },
+      ],
+    };
+    const ticketsPromise = perms.has('tickets.read')
+      ? this.prisma.supportTicket.findMany({
+          where: ticketWhere,
+          select: { id: true, ticketCode: true, subject: true, status: true, priority: true },
+          take: 5,
+        })
+      : (unavailable.push('Support Tickets (missing tickets.read)'), Promise.resolve([]));
+
+    const adminsPromise = perms.has('admin.accounts.read')
+      ? this.prisma.adminAccount.findMany({
+          where: {
+            OR: [
+              { name: { contains: q, mode: 'insensitive' } },
+              { email: { contains: q, mode: 'insensitive' } },
+            ],
+          },
+          select: {
+            id: true,
+            name: true,
+            email: true,
+            status: true,
+            role: { select: { code: true } },
+          },
+          take: 5,
+        })
+      : (unavailable.push('Admin Accounts (missing admin.accounts.read)'), Promise.resolve([]));
+
+    const [customers, businesses, bookings, tickets, admins] = await Promise.all([
+      customersPromise,
+      businessesPromise,
+      bookingsPromise,
+      ticketsPromise,
+      adminsPromise,
+    ]);
+
+    return {
+      query: q,
+      customers,
+      businesses,
+      bookings,
+      tickets,
+      admins,
+      unavailable,
+    };
+  }
+
+  async getSystemHealth() {
+    let database: 'up' | 'down' = 'down';
+    let dbLatencyMs: number | null = null;
+    try {
+      const t0 = Date.now();
+      await this.prisma.$queryRaw`SELECT 1`;
+      dbLatencyMs = Date.now() - t0;
+      database = 'up';
+    } catch {
+      database = 'down';
+    }
+
+    let redis: 'up' | 'down' = 'down';
+    try {
+      if (this.redis?.client?.status === 'ready') {
+        const pong = await Promise.race([
+          this.redis.client.ping(),
+          new Promise<null>((resolve) => setTimeout(() => resolve(null), 1000)),
+        ]);
+        if (pong === 'PONG') redis = 'up';
+      }
+    } catch {
+      redis = 'down';
+    }
+
+    const status: 'online' | 'degraded' | 'offline' =
+      database === 'down' ? 'offline' : redis === 'up' ? 'online' : 'degraded';
+
+    return {
+      status,
+      database,
+      dbLatencyMs,
+      redis,
+      uptimeSeconds: Math.floor(process.uptime()),
+      timestamp: new Date().toISOString(),
+    };
   }
 }
 

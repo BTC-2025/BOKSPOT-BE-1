@@ -563,5 +563,40 @@
     "images": [
       "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&q=80"
     ]
+  },
+  {
+    "id": "3ff80916-084c-5656-85c1-58143c92c3eb",
+    "metadata": {
+      "cabOps": {
+        "vehicles": [
+          {
+            "plateNumber": "TN 58 AB 1234",
+            "model": "Maruti Swift Dzire",
+            "cabTier": "Mini",
+            "seats": 4,
+            "fuelType": "Diesel / CNG",
+            "acEnabled": true,
+            "status": "AVAILABLE",
+            "id": "veh-1798100023282-a17y",
+            "merchantId": "3ff80916-084c-5656-85c1-58143c92c3eb",
+            "createdAt": "2026-12-24T08:13:43.282Z"
+          }
+        ],
+        "drivers": [
+          {
+            "name": "kumaran",
+            "phone": "2895892352",
+            "licenseNumber": "TN 98 38898582",
+            "dutyStatus": "ONLINE",
+            "id": "drv-1798102780407-and6",
+            "merchantId": "3ff80916-084c-5656-85c1-58143c92c3eb",
+            "createdAt": "2026-12-24T08:59:40.407Z"
+          }
+        ],
+        "preferences": null,
+        "walletTxs": [],
+        "updatedAt": "2026-12-24T09:00:29.247Z"
+      }
+    }
   }
 ]

@@ -27,6 +27,18 @@ let GeolocationController = class GeolocationController {
     async getMerchantsInBounds(swLat, swLng, neLat, neLng, limit) {
         return this.geoService.getMerchantsInBounds(swLat, swLng, neLat, neLng, limit);
     }
+    async autocomplete(input, city, lat, lng) {
+        return this.geoService.autocompletePlaces(input, city, lat, lng);
+    }
+    async reverseGeocode(lat, lng) {
+        return this.geoService.reverseGeocode(Number(lat), Number(lng));
+    }
+    async getRouteDistance(originLat, originLng, destLat, destLng) {
+        return this.geoService.getRouteDistance(Number(originLat), Number(originLng), Number(destLat), Number(destLng));
+    }
+    async getRouteDirections(originLat, originLng, destLat, destLng) {
+        return this.geoService.getRouteDirections(Number(originLat), Number(originLng), Number(destLat), Number(destLng));
+    }
 };
 exports.GeolocationController = GeolocationController;
 __decorate([
@@ -59,6 +71,52 @@ __decorate([
     __metadata("design:paramtypes", [Number, Number, Number, Number, Number]),
     __metadata("design:returntype", Promise)
 ], GeolocationController.prototype, "getMerchantsInBounds", null);
+__decorate([
+    (0, common_1.Get)('autocomplete'),
+    (0, public_decorator_1.Public)(),
+    (0, swagger_1.ApiOperation)({ summary: 'Street & place autocomplete via Ola Maps' }),
+    __param(0, (0, common_1.Query)('input')),
+    __param(1, (0, common_1.Query)('city')),
+    __param(2, (0, common_1.Query)('lat')),
+    __param(3, (0, common_1.Query)('lng')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [String, String, String, String]),
+    __metadata("design:returntype", Promise)
+], GeolocationController.prototype, "autocomplete", null);
+__decorate([
+    (0, common_1.Get)('reverse-geocode'),
+    (0, public_decorator_1.Public)(),
+    (0, swagger_1.ApiOperation)({ summary: 'Reverse geocode lat/lng to street address' }),
+    __param(0, (0, common_1.Query)('lat')),
+    __param(1, (0, common_1.Query)('lng')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Number, Number]),
+    __metadata("design:returntype", Promise)
+], GeolocationController.prototype, "reverseGeocode", null);
+__decorate([
+    (0, common_1.Get)('distance'),
+    (0, public_decorator_1.Public)(),
+    (0, swagger_1.ApiOperation)({ summary: 'Calculate road distance & ETA between two points' }),
+    __param(0, (0, common_1.Query)('originLat')),
+    __param(1, (0, common_1.Query)('originLng')),
+    __param(2, (0, common_1.Query)('destLat')),
+    __param(3, (0, common_1.Query)('destLng')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Number, Number, Number, Number]),
+    __metadata("design:returntype", Promise)
+], GeolocationController.prototype, "getRouteDistance", null);
+__decorate([
+    (0, common_1.Get)('directions'),
+    (0, public_decorator_1.Public)(),
+    (0, swagger_1.ApiOperation)({ summary: 'Get road route polyline, distance & ETA via Ola Maps Directions' }),
+    __param(0, (0, common_1.Query)('originLat')),
+    __param(1, (0, common_1.Query)('originLng')),
+    __param(2, (0, common_1.Query)('destLat')),
+    __param(3, (0, common_1.Query)('destLng')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Number, Number, Number, Number]),
+    __metadata("design:returntype", Promise)
+], GeolocationController.prototype, "getRouteDirections", null);
 exports.GeolocationController = GeolocationController = __decorate([
     (0, swagger_1.ApiTags)('geolocation'),
     (0, common_1.Controller)('geo'),

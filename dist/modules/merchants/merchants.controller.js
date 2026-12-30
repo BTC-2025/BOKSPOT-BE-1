@@ -119,6 +119,44 @@ let MerchantsController = class MerchantsController {
             throw e;
         }
     }
+    async getCabOps(id) {
+        try {
+            return await this.merchantsService.getCabOps(id);
+        }
+        catch {
+            const merchants = this.readSharedMerchants();
+            const m = merchants.find((item) => item.id === id);
+            return m?.metadata?.cabOps || { vehicles: [], drivers: [], preferences: null, walletTxs: [] };
+        }
+    }
+    async saveCabOps(id, body) {
+        try {
+            return await this.merchantsService.saveCabOps(id, body);
+        }
+        catch {
+            const merchants = this.readSharedMerchants();
+            const idx = merchants.findIndex((item) => item.id === id);
+            const prev = idx >= 0 ? (merchants[idx].metadata?.cabOps || {}) : {};
+            const nextCabOps = {
+                vehicles: Array.isArray(body.vehicles) ? body.vehicles : (prev.vehicles || []),
+                drivers: Array.isArray(body.drivers) ? body.drivers : (prev.drivers || []),
+                preferences: body.preferences !== undefined ? body.preferences : (prev.preferences ?? null),
+                walletTxs: Array.isArray(body.walletTxs) ? body.walletTxs : (prev.walletTxs || []),
+                updatedAt: new Date().toISOString(),
+            };
+            if (idx >= 0) {
+                merchants[idx] = {
+                    ...merchants[idx],
+                    metadata: { ...(merchants[idx].metadata || {}), cabOps: nextCabOps },
+                };
+            }
+            else {
+                merchants.push({ id, metadata: { cabOps: nextCabOps } });
+            }
+            this.writeSharedMerchants(merchants);
+            return nextCabOps;
+        }
+    }
     async findById(id) {
         try {
             return await this.merchantsService.findById(id);
@@ -200,6 +238,25 @@ __decorate([
     __metadata("design:paramtypes", [String]),
     __metadata("design:returntype", Promise)
 ], MerchantsController.prototype, "findBySlug", null);
+__decorate([
+    (0, common_1.Get)(':id/cab-ops'),
+    (0, public_decorator_1.Public)(),
+    (0, swagger_1.ApiOperation)({ summary: 'Get real-time cab vehicles, drivers, preferences & wallet from backend' }),
+    __param(0, (0, common_1.Param)('id')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [String]),
+    __metadata("design:returntype", Promise)
+], MerchantsController.prototype, "getCabOps", null);
+__decorate([
+    (0, common_1.Put)(':id/cab-ops'),
+    (0, public_decorator_1.Public)(),
+    (0, swagger_1.ApiOperation)({ summary: 'Save real-time cab vehicles, drivers, preferences & wallet to backend' }),
+    __param(0, (0, common_1.Param)('id')),
+    __param(1, (0, common_1.Body)()),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [String, Object]),
+    __metadata("design:returntype", Promise)
+], MerchantsController.prototype, "saveCabOps", null);
 __decorate([
     (0, common_1.Get)(':id'),
     (0, public_decorator_1.Public)(),

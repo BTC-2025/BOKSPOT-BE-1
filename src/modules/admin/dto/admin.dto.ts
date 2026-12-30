@@ -5,6 +5,7 @@ import {
   IsNotEmpty,
   IsOptional,
   IsString,
+  IsUUID,
   Matches,
   MinLength,
 } from 'class-validator';
@@ -54,6 +55,10 @@ export class InviteAdminDto {
   @IsString()
   @IsNotEmpty()
   roleCode!: string;
+
+  @IsOptional()
+  @IsUUID()
+  departmentId?: string;
 
   @IsOptional()
   @IsArray()
@@ -128,5 +133,39 @@ export class AssignRolePermissionsDto {
   @IsOptional()
   @IsString()
   reason?: string;
+}
+
+export class UpdateAdminProfileDto {
+  @IsString()
+  @MinLength(2)
+  name!: string;
+
+  @IsOptional()
+  @IsString()
+  phone?: string;
+
+  @IsOptional()
+  @IsString()
+  avatarUrl?: string;
+}
+
+export class ChangeAdminPasswordDto {
+  @IsString()
+  @MinLength(8)
+  currentPassword!: string;
+
+  @IsString()
+  @MinLength(10)
+  newPassword!: string;
+}
+
+export class MfaActionWithPasswordDto {
+  @IsString()
+  @MinLength(8)
+  password!: string;
+
+  @IsString()
+  @IsNotEmpty()
+  code!: string;
 }
 

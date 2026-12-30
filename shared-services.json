@@ -1,9 +1,1353 @@
 [
   {
-    "id": "svc-1796702439824",
-    "merchantId": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
-    "name": "Temple Dharshan Booking",
-    "slug": "temple-dharshan-booking",
+    "id": "svc_cab_3ff80916-084c-5656-85c1-58143c92c3eb",
+    "name": "Cab / Taxi Booking",
+    "slug": "cab-taxi-booking",
+    "description": "Platform-standardized chauffeur-driven cab fleet",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "merchantId": "3ff80916-084c-5656-85c1-58143c92c3eb",
+      "merchantName": "GoCity Cabs",
+      "facilityName": "GoCity Cabs",
+      "originalCategory": "Cab / Taxi Booking",
+      "listings": [
+        {
+          "id": "cab_tier_mini_3ff809",
+          "name": "Mini (Maruti Swift Dzire)",
+          "description": "BOKSPOT verified Mini fleet (Maruti Swift Dzire) with trained chauffeurs.",
+          "basePrice": 85,
+          "priceUnit": "/ trip",
+          "imageUrl": "",
+          "isAvailable": true,
+          "maxQuantity": 1,
+          "cabMeta": {
+            "rateCardVersion": "2026.1",
+            "platformControlled": true,
+            "cabTier": "Mini",
+            "vehicleModels": "Maruti Swift Dzire",
+            "seats": 4,
+            "luggageBags": 2,
+            "fuelType": "Diesel / CNG",
+            "acEnabled": true,
+            "fleetCount": 1,
+            "enableRideNow": true,
+            "rideNowBaseFare": 40,
+            "rideNowIncludedKm": 2,
+            "rideNowPerKm": 11,
+            "rideNowMinFare": 85,
+            "enableLocal": true,
+            "localPackages": [
+              {
+                "id": "pkg-4-40",
+                "label": "4 Hr / 40 KM",
+                "hours": 4,
+                "km": 40,
+                "price": 799,
+                "enabled": true
+              },
+              {
+                "id": "pkg-8-80",
+                "label": "8 Hr / 80 KM",
+                "hours": 8,
+                "km": 80,
+                "price": 1499,
+                "enabled": true
+              },
+              {
+                "id": "pkg-12-120",
+                "label": "12 Hr / 120 KM",
+                "hours": 12,
+                "km": 120,
+                "price": 2199,
+                "enabled": true
+              }
+            ],
+            "enableAirport": true,
+            "airportFlatFare": 899,
+            "airportFreeWaitMins": 45,
+            "waitingChargePerHr": 150,
+            "enableOneWay": true,
+            "oneWayPerKm": 12,
+            "oneWayMinKm": 130,
+            "enableRoundTrip": true,
+            "roundTripPerKm": 11,
+            "roundTripMinKmPerDay": 250,
+            "driverAllowancePerDay": 300,
+            "extraKmRate": 11,
+            "extraHrRate": 150,
+            "nightAllowance": 200,
+            "inclusions": [
+              "Experienced Chauffeur",
+              "Fuel Included",
+              "AC & Sanitised Cab",
+              "24x7 Trip Support"
+            ],
+            "exclusionsNote": "Toll, State Permit & Parking payable on actuals unless All-Inclusive pack is selected.",
+            "addons": [
+              {
+                "id": "cab-addon-baby-seat",
+                "name": "Baby / Child Safety Seat",
+                "price": 249,
+                "pricingType": "flat",
+                "stockType": "REUSABLE",
+                "maxStock": 3
+              },
+              {
+                "id": "cab-addon-carrier",
+                "name": "Roof Luggage Carrier",
+                "price": 299,
+                "pricingType": "flat",
+                "stockType": "REUSABLE",
+                "maxStock": 5
+              },
+              {
+                "id": "cab-addon-pet",
+                "name": "Pet-Friendly Cab",
+                "price": 399,
+                "pricingType": "flat",
+                "stockType": "UNLIMITED",
+                "maxStock": 10
+              },
+              {
+                "id": "cab-addon-toll",
+                "name": "All-Inclusive Toll & Airport Parking",
+                "price": 450,
+                "pricingType": "flat",
+                "stockType": "UNLIMITED",
+                "maxStock": 10
+              }
+            ],
+            "pickupTimeSlots": [
+              "05:00 AM",
+              "06:00 AM",
+              "08:00 AM",
+              "10:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM",
+              "10:00 PM"
+            ],
+            "cancellationPolicy": "flexible",
+            "gstPercent": 5,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "city": "Chennai"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Cab / Taxi Booking",
+      "slug": "cabs"
+    },
+    "merchantId": "3ff80916-084c-5656-85c1-58143c92c3eb",
+    "merchant": {
+      "id": "3ff80916-084c-5656-85c1-58143c92c3eb",
+      "name": "GoCity Cabs",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-24T06:11:05.948Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Platform-standardized chauffeur-driven cab fleet",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1798000421034",
+    "merchantId": "3ff80916-084c-5656-85c1-58143c92c3eb",
+    "name": "Cab / Taxi Booking",
+    "slug": "cab-taxi-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "GoCity Cabs",
+      "originalCategory": "Cab / Taxi Booking",
+      "listings": [
+        {
+          "id": "cab_tier_mini_3ff809",
+          "name": "Mini (hhdthd)",
+          "description": "BOKSPOT verified Mini fleet (hhdthd) with trained chauffeurs.",
+          "basePrice": 85,
+          "priceUnit": "/ trip",
+          "imageUrl": "",
+          "isAvailable": true,
+          "maxQuantity": 1,
+          "cabMeta": {
+            "rateCardVersion": "2026.1",
+            "platformControlled": true,
+            "cabTier": "Mini",
+            "vehicleModels": "hhdthd",
+            "seats": 4,
+            "luggageBags": 2,
+            "fuelType": "Diesel / CNG",
+            "acEnabled": true,
+            "fleetCount": 1,
+            "enableRideNow": true,
+            "rideNowBaseFare": 40,
+            "rideNowIncludedKm": 2,
+            "rideNowPerKm": 11,
+            "rideNowMinFare": 85,
+            "enableLocal": true,
+            "localPackages": [
+              {
+                "id": "pkg-4-40",
+                "label": "4 Hr / 40 KM",
+                "hours": 4,
+                "km": 40,
+                "price": 799,
+                "enabled": true
+              },
+              {
+                "id": "pkg-8-80",
+                "label": "8 Hr / 80 KM",
+                "hours": 8,
+                "km": 80,
+                "price": 1499,
+                "enabled": true
+              },
+              {
+                "id": "pkg-12-120",
+                "label": "12 Hr / 120 KM",
+                "hours": 12,
+                "km": 120,
+                "price": 2199,
+                "enabled": true
+              }
+            ],
+            "enableAirport": true,
+            "airportFlatFare": 899,
+            "airportFreeWaitMins": 45,
+            "waitingChargePerHr": 150,
+            "enableOneWay": true,
+            "oneWayPerKm": 12,
+            "oneWayMinKm": 130,
+            "enableRoundTrip": true,
+            "roundTripPerKm": 11,
+            "roundTripMinKmPerDay": 250,
+            "driverAllowancePerDay": 300,
+            "extraKmRate": 11,
+            "extraHrRate": 150,
+            "nightAllowance": 200,
+            "inclusions": [
+              "Experienced Chauffeur",
+              "Fuel Included",
+              "AC & Sanitised Cab",
+              "24x7 Trip Support"
+            ],
+            "exclusionsNote": "Toll, State Permit & Parking payable on actuals unless All-Inclusive pack is selected.",
+            "addons": [
+              {
+                "id": "cab-addon-baby-seat",
+                "name": "Baby / Child Safety Seat",
+                "price": 249,
+                "pricingType": "flat",
+                "stockType": "REUSABLE",
+                "maxStock": 3
+              },
+              {
+                "id": "cab-addon-carrier",
+                "name": "Roof Luggage Carrier",
+                "price": 299,
+                "pricingType": "flat",
+                "stockType": "REUSABLE",
+                "maxStock": 5
+              },
+              {
+                "id": "cab-addon-pet",
+                "name": "Pet-Friendly Cab",
+                "price": 399,
+                "pricingType": "flat",
+                "stockType": "UNLIMITED",
+                "maxStock": 10
+              },
+              {
+                "id": "cab-addon-toll",
+                "name": "All-Inclusive Toll & Airport Parking",
+                "price": 450,
+                "pricingType": "flat",
+                "stockType": "UNLIMITED",
+                "maxStock": 10
+              }
+            ],
+            "pickupTimeSlots": [
+              "05:00 AM",
+              "06:00 AM",
+              "08:00 AM",
+              "10:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM",
+              "10:00 PM"
+            ],
+            "cancellationPolicy": "flexible",
+            "gstPercent": 5,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "3ff80916-084c-5656-85c1-58143c92c3eb",
+      "facilityName": "GoCity Cabs"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Cab / Taxi Booking",
+      "slug": "cabs"
+    },
+    "merchant": {
+      "id": "3ff80916-084c-5656-85c1-58143c92c3eb",
+      "name": "GoCity Cabs",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-23T04:33:41.034Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797938685245",
+    "merchantId": "82e436b6-169b-56bc-ab00-1d1d3bee335f",
+    "name": "Self-Drive Car Rental",
+    "slug": "self-drive-car-rental",
+    "description": "No description provided for this category.",
+    "basePrice": 2499,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "DriveEasy SelfDrive",
+      "originalCategory": "Self-Drive Car Rental",
+      "listings": [
+        {
+          "id": "list_1797939185264",
+          "name": "Hyundai Creta SX Automatic / Maruti Swift",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights...",
+          "basePrice": 2499,
+          "price": 2499,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "car-rental",
+            "brandModel": "Hyundai • 2025 Petrol Automatic",
+            "stockUnits": 3,
+            "minOrderQty": 1,
+            "engineCc": "648cc",
+            "carBodyType": "SUV",
+            "transmission": "Automatic",
+            "fuelType": "Petrol",
+            "seatingCapacity": "5-Seater",
+            "fastagIncluded": true,
+            "kmLimitPerDay": 250,
+            "extraKmRate": 12,
+            "fuelPolicy": "Level-to-Level",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [],
+            "billingMode": "hourly_and_daily",
+            "hourlyRate": 299,
+            "dailyRate": 2499,
+            "weekendRate": 0,
+            "securityDeposit": 3000,
+            "depositMode": "per_booking",
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 250,
+            "includedKit": [
+              "Active FASTag",
+              "Original RC & Insurance",
+              "Spare Tyre & Jack",
+              "24x7 Roadside Assistance"
+            ],
+            "addons": [
+              {
+                "id": "addon-child-seat",
+                "name": "ISOFIX Child Baby Seat",
+                "price": 249,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-unlimited-km",
+                "name": "Unlimited KM Upgrade",
+                "price": 599,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-roof-carrier",
+                "name": "Roof Luggage Carrier",
+                "price": 299,
+                "pricingType": "per_day"
+              }
+            ],
+            "handoverModes": [
+              "hub_pickup",
+              "delivery"
+            ],
+            "pickupTimeSlots": [
+              "08:00 AM",
+              "09:00 AM",
+              "10:00 AM",
+              "11:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM"
+            ],
+            "deliveryFee": 499,
+            "operatorAvailable": true,
+            "operatorFee": 1200,
+            "kycRequirement": "driving_license",
+            "customKycText": "",
+            "damageWaiverAvailable": true,
+            "damageWaiverFee": 199,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "82e436b6-169b-56bc-ab00-1d1d3bee335f",
+      "facilityName": "DriveEasy SelfDrive"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Self-Drive Car Rental",
+      "slug": "car-rental"
+    },
+    "merchant": {
+      "id": "82e436b6-169b-56bc-ab00-1d1d3bee335f",
+      "name": "DriveEasy SelfDrive",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-22T11:24:45.245Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797937192362",
+    "merchantId": "3169534f-0d6e-5f83-9471-8888d35f2cd4",
+    "name": "Bike Rental",
+    "slug": "bike-rental",
+    "description": "No description provided for this category.",
+    "basePrice": 499,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Zoom2Wheelers",
+      "originalCategory": "Bike Rental",
+      "listings": [
+        {
+          "id": "list_1797937367104",
+          "name": "Honda Activa 6G / Royal Enfield Classic 350",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights...",
+          "basePrice": 499,
+          "price": 499,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "bike-rental",
+            "brandModel": "Honda • 110cc BS6 Gearless",
+            "stockUnits": 8,
+            "minOrderQty": 1,
+            "engineCc": "110cc",
+            "bikeType": "Gearless Scooter",
+            "kmLimitPerDay": 150,
+            "extraKmRate": 5,
+            "fuelPolicy": "Full-to-Full",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [],
+            "billingMode": "hourly_and_daily",
+            "hourlyRate": 79,
+            "dailyRate": 499,
+            "weekendRate": 0,
+            "securityDeposit": 1000,
+            "depositMode": "per_unit",
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 50,
+            "includedKit": [
+              "1 ISI Certified Helmet",
+              "Original RC & Insurance Copy",
+              "First-Aid & Tool Kit"
+            ],
+            "addons": [
+              {
+                "id": "addon-pillion-helmet",
+                "name": "Extra Pillion Helmet",
+                "price": 49,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-phone-mount",
+                "name": "Mobile Mount & USB Charger",
+                "price": 49,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-rain-poncho",
+                "name": "Waterproof Rain Poncho",
+                "price": 39,
+                "pricingType": "flat"
+              }
+            ],
+            "handoverModes": [
+              "hub_pickup",
+              "delivery"
+            ],
+            "pickupTimeSlots": [
+              "08:00 AM",
+              "09:00 AM",
+              "10:00 AM",
+              "11:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM"
+            ],
+            "deliveryFee": 199,
+            "operatorAvailable": false,
+            "operatorFee": 0,
+            "kycRequirement": "driving_license",
+            "customKycText": "",
+            "damageWaiverAvailable": true,
+            "damageWaiverFee": 199,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "3169534f-0d6e-5f83-9471-8888d35f2cd4",
+      "facilityName": "Zoom2Wheelers"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Bike Rental",
+      "slug": "bike-rental"
+    },
+    "merchant": {
+      "id": "3169534f-0d6e-5f83-9471-8888d35f2cd4",
+      "name": "Zoom2Wheelers",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-22T10:59:52.362Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797923780521",
+    "merchantId": "8ca6acea-f6bf-dfa4-28f8-3e0bb5045924",
+    "name": "Event Equipment Rental",
+    "slug": "event-equipment-rental",
+    "description": "No description provided for this category.",
+    "basePrice": 85,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Party Supply Co",
+      "originalCategory": "Event Equipment Rental",
+      "listings": [
+        {
+          "id": "list_1797923986806",
+          "name": "Cushioned Banquet Chairs / 10x10 Canopy Tent",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights...",
+          "basePrice": 85,
+          "price": 85,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "event-equip",
+            "brandModel": "EventPro • Heavy-Duty Steel",
+            "stockUnits": 200,
+            "minOrderQty": 10,
+            "engineCc": "648cc",
+            "kmLimitPerDay": 150,
+            "extraKmRate": 8,
+            "fuelPolicy": "Full-to-Full",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [],
+            "billingMode": "daily_only",
+            "hourlyRate": 0,
+            "dailyRate": 85,
+            "weekendRate": 0,
+            "securityDeposit": 1500,
+            "depositMode": "per_booking",
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 50,
+            "includedKit": [
+              "Cleaned & Sanitized Units",
+              "Protective Covers",
+              "Tie-Down Weights"
+            ],
+            "addons": [
+              {
+                "id": "addon-linen",
+                "name": "White Stretch Chair Covers",
+                "price": 25,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-setup-crew",
+                "name": "On-Site Setup & Teardown Crew",
+                "price": 1500,
+                "pricingType": "flat"
+              }
+            ],
+            "handoverModes": [
+              "delivery",
+              "hub_pickup"
+            ],
+            "pickupTimeSlots": [
+              "08:00 AM",
+              "09:00 AM",
+              "10:00 AM",
+              "11:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM"
+            ],
+            "deliveryFee": 499,
+            "operatorAvailable": false,
+            "operatorFee": 1500,
+            "kycRequirement": "govt_id",
+            "customKycText": "",
+            "damageWaiverAvailable": false,
+            "damageWaiverFee": 199,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "8ca6acea-f6bf-dfa4-28f8-3e0bb5045924",
+      "facilityName": "Party Supply Co"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Event Equipment Rental",
+      "slug": "event-equipment-rental"
+    },
+    "merchant": {
+      "id": "8ca6acea-f6bf-dfa4-28f8-3e0bb5045924",
+      "name": "Party Supply Co",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-22T07:16:20.521Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797912499014",
+    "merchantId": "a6020993-655b-a8ae-9571-5fe2d048fee4",
+    "name": "Sound System Rental",
+    "slug": "sound-system-rental",
+    "description": "No description provided for this category.",
+    "basePrice": 3499,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Bass Drop Audio",
+      "originalCategory": "Sound System Rental",
+      "listings": [
+        {
+          "id": "list_1797913591787",
+          "name": "JBL EON 2000W Party PA + Dual Wireless Mics",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights...",
+          "basePrice": 3499,
+          "price": 3499,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "sound-system",
+            "brandModel": "JBL Pro • 2000W Active PA",
+            "stockUnits": 4,
+            "minOrderQty": 1,
+            "engineCc": "648cc",
+            "kmLimitPerDay": 150,
+            "extraKmRate": 8,
+            "fuelPolicy": "Full-to-Full",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [],
+            "billingMode": "hourly_and_daily",
+            "hourlyRate": 300,
+            "dailyRate": 3499,
+            "weekendRate": 3000,
+            "securityDeposit": 2500,
+            "depositMode": "per_booking",
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 350,
+            "includedKit": [
+              "2 Active PA Speakers",
+              "8-Channel Mixer",
+              "2 Wireless Handheld Mics",
+              "Speaker Stands & XLR Cables"
+            ],
+            "addons": [
+              {
+                "id": "addon-subwoofer",
+                "name": "Extra 18\" Powered Subwoofer",
+                "price": 1499,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-par-lights",
+                "name": "4x LED DMX Party Lights",
+                "price": 799,
+                "pricingType": "per_day"
+              }
+            ],
+            "handoverModes": [
+              "hub_pickup",
+              "delivery"
+            ],
+            "pickupTimeSlots": [
+              "08:00 AM",
+              "09:00 AM",
+              "10:00 AM",
+              "11:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM"
+            ],
+            "deliveryFee": 499,
+            "operatorAvailable": false,
+            "operatorFee": 1200,
+            "kycRequirement": "govt_id",
+            "customKycText": "",
+            "damageWaiverAvailable": false,
+            "damageWaiverFee": 199,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "a6020993-655b-a8ae-9571-5fe2d048fee4",
+      "facilityName": "Bass Drop Audio"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Sound System Rental",
+      "slug": "sound-system-rental"
+    },
+    "merchant": {
+      "id": "a6020993-655b-a8ae-9571-5fe2d048fee4",
+      "name": "Bass Drop Audio",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-22T04:08:19.014Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797848271809",
+    "merchantId": "580e355e-092a-53f1-657c-643cf6178419",
+    "name": "Camera Rental",
+    "slug": "camera-rental",
+    "description": "No description provided for this category.",
+    "basePrice": 1799,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Lens Crafters",
+      "originalCategory": "Camera Rental",
+      "listings": [
+        {
+          "id": "list_1797851100148",
+          "name": "Sony A7 IV + 24-70mm f/2.8 GM II",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights...",
+          "basePrice": 1799,
+          "price": 1799,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "camera",
+            "brandModel": "Sony Alpha • E-Mount Full Frame",
+            "stockUnits": 3,
+            "minOrderQty": 1,
+            "engineCc": "648cc",
+            "kmLimitPerDay": 150,
+            "extraKmRate": 8,
+            "fuelPolicy": "Full-to-Full",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [],
+            "billingMode": "daily_only",
+            "hourlyRate": 0,
+            "dailyRate": 1799,
+            "weekendRate": 18248,
+            "securityDeposit": 5000,
+            "depositMode": "per_booking",
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 180,
+            "includedKit": [
+              "2 NP-FZ100 Batteries",
+              "Dual Fast Charger",
+              "64GB UHS-II SD Card",
+              "Padded Hard Case"
+            ],
+            "addons": [
+              {
+                "id": "addon-gimbal",
+                "name": "DJI RS3 Pro Gimbal",
+                "price": 699,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-50mm",
+                "name": "50mm f/1.4 GM Prime Lens",
+                "price": 599,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-rode-mic",
+                "name": "Rode Wireless Go II Mic",
+                "price": 399,
+                "pricingType": "per_day"
+              }
+            ],
+            "handoverModes": [
+              "hub_pickup",
+              "delivery"
+            ],
+            "pickupTimeSlots": [
+              "08:00 AM",
+              "09:00 AM",
+              "10:00 AM",
+              "11:00 AM",
+              "12:00 PM",
+              "02:00 PM",
+              "04:00 PM",
+              "06:00 PM",
+              "08:00 PM"
+            ],
+            "deliveryFee": 199,
+            "operatorAvailable": true,
+            "operatorFee": 3000,
+            "kycRequirement": "govt_id",
+            "customKycText": "",
+            "damageWaiverAvailable": true,
+            "damageWaiverFee": 249,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": true
+          }
+        }
+      ],
+      "merchantId": "580e355e-092a-53f1-657c-643cf6178419",
+      "facilityName": "Lens Crafters"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Camera Rental",
+      "slug": "camera-rental"
+    },
+    "merchant": {
+      "id": "580e355e-092a-53f1-657c-643cf6178419",
+      "name": "Lens Crafters",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-21T10:17:51.809Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797831165287",
+    "merchantId": "22acc0cf-989e-dd2a-0a3e-d6c510abae14",
+    "name": "Sports Bike Rental",
+    "slug": "sports-bike-rental",
+    "description": "No description provided for this category.",
+    "basePrice": 1899,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Rev Rider",
+      "originalCategory": "Sports Bike Rental",
+      "listings": [
+        {
+          "id": "list_1797831625528",
+          "name": "Royal Enfield Interceptor 650 Twin",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights...",
+          "basePrice": 1899,
+          "price": 1899,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "sports-bike",
+            "brandModel": "Royal Enfield • 648cc BS6",
+            "stockUnits": 5,
+            "minOrderQty": 4,
+            "cycleType": "MTB",
+            "frameSize": "M (17\")",
+            "gearCount": "21-Speed",
+            "cycleVariants": [
+              {
+                "cycleType": "MTB",
+                "frameSize": "M (17\")",
+                "gearCount": "21-Speed"
+              }
+            ],
+            "engineCc": "648cc",
+            "kmLimitPerDay": 150,
+            "extraKmRate": 8,
+            "fuelPolicy": "Full-to-Full",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [
+              {
+                "label": "svsdv",
+                "value": "vdsv"
+              }
+            ],
+            "billingMode": "daily_only",
+            "hourlyRate": 0,
+            "dailyRate": 1899,
+            "weekendRate": 10000,
+            "securityDeposit": 3000,
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 190,
+            "includedKit": [
+              "1 ISI Certified Helmet",
+              "Disc Lock",
+              "Original RC & Insurance Copy"
+            ],
+            "addons": [
+              {
+                "id": "addon-pillion-helmet",
+                "name": "Pillion Helmet",
+                "price": 99,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-riding-jacket",
+                "name": "Armored Riding Jacket",
+                "price": 249,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-saddle-bags",
+                "name": "Touring Saddle Bags",
+                "price": 199,
+                "pricingType": "per_day"
+              }
+            ],
+            "handoverModes": [
+              "hub_pickup",
+              "delivery"
+            ],
+            "deliveryFee": 400,
+            "operatorAvailable": true,
+            "operatorFee": 1300,
+            "kycRequirement": "driving_license",
+            "customKycText": "",
+            "damageWaiverAvailable": true,
+            "damageWaiverFee": 3999,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "22acc0cf-989e-dd2a-0a3e-d6c510abae14",
+      "facilityName": "Rev Rider"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Sports Bike Rental",
+      "slug": "bike-rental"
+    },
+    "merchant": {
+      "id": "22acc0cf-989e-dd2a-0a3e-d6c510abae14",
+      "name": "Rev Rider",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-21T05:32:45.287Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797668037501",
+    "merchantId": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+    "name": "Cycle Rental",
+    "slug": "cycle-rental",
+    "description": "Describe gear condition, best use-case, maintenance, and pickup highlights..",
+    "basePrice": 399,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "City Wheels",
+      "originalCategory": "Cycle Rental",
+      "listings": [
+        {
+          "id": "list_1797678613306",
+          "name": "e.g. Trek Marlin 7 MTB (21-Speed)",
+          "description": "Describe gear condition, best use-case, maintenance, and pickup highlights..",
+          "basePrice": 399,
+          "price": 399,
+          "priceUnit": "/day",
+          "imageUrl": "",
+          "isAvailable": true,
+          "rentalMeta": {
+            "rentalKind": "cycle",
+            "brandModel": "Trek • 2025 Hybrid",
+            "stockUnits": 10,
+            "minOrderQty": 1,
+            "cycleType": "MTB",
+            "frameSize": "M (17\")",
+            "gearCount": "21-Speed",
+            "cycleVariants": [
+              {
+                "cycleType": "MTB",
+                "frameSize": "M (17\")",
+                "gearCount": "21-Speed"
+              }
+            ],
+            "engineCc": "648cc",
+            "kmLimitPerDay": 150,
+            "extraKmRate": 8,
+            "fuelPolicy": "Full-to-Full",
+            "cameraMount": "Sony E-Mount",
+            "sensorFormat": "Full Frame",
+            "audioWattage": "2000W Active PA",
+            "micCount": "2 Wireless Mics",
+            "eventUnitLabel": "Per Unit",
+            "dimensions": "Standard Event Grade",
+            "customSpecs": [],
+            "billingMode": "hourly_and_daily",
+            "hourlyRate": 99,
+            "dailyRate": 399,
+            "weekendRate": 0,
+            "securityDeposit": 500,
+            "minDurationDays": 1,
+            "maxDurationDays": 14,
+            "lateFeePerHour": 50,
+            "includedKit": [
+              "Safety Helmet",
+              "Cable Lock & Key",
+              "Bottle Holder",
+              "Front/Rear LED"
+            ],
+            "addons": [
+              {
+                "id": "addon-extra-helmet",
+                "name": "Extra Helmet",
+                "price": 49,
+                "pricingType": "per_day"
+              },
+              {
+                "id": "addon-phone-mount",
+                "name": "Handlebar Phone Mount",
+                "price": 39,
+                "pricingType": "per_day"
+              }
+            ],
+            "handoverModes": [
+              "hub_pickup",
+              "delivery"
+            ],
+            "deliveryFee": 199,
+            "operatorAvailable": false,
+            "operatorFee": 0,
+            "kycRequirement": "driving_license",
+            "customKycText": "",
+            "damageWaiverAvailable": false,
+            "damageWaiverFee": 199,
+            "cancellationPolicy": "flexible",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+      "facilityName": "City Wheels"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Cycle Rental",
+      "slug": "cycle-rental"
+    },
+    "merchant": {
+      "id": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+      "name": "City Wheels",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-19T08:13:57.501Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Describe gear condition, best use-case, maintenance, and pickup highlights..",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797668017104",
+    "merchantId": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+    "name": "cycle",
+    "slug": "cycle",
     "description": "No description provided for this category.",
     "basePrice": 0,
     "price": 0,
@@ -12,9 +1356,1337 @@
     "metadata": {
       "isCustomCategory": false,
       "locationArea": "Chennai",
+      "merchantName": "City Wheels",
+      "originalCategory": "cycle",
+      "listings": []
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "cycle",
+      "slug": "cycle"
+    },
+    "merchant": {
+      "id": "dcee4116-5e1b-734c-2a91-a635b00aa38a",
+      "name": "City Wheels",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-19T08:13:37.105Z"
+  },
+  {
+    "id": "svc-1797567924309",
+    "merchantId": "6043fd64-f325-5583-8946-e0bbb75f26ce",
+    "name": "Concert Tickets",
+    "slug": "concert-tickets",
+    "description": "No description provided for this category.",
+    "basePrice": 1499,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "VibeNation Live Events",
+      "originalCategory": "Concert Tickets",
+      "listings": [
+        {
+          "id": "list_1797593064914",
+          "name": "Anirudh Hukum World Tour — Chennai",
+          "description": "Describe the live tour production, sound, stage visuals, and fan experience...",
+          "basePrice": 1499,
+          "price": 1499,
+          "imageUrl": "",
+          "isAvailable": true,
+          "concertMeta": {
+            "genre": "Hip-Hop / Rap",
+            "customGenre": "",
+            "headliner": "Anirudh Ravichander ",
+            "supportingActs": [],
+            "ageLimit": "All Ages",
+            "arenaName": "YMCA Open Air Arena",
+            "layoutPreset": "stadium",
+            "zones": [
+              {
+                "id": "zone-fanpit",
+                "name": "Fan Pit (Front Stage)",
+                "accessType": "standing",
+                "phase": "Phase 1",
+                "price": 3999,
+                "capacity": 400,
+                "proximityNote": "Closest to Main Stage • Standing",
+                "wheelchairAccessible": false,
+                "maxPerBooking": 6
+              },
+              {
+                "id": "zone-vip",
+                "name": "VIP Elevated Deck",
+                "accessType": "seated",
+                "phase": "Phase 1",
+                "price": 5971,
+                "capacity": 200,
+                "proximityNote": "Elevated Viewing Deck + Dedicated Bar",
+                "wheelchairAccessible": true,
+                "maxPerBooking": 6
+              },
+              {
+                "id": "zone-ga",
+                "name": "GA Standing (Gold)",
+                "accessType": "standing",
+                "phase": "Early Bird",
+                "price": 1499,
+                "capacity": 1500,
+                "proximityNote": "Main Ground Standing • First-Come Entry",
+                "wheelchairAccessible": true,
+                "maxPerBooking": 10
+              }
+            ],
+            "addons": [
+              {
+                "id": "addon-merch",
+                "name": "Official Tour T-Shirt",
+                "price": 799,
+                "stockLimit": 200
+              },
+              {
+                "id": "addon-token",
+                "name": "F&B Drink Tokens (₹500)",
+                "price": 450,
+                "stockLimit": 500
+              }
+            ],
+            "concertDate": "2026-12-18",
+            "gatesOpenTime": "17:00",
+            "openingActTime": "18:30",
+            "headlinerTime": "20:00",
+            "curfewTime": "22:30",
+            "totalCapacity": 2100,
+            "facilities": [
+              "Medical Aid",
+              "Food & Bar Zones",
+              "Parking",
+              "Wheelchair Platform"
+            ],
+            "entryMode": "qr_mticket",
+            "reEntryAllowed": false,
+            "cancellationPolicy": "non_refundable",
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "6043fd64-f325-5583-8946-e0bbb75f26ce",
+      "facilityName": "VibeNation Live Events"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Concert Tickets",
+      "slug": "concerts"
+    },
+    "merchant": {
+      "id": "6043fd64-f325-5583-8946-e0bbb75f26ce",
+      "name": "VibeNation Live Events",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-18T04:25:24.310Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797565418262",
+    "merchantId": "e4a69557-1b75-5404-9257-01419210fba0",
+    "name": "Theatre Shows",
+    "slug": "theatre-shows",
+    "description": "No description provided for this category.",
+    "basePrice": 300,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Nataka Kala Rangam",
+      "originalCategory": "Theatre Shows",
+      "listings": [
+        {
+          "id": "list_1797566176207",
+          "name": "Ponniyin Selvan: Stage Epic",
+          "description": "Describe the story, stage production, live music, and highlights...",
+          "basePrice": 300,
+          "price": 300,
+          "imageUrl": "",
+          "isAvailable": true,
+          "theatreMeta": {
+            "genre": "Drama",
+            "customGenre": "",
+            "language": "Tamil",
+            "ageRating": "All Ages",
+            "duration": "2h 15m",
+            "intermission": "15 min Intermission",
+            "director": "Directed by Karthikeya",
+            "cast": [
+              "raja",
+              "rani",
+              "thalapathi"
+            ],
+            "auditoriumName": "Main Auditorium",
+            "layoutPreset": "black_box",
+            "sections": [
+              {
+                "id": "sec-orchestra",
+                "name": "Orchestra (Front)",
+                "price": 800,
+                "rowCount": 3,
+                "seatsPerRow": 10,
+                "aisleStyle": "center",
+                "sightlineNote": "Direct Stage View • Front Acoustics",
+                "wheelchairAccessible": true,
+                "maxPerBooking": 6
+              },
+              {
+                "id": "sec-dress-circle",
+                "name": "Dress Circle",
+                "price": 500,
+                "rowCount": 3,
+                "seatsPerRow": 12,
+                "aisleStyle": "two_aisles",
+                "sightlineNote": "Elevated Center View • Best Acoustics",
+                "wheelchairAccessible": false,
+                "maxPerBooking": 8
+              },
+              {
+                "id": "sec-balcony",
+                "name": "Balcony",
+                "price": 300,
+                "rowCount": 2,
+                "seatsPerRow": 12,
+                "aisleStyle": "center",
+                "sightlineNote": "Upper Gallery • Full Stage Overview",
+                "wheelchairAccessible": false,
+                "maxPerBooking": 8
+              }
+            ],
+            "blockedSeats": [],
+            "addons": [
+              {
+                "id": "addon-prog",
+                "name": "Printed Programme Booklet",
+                "price": 100,
+                "stockLimit": 100
+              },
+              {
+                "id": "addon-refresh",
+                "name": "Intermission Coffee & Snacks",
+                "price": 220,
+                "stockLimit": 100
+              }
+            ],
+            "scheduleMode": "single_day",
+            "showDate": "2026-12-18",
+            "endDate": "2026-12-18",
+            "doorsOpenMinutes": 30,
+            "showtimes": [
+              {
+                "id": "st-matinee",
+                "time": "03:30 PM",
+                "label": "Matinee"
+              },
+              {
+                "id": "st-evening",
+                "time": "07:00 PM",
+                "label": "Evening"
+              }
+            ],
+            "totalCapacity": 90,
+            "facilities": [
+              "AC Auditorium",
+              "Acoustic Sound",
+              "Wheelchair Access",
+              "Valet Parking"
+            ],
+            "lateEntryPolicy": "intermission_only",
+            "cancellationPolicy": "moderate",
+            "instantQrEnabled": true,
+            "gstPercent": 18,
+            "gstInclusive": false
+          }
+        }
+      ],
+      "merchantId": "e4a69557-1b75-5404-9257-01419210fba0",
+      "facilityName": "Nataka Kala Rangam"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Theatre Shows",
+      "slug": "theatre"
+    },
+    "merchant": {
+      "id": "e4a69557-1b75-5404-9257-01419210fba0",
+      "name": "Nataka Kala Rangam",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-18T03:43:38.262Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797418529369",
+    "merchantId": "992e0ecc-caa7-52c5-9cb8-eb151d8048bd",
+    "name": "Events & Festivals",
+    "slug": "events-festivals",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Grand Fiesta Carnival",
+      "originalCategory": "Events & Festivals",
+      "listings": [
+        {
+          "id": "evt-1797418738729",
+          "name": "Sunset Music & Food Carnival 2026",
+          "description": "Describe the festival vibe, stage setup, food stalls, and experiences...",
+          "basePrice": 499,
+          "priceUnit": "per pass",
+          "isAvailable": true,
+          "category": "Events & Festivals",
+          "archetype": "event",
+          "eventMeta": {
+            "eventType": "Carnival / Mela",
+            "customEventType": "",
+            "lineup": [
+              "Live Band",
+              "DJ Night",
+              "25+ Food Stalls",
+              "Flea Market"
+            ],
+            "ageLimit": "All Ages",
+            "dressCode": "Smart Casual / Festive",
+            "facilities": [
+              "Parking",
+              "Food Court",
+              "Restrooms",
+              "First Aid"
+            ],
+            "tiers": [
+              {
+                "id": "tier-ga",
+                "name": "General Admission",
+                "price": 499,
+                "description": "Full festival grounds & main stage access",
+                "maxPerBooking": 10
+              },
+              {
+                "id": "tier-vip",
+                "name": "VIP Lounge Pass",
+                "price": 1499,
+                "description": "Elevated deck, fast-track entry & 2 drinks",
+                "maxPerBooking": 6
+              }
+            ],
+            "addons": [
+              {
+                "id": "addon-fb",
+                "name": "F&B Coupon (₹500)",
+                "price": 450,
+                "stockLimit": 200,
+                "stockMode": "consumable",
+                "deliveryMode": "counter"
+              }
+            ],
+            "scheduleMode": "single_day",
+            "eventDate": "2026-12-10",
+            "endDate": "",
+            "gatesOpenTime": "16:00",
+            "startTime": "17:00",
+            "endTime": "23:00",
+            "totalCapacity": 500,
+            "reEntryAllowed": false,
+            "cancellationPolicy": "non_refundable",
+            "instantQrEnabled": true,
+            "gstPercent": 18,
+            "gstInclusive": false,
+            "rulesText": "Carry a valid Govt ID. Outside food, drinks, and professional cameras are prohibited."
+          }
+        }
+      ],
+      "merchantId": "992e0ecc-caa7-52c5-9cb8-eb151d8048bd",
+      "facilityName": "Grand Fiesta Carnival"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Events & Festivals",
+      "slug": "events"
+    },
+    "merchant": {
+      "id": "992e0ecc-caa7-52c5-9cb8-eb151d8048bd",
+      "name": "Grand Fiesta Carnival",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-16T10:55:29.369Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797392763484",
+    "merchantId": "4d4ba8c4-4b45-54ab-89e0-3f89606bd1e9",
+    "name": "Workshops / Classes",
+    "slug": "workshops-classes",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Creative Canvas Hub",
+      "originalCategory": "Workshops / Classes",
+      "listings": [
+        {
+          "id": "wrk-1797393707004",
+          "name": "Weekend Pottery & Wheel Throwing",
+          "description": "Describe the Curiculam based on the Dance and Music....",
+          "basePrice": 500,
+          "priceUnit": "per seat",
+          "isAvailable": true,
+          "category": "Workshops / Classes",
+          "archetype": "workshop",
+          "workshopMeta": {
+            "workshopType": "Dance & Music",
+            "customWorkshopType": "",
+            "instructorName": "RAVI",
+            "instructorBio": "8+ yrs • Certified Ceramic Artist",
+            "skillLevel": "Advanced",
+            "ageGroup": "All Ages (12+)",
+            "language": "English, Tamil, Hindi",
+            "materialsIncluded": true,
+            "materialsNote": "All raw materials, tools & apron provided at the studio",
+            "facilities": [
+              "AC Studio",
+              "Materials Provided",
+              "Refreshments",
+              "Parking"
+            ],
+            "tiers": [
+              {
+                "id": "tier-single",
+                "name": "Single Seat",
+                "price": 500,
+                "description": "1 participant entry + all workshop materials",
+                "maxPerBooking": 6
+              },
+              {
+                "id": "tier-couple",
+                "name": "Couple / Duo Pass",
+                "price": 900,
+                "description": "2 participants bundle (Save ₹100)",
+                "maxPerBooking": 3
+              }
+            ],
+            "addons": [
+              {
+                "id": "addon-kit",
+                "name": "Take-Home DIY Kit",
+                "price": 350,
+                "stockLimit": 30,
+                "stockMode": "consumable",
+                "deliveryMode": "counter"
+              }
+            ],
+            "scheduleFormat": "recurring_weekly",
+            "sessionDate": "",
+            "endDate": "",
+            "startTime": "10:00",
+            "endTime": "12:30",
+            "maxSeats": 15,
+            "weeklyOff": [
+              "Mon"
+            ],
+            "certificateProvided": true,
+            "cancellationPolicy": "moderate",
+            "instantQrEnabled": true,
+            "gstPercent": 18,
+            "gstInclusive": false,
+            "rulesText": "No prior experience needed. Arrive 15 mins early for setup. All materials are provided at the venue."
+          }
+        }
+      ],
+      "merchantId": "4d4ba8c4-4b45-54ab-89e0-3f89606bd1e9",
+      "facilityName": "Creative Canvas Hub"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Workshops / Classes",
+      "slug": "workshops"
+    },
+    "merchant": {
+      "id": "4d4ba8c4-4b45-54ab-89e0-3f89606bd1e9",
+      "name": "Creative Canvas Hub",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-16T03:46:03.484Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797311087912",
+    "merchantId": "5ef7ac5b-f41e-d1bd-8741-498129d65866",
+    "name": "Gaming Arena Booking",
+    "slug": "gaming-arena-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Cyber Core Cafe",
+      "originalCategory": "Gaming Arena Booking",
+      "listings": [
+        {
+          "id": "gam-1797314172270",
+          "name": "VIP PS5 Lounge Pod",
+          "description": "evevaaevevave",
+          "basePrice": 150,
+          "priceUnit": "per hour",
+          "isAvailable": true,
+          "category": "Gaming Arena Booking",
+          "archetype": "gaming",
+          "gamingMeta": {
+            "gamingType": "PS5 Pod",
+            "customGamingType": "",
+            "hardwareSpecs": "PS5 • 4K 120Hz OLED • DualSense",
+            "popularGames": [
+              "EA FC 25",
+              "Tekken 8",
+              "GTA V"
+            ],
+            "facilities": [
+              "AC Lounge",
+              "High-Speed Fiber",
+              "Pro Headsets",
+              "Parking"
+            ],
+            "hourlyRate": 150,
+            "weekendHourlyRate": 200,
+            "weekendPricingEnabled": false,
+            "includedPlayers": 2,
+            "maxPlayersPerStation": 4,
+            "extraPlayerFee": 50,
+            "packages": [
+              {
+                "id": "pkg-3h",
+                "name": "3-Hour Squad Pack",
+                "hours": 3,
+                "price": 399,
+                "description": "Save ₹51 on 3 continuous hours"
+              }
+            ],
+            "addons": [
+              {
+                "id": "addon-ctrl",
+                "name": "Extra DualSense Controller",
+                "price": 50,
+                "stockLimit": 10,
+                "stockMode": "reusable",
+                "deliveryMode": "counter"
+              },
+              {
+                "id": "addon-snack",
+                "name": "Energy Drink + Nachos",
+                "price": 149,
+                "stockLimit": 50,
+                "stockMode": "consumable",
+                "deliveryMode": "counter"
+              }
+            ],
+            "openTime": "10:00",
+            "closeTime": "23:00",
+            "totalStations": 6,
+            "slotIntervalMins": 60,
+            "minBookingHours": 1,
+            "maxBookingHours": 4,
+            "weeklyOff": [],
+            "cancellationPolicy": "moderate",
+            "instantQrEnabled": true,
+            "gstPercent": 18,
+            "gstInclusive": false,
+            "rulesText": "Arrive 10 mins before your slot. Outside food & drinks are not allowed. Controller/equipment damage charges apply."
+          }
+        }
+      ],
+      "merchantId": "5ef7ac5b-f41e-d1bd-8741-498129d65866",
+      "facilityName": "Cyber Core Cafe"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Gaming Arena Booking",
+      "slug": "gaming"
+    },
+    "merchant": {
+      "id": "5ef7ac5b-f41e-d1bd-8741-498129d65866",
+      "name": "Cyber Core Cafe",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-15T05:04:47.912Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1797311048105",
+    "merchantId": "5ef7ac5b-f41e-d1bd-8741-498129d65866",
+    "name": "gam",
+    "slug": "gam",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 30,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Cyber Core Cafe",
+      "originalCategory": "gam",
+      "listings": []
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "gam",
+      "slug": "gaming"
+    },
+    "merchant": {
+      "id": "5ef7ac5b-f41e-d1bd-8741-498129d65866",
+      "name": "Cyber Core Cafe",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-15T05:04:08.105Z"
+  },
+  {
+    "id": "svc-1797221486301",
+    "merchantId": "23c3e74f-1cdd-5a44-9756-76afcafd8e36",
+    "name": "Exhibition Entry",
+    "slug": "exhibition-entry",
+    "description": "No description provided for this category.",
+    "basePrice": 0,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Nandambakkam, Mount Poonamallee Road, Chennai",
+      "merchantName": "Exhibition Entry - Nandambakkam, Mount Poonamallee Road, Chennai",
+      "originalCategory": "Exhibition Entry",
+      "listings": [
+        {
+          "id": "exh-1797226526172",
+          "name": "Modern Art & Light Expo 2026",
+          "description": "Modern Art & Light Expo 2026\nExhibition description will appear here...SOON",
+          "basePrice": 80,
+          "priceUnit": "per ticket",
+          "galleryImages": [],
+          "isAvailable": true,
+          "category": "Exhibition Entry",
+          "archetype": "exhibition",
+          "exhibitionMeta": {
+            "exhibitionType": "Art Gallery",
+            "customExhibitionType": "",
+            "venueName": "",
+            "address": "",
+            "city": "",
+            "mapLink": "",
+            "isOngoing": false,
+            "startDate": "2026-12-17",
+            "endDate": "2026-12-29",
+            "highlights": [],
+            "facilities": [
+              "Parking",
+              "Wheelchair Ramp",
+              "Restrooms",
+              "Cafe / Food Court",
+              "Cloakroom"
+            ],
+            "tiers": [
+              {
+                "id": "tier-adult",
+                "name": "Adult Entry",
+                "price": 150,
+                "description": "Standard general admission for ages 13+",
+                "idRequired": false,
+                "maxPerBooking": 10
+              },
+              {
+                "id": "tier-child",
+                "name": "Child (3–12 yrs)",
+                "price": 80,
+                "description": "Discounted entry for children",
+                "idRequired": false,
+                "maxPerBooking": 10
+              }
+            ],
+            "addons": [
+              {
+                "name": "Guided Tour",
+                "price": 300,
+                "stockLimit": 20,
+                "stockMode": "unlimited",
+                "deliveryMode": "counter",
+                "id": "addon-1797226341957"
+              },
+              {
+                "name": "Souvenir Catalog",
+                "price": 250,
+                "stockLimit": 100,
+                "stockMode": "consumable",
+                "deliveryMode": "counter",
+                "id": "addon-1797226342605"
+              }
+            ],
+            "entryMode": "time_slot",
+            "openTime": "10:00",
+            "closeTime": "21:04",
+            "slotDurationMins": 120,
+            "maxCapacity": 1000,
+            "weeklyOff": [
+              "Mon"
+            ],
+            "cutoffMins": 30,
+            "reEntryAllowed": false,
+            "ageLimit": "All Ages",
+            "cancellationPolicy": "moderate",
+            "instantQrEnabled": true,
+            "gstPercent": 18,
+            "gstInclusive": false,
+            "rulesText": "Please carry a valid ID for discounted student/senior tickets. Flash photography is prohibited."
+          }
+        }
+      ],
+      "merchantId": "23c3e74f-1cdd-5a44-9756-76afcafd8e36",
+      "facilityName": "Exhibition Entry - Nandambakkam, Mount Poonamallee Road, Chennai"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "Exhibition Entry",
+      "slug": "exhibitions"
+    },
+    "merchant": {
+      "id": "23c3e74f-1cdd-5a44-9756-76afcafd8e36",
+      "name": "Exhibition Entry - Nandambakkam, Mount Poonamallee Road, Chennai",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-14T04:11:26.302Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796878374840",
+    "merchantId": "ba9e2c2c-f7e1-5e7a-95ba-d5b7c546f146",
+    "name": "pooja slot booking",
+    "slug": "pooja-slot-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 100,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
+      "merchantName": "Vedic Purohit Services",
+      "originalCategory": "pooja slot booking",
+      "listings": [
+        {
+          "id": "lst-1796893984927",
+          "name": "sri kapaleeshwarar temple",
+          "description": "Lord Shiva",
+          "price": 100,
+          "unit": "ticket",
+          "images": [],
+          "status": "PENDING_APPROVAL",
+          "darshanData": {
+            "bookingMode": "walkin",
+            "ticketMode": "special_tickets",
+            "useTimeSlots": false,
+            "bookingClosesMinsBefore": 29,
+            "cutoffMins": 120,
+            "showTicketAt": "Main Mandapam",
+            "templeName": "sri kapaleeshwarar temple",
+            "mainDeity": "Lord Shiva",
+            "city": "Chennai",
+            "pincode": "600001",
+            "fullAddress": "6th Street Mahal",
+            "lat": "13.0338",
+            "lng": "80.2695",
+            "sessions": [
+              {
+                "id": "ses-1",
+                "name": "Morning Darshan",
+                "start": "06:00",
+                "end": "12:00"
+              },
+              {
+                "id": "ses-1796891794374",
+                "name": "Evening Darshan",
+                "start": "16:00",
+                "end": "20:00"
+              }
+            ],
+            "openPastMidnight": false,
+            "weeklySchedule": {
+              "Mon": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Tue": {
+                "status": "Modified",
+                "sessions": [
+                  {
+                    "id": "Tue-ses-1",
+                    "name": "Morning Darshan",
+                    "start": "06:00",
+                    "end": "12:00"
+                  },
+                  {
+                    "id": "Tue-ses-1796891794374",
+                    "name": "Evening Darshan",
+                    "start": "16:00",
+                    "end": "21:00"
+                  }
+                ]
+              },
+              "Wed": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Thu": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Fri": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Sat": {
+                "status": "Closed",
+                "sessions": []
+              },
+              "Sun": {
+                "status": "Regular",
+                "sessions": []
+              }
+            },
+            "helplineNumber": "9984390234",
+            "facilities": [
+              "Medical",
+              "Cloakroom",
+              "Parking",
+              "Drinking Water",
+              "Wheelchair Ramp"
+            ],
+            "customFacilities": [],
+            "description": "",
+            "howToReach": "",
+            "coverPhoto": "",
+            "galleryPhotos": [],
+            "trustRegNumber": " e.g. TN-TRUST-2024-8812 ",
+            "templeProofName": "",
+            "authLetterName": "",
+            "tiers": [
+              {
+                "id": "tier-special",
+                "name": "Special Darshan Ticket",
+                "price": 100,
+                "maxDevotees": 6,
+                "requiredIdTypes": [
+                  "Aadhaar"
+                ],
+                "eligibilityNote": ""
+              }
+            ],
+            "customTierTypes": [],
+            "customIdTypes": [],
+            "slotMode": "all",
+            "slotLengthMins": 60,
+            "peoplePerSlot": 50,
+            "sharedSlots": [
+              {
+                "id": "allday-0-ses-1",
+                "start": "06:00",
+                "end": "12:00",
+                "quotaByTier": {
+                  "tier-special": 999999
+                },
+                "disabledTiers": []
+              },
+              {
+                "id": "allday-1-ses-1796891794374",
+                "start": "16:00",
+                "end": "20:00",
+                "quotaByTier": {
+                  "tier-special": 999999
+                },
+                "disabledTiers": []
+              }
+            ],
+            "weeklySlots": {},
+            "reportingBufferMins": 30,
+            "entryGate": "",
+            "bookingWindowDays": 30,
+            "cutoffHours": 2,
+            "specialDates": [],
+            "oneIdPerDay": false,
+            "mandatoryIdProof": false,
+            "dressCodeMen": "Modest / Traditional attire",
+            "dressCodeWomen": "",
+            "dressCodeKids": "",
+            "prohibitedItems": "",
+            "addons": [
+              {
+                "id": "ad-1796893958915",
+                "name": "Cloakroom Locker",
+                "price": 30,
+                "stockLimit": 5,
+                "stockMode": "consumable"
+              },
+              {
+                "id": "ad-1796893964979",
+                "name": "Prasadam ",
+                "price": 100,
+                "stockLimit": 5,
+                "stockMode": "consumable"
+              }
+            ],
+            "cancellationPolicy": "Non-refundable",
+            "nameChangeAllowed": true,
+            "paymentMode": "",
+            "poojaItems": [
+              {
+                "id": "pooja-1796891926701-afy",
+                "name": "Sahasranamam",
+                "price": 250,
+                "duration": "1 hr",
+                "timings": "07:00 - 08:00, 18:00 - 19:00, 09:00 - 10:00",
+                "samagriMode": "optional",
+                "samagriItems": "Flowers, Coconut, Fruits, Incense",
+                "samagriPrice": 200
+              },
+              {
+                "id": "pooja-1796892287736",
+                "name": "homam",
+                "price": 500,
+                "duration": "1 hr",
+                "timings": "07:00 - 08:00",
+                "samagriMode": "included",
+                "samagriItems": "Flowers, Coconut, Ghee, Fruits"
+              }
+            ],
+            "poojaType": "homam",
+            "offerPrasadamCourier": false,
+            "prasadamOptions": [
+              "Collect at Mandapam / Venue",
+              "Prasadam Courier"
+            ]
+          }
+        }
+      ],
+      "merchantId": "ba9e2c2c-f7e1-5e7a-95ba-d5b7c546f146",
+      "facilityName": "Vedic Purohit Services"
+    },
+    "isActive": true,
+    "rating": 5,
+    "reviewCount": 0,
+    "category": {
+      "id": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+      "name": "pooja slot booking",
+      "slug": "pooja-slot-booking"
+    },
+    "merchant": {
+      "id": "ba9e2c2c-f7e1-5e7a-95ba-d5b7c546f146",
+      "name": "Vedic Purohit Services",
+      "city": "Chennai",
+      "rating": 5,
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "services": []
+    },
+    "createdAt": "2026-12-10T04:52:54.840Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
+  },
+  {
+    "id": "svc-1796702439824",
+    "merchantId": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
+    "name": "Temple Dharshan Booking",
+    "slug": "temple-dharshan-booking",
+    "description": "No description provided for this category.",
+    "basePrice": 100,
+    "price": 0,
+    "durationMinutes": 60,
+    "images": [],
+    "metadata": {
+      "isCustomCategory": false,
+      "locationArea": "Chennai",
       "merchantName": "Tirumala Balaji Darshan",
       "originalCategory": "Temple Dharshan Booking",
-      "listings": []
+      "listings": [
+        {
+          "id": "lst-1796725176101",
+          "name": "Sri Kapaleeshwarar Temple",
+          "description": "Lord Shiva (Kapaleeshwarar)",
+          "price": 100,
+          "unit": "ticket",
+          "images": [],
+          "status": "PENDING_APPROVAL",
+          "darshanData": {
+            "bookingMode": "slots",
+            "ticketMode": "special_tickets",
+            "useTimeSlots": false,
+            "maxPeoplePerDay": 200,
+            "bookingClosesMinsBefore": 30,
+            "cutoffMins": 120,
+            "showTicketAt": "Special queue entrance, North Gate",
+            "templeName": "Sri Kapaleeshwarar Temple",
+            "mainDeity": "Lord Shiva (Kapaleeshwarar)",
+            "city": "Chennai",
+            "pincode": "600004",
+            "fullAddress": "234, Ramakrishna Mutt Road, Mylapore",
+            "lat": "13.0338 ",
+            "lng": " 80.2695",
+            "sessions": [
+              {
+                "id": "ses-1",
+                "name": "Morning Darshan",
+                "start": "06:00",
+                "end": "12:00"
+              },
+              {
+                "id": "ses-1796725080663",
+                "name": "Evening Darshan",
+                "start": "16:00",
+                "end": "20:00"
+              }
+            ],
+            "openPastMidnight": false,
+            "weeklySchedule": {
+              "Mon": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Tue": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Wed": {
+                "status": "Closed",
+                "sessions": []
+              },
+              "Thu": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Fri": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Sat": {
+                "status": "Regular",
+                "sessions": []
+              },
+              "Sun": {
+                "status": "Modified",
+                "sessions": [
+                  {
+                    "id": "Sun-ses-1",
+                    "name": "Morning Darshan",
+                    "start": "05:00",
+                    "end": "12:00"
+                  },
+                  {
+                    "id": "Sun-ses-1796725080663",
+                    "name": "Evening Darshan",
+                    "start": "16:00",
+                    "end": "19:00"
+                  }
+                ]
+              }
+            },
+            "helplineNumber": "9876543210",
+            "facilities": [
+              "Cloakroom",
+              "Drinking Water",
+              "Parking"
+            ],
+            "customFacilities": [],
+            "description": "",
+            "howToReach": "",
+            "coverPhoto": "",
+            "galleryPhotos": [],
+            "trustRegNumber": "TN-HRCE-2024-108",
+            "templeProofName": "",
+            "authLetterName": "",
+            "tiers": [
+              {
+                "id": "tier-special",
+                "name": "Special Darshan",
+                "price": 100,
+                "maxDevotees": 6,
+                "requiredIdTypes": [
+                  "Aadhaar"
+                ],
+                "eligibilityNote": ""
+              },
+              {
+                "id": "tier-1796725129201",
+                "name": "VIP Darshan",
+                "price": 300,
+                "maxDevotees": 4,
+                "requiredIdTypes": [
+                  "Aadhaar"
+                ],
+                "eligibilityNote": ""
+              }
+            ],
+            "customTierTypes": [],
+            "customIdTypes": [],
+            "slotMode": "all",
+            "slotLengthMins": 60,
+            "peoplePerSlot": 50,
+            "sharedSlots": [
+              {
+                "id": "allday-0-ses-1",
+                "start": "06:00",
+                "end": "12:00",
+                "quotaByTier": {
+                  "tier-special": 200,
+                  "tier-1796725129201": 200
+                },
+                "disabledTiers": []
+              },
+              {
+                "id": "allday-1-ses-1796725080663",
+                "start": "16:00",
+                "end": "20:00",
+                "quotaByTier": {
+                  "tier-special": 200,
+                  "tier-1796725129201": 200
+                },
+                "disabledTiers": []
+              }
+            ],
+            "weeklySlots": {},
+            "reportingBufferMins": 30,
+            "entryGate": "",
+            "bookingWindowDays": 30,
+            "cutoffHours": 2,
+            "specialDates": [],
+            "oneIdPerDay": false,
+            "mandatoryIdProof": true,
+            "dressCodeMen": "Modest / Traditional attire",
+            "dressCodeWomen": "",
+            "dressCodeKids": "",
+            "prohibitedItems": "",
+            "addons": [
+              {
+                "id": "ad-1796725149881",
+                "name": "Prasadam / Laddu",
+                "price": 100,
+                "stockLimit": 5,
+                "stockMode": "consumable"
+              },
+              {
+                "id": "ad-1796725150321",
+                "name": "Cloakroom Locker",
+                "price": 30,
+                "stockLimit": 5,
+                "stockMode": "reusable"
+              }
+            ],
+            "cancellationPolicy": "Partial",
+            "nameChangeAllowed": false,
+            "paymentMode": "",
+            "templeInfoItems": [
+              {
+                "id": "info-1796964649603-e47",
+                "name": "Annadhanam",
+                "feeType": "free",
+                "price": 0,
+                "note": "",
+                "timing": "12:00-01:00",
+                "place": "Main Hall Near Temple"
+              }
+            ],
+            "restrictions": [
+              "No Camera / Photography",
+              "No Leather Items",
+              "Footwear Outside"
+            ]
+          }
+        }
+      ],
+      "merchantId": "8fb54c57-d208-5aad-a260-5440ffea4fd0",
+      "facilityName": "Tirumala Balaji Darshan"
     },
     "isActive": true,
     "rating": 5,
@@ -33,7 +2705,24 @@
       "longitude": 80.2707,
       "services": []
     },
-    "createdAt": "2026-12-08T04:00:39.825Z"
+    "createdAt": "2026-12-08T04:00:39.825Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "No description provided for this category.",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
   },
   {
     "id": "svc-1796461294789",
@@ -4704,20 +7393,9 @@
       "merchantName": "Nataka Kala Rangam",
       "originalCategory": "Theatre Shows",
       "isEntertainment": true,
-      "listings": [
-        {
-          "id": "theatre-std",
-          "name": "Standard General Pass",
-          "price": 300,
-          "active": true
-        },
-        {
-          "id": "theatre-vip",
-          "name": "VIP Priority Admission",
-          "price": 450,
-          "active": true
-        }
-      ]
+      "listings": [],
+      "facilityName": "Nataka Kala Rangam",
+      "mainImageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&q=80"
     },
     "isActive": true,
     "rating": 4.8,
@@ -4736,7 +7414,24 @@
       "longitude": 80.2707,
       "services": []
     },
-    "createdAt": "2026-11-24T06:14:25.142Z"
+    "createdAt": "2026-11-24T06:14:25.142Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Nataka Kala Rangam Live Theatre",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
   },
   {
     "id": "svc-concerts-m103",
@@ -4857,20 +7552,9 @@
       "merchantName": "Pragati Trade Expo",
       "originalCategory": "Exhibition Entry",
       "isEntertainment": true,
-      "listings": [
-        {
-          "id": "exhibitions-std",
-          "name": "Standard General Pass",
-          "price": 200,
-          "active": true
-        },
-        {
-          "id": "exhibitions-vip",
-          "name": "VIP Priority Admission",
-          "price": 300,
-          "active": true
-        }
-      ]
+      "listings": [],
+      "facilityName": "Pragati Trade Expo",
+      "mainImageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&q=80"
     },
     "isActive": true,
     "rating": 4.8,
@@ -4889,7 +7573,24 @@
       "longitude": 80.2707,
       "services": []
     },
-    "createdAt": "2026-11-24T06:14:25.144Z"
+    "createdAt": "2026-11-24T06:14:25.144Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Pragati Trade Expo & Gallery",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
   },
   {
     "id": "svc-workshops-m106",
@@ -4959,20 +7660,9 @@
       "merchantName": "Cyber Core Cafe",
       "originalCategory": "Gaming Arena Booking",
       "isEntertainment": true,
-      "listings": [
-        {
-          "id": "gaming-std",
-          "name": "Standard General Pass",
-          "price": 150,
-          "active": true
-        },
-        {
-          "id": "gaming-vip",
-          "name": "VIP Priority Admission",
-          "price": 225,
-          "active": true
-        }
-      ]
+      "listings": [],
+      "facilityName": "Cyber Core Cafe",
+      "mainImageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&q=80"
     },
     "isActive": true,
     "rating": 4.8,
@@ -4991,6 +7681,23 @@
       "longitude": 80.2707,
       "services": []
     },
-    "createdAt": "2026-11-24T06:14:25.144Z"
+    "createdAt": "2026-11-24T06:14:25.144Z",
+    "categoryId": "712cb562-7f6a-4fea-9145-00c6da59ebc3",
+    "shortDescription": "Cyber Core Cafe RTX 4090 Arena",
+    "maxCapacity": 1,
+    "isTimingEnabled": false,
+    "timingDetails": "",
+    "isCapacityEnabled": false,
+    "participantCapacity": 0,
+    "isAddonsEnabled": false,
+    "addOns": [],
+    "isTipsEnabled": false,
+    "tipsAndGuidelines": "",
+    "isRestrictionsEnabled": false,
+    "restrictions": "",
+    "isOffersEnabled": false,
+    "offersAndDiscounts": "",
+    "isInstructionsEnabled": false,
+    "specialInstructions": ""
   }
 ]

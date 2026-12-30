@@ -9,6 +9,7 @@ import {
 import { ConfigService } from '@nestjs/config';
 import * as jwt from 'jsonwebtoken';
 import { PrismaService } from '../../../common/prisma/prisma.service';
+import { evaluateAccountAccessScope } from '../admin-access.evaluator';
 import { ADMIN_TOKEN_TYPE, AdminPrincipal } from '../admin.constants';
 
 export interface AdminJwtPayload {
@@ -16,6 +17,7 @@ export interface AdminJwtPayload {
   email: string;
   tokenType: string;
   tokenVersion: number;
+  sessionId?: string;
   iat: number;
   exp: number;
 }
@@ -70,6 +72,11 @@ export class AdminAuthGuard implements CanActivate {
           },
         },
         scopes: true,
+        accessConfig: true,
+        departmentMemberships: {
+          where: { isPrimary: true },
+          include: { department: true },
+        },
       },
     });
 
@@ -89,6 +96,19 @@ export class AdminAuthGuard implements CanActivate {
       throw new UnauthorizedException('Admin session has been revoked');
     }
 
+    if (payload.sessionId) {
+      const session = await this.prisma.adminSession.findUnique({
+        where: { id: payload.sessionId },
+      });
+      if (!session || session.adminId !== admin.id || session.revokedAt) {
+        throw new UnauthorizedException('Admin session has been revoked');
+      }
+      await this.prisma.adminSession.update({
+        where: { id: session.id },
+        data: { lastActiveAt: new Date() },
+      });
+    }
+
     const requireMfaInProd =
       this.configService.get<string>('NODE_ENV') === 'production' &&
       this.configService.get<string>('ADMIN_REQUIRE_MFA', 'true') !== 'false';
@@ -100,19 +120,54 @@ export class AdminAuthGuard implements CanActivate {
       throw new ForbiddenException('MFA must be enabled for privileged production Super Admin accounts');
     }
 
+    const primaryMembership = admin.departmentMemberships?.[0] || null;
+    const dept = primaryMembership?.department || null;
+    const evaluatedScope = evaluateAccountAccessScope(admin);
+
+    let effectivePermissions = admin.role.rolePermissions.map((rp) => rp.permission.key);
+    if (admin.role.code !== 'SUPER_ADMIN') {
+      if (!evaluatedScope.isOperational) {
+        effectivePermissions = [];
+      } else if (dept) {
+        if (dept.status !== 'ACTIVE') {
+          effectivePermissions = [];
+        } else {
+          const allowedSet = new Set(dept.allowedModules);
+          effectivePermissions = admin.role.rolePermissions
+            .filter((rp) => allowedSet.has(rp.permission.module))
+            .map((rp) => rp.permission.key);
+        }
+      }
+    }
+
     const principal: AdminPrincipal = {
       id: admin.id,
       email: admin.email,
       name: admin.name,
+      phone: admin.phone,
+      avatarUrl: admin.avatarUrl,
+      status: admin.status,
+      lastLoginAt: admin.lastLoginAt,
+      sessionId: payload.sessionId ?? null,
       roleCode: admin.role.code,
       roleName: admin.role.name,
-      permissions: admin.role.rolePermissions.map((rp) => rp.permission.key),
-      categoryScopes: admin.scopes
-        .filter((s) => s.scopeType === 'CATEGORY')
-        .map((s) => s.scopeValue.toLowerCase()),
-      cityScopes: admin.scopes
-        .filter((s) => s.scopeType === 'CITY')
-        .map((s) => s.scopeValue.toLowerCase()),
+      department: dept
+        ? {
+            id: dept.id,
+            name: dept.name,
+            code: dept.code,
+            status: dept.status,
+            allowedModules: dept.allowedModules,
+          }
+        : null,
+      permissions: effectivePermissions,
+      categoryScopes: evaluatedScope.categoryScopes,
+      cityScopes: evaluatedScope.cityScopes,
+      businessScopes: evaluatedScope.businessScopes,
+      cityMode: evaluatedScope.cityMode,
+      categoryMode: evaluatedScope.categoryMode,
+      businessMode: evaluatedScope.businessMode,
+      accessStatus: evaluatedScope.accessStatus,
       mfaEnabled: admin.mfaEnabled,
       tokenVersion: admin.tokenVersion,
     };
